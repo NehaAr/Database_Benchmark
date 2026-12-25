@@ -1,0 +1,157 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	KRT8	3856	4.78571338612429	PI:1.000	keratin 8	KRT18
+2	HGS	9146	4.15348517987396	PI:1.000	hepatocyte growth factor-regulated tyrosine kinase substrate	KRT18
+3	DEDD	9191	3.57842812781896	PI:1.000	death effector domain containing	KRT18
+4	KRT6C	286887	3.5491658771143	PI:1.000	keratin 6C	KRT18
+5	NME7	29922	3.08589751701863	PI:1.000	NME/NM23 family member 7	KRT18
+6	KRT15	3866	2.88323295055826	PI:1.000	keratin 15	KRT18
+7	YWHAQ	10971	2.85806982564955	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein theta	KRT18
+8	MEIKIN	728637	2.82807741921356	PI:1.000	meiotic kinetochore factor	KRT18
+8	PEX5L	51555	2.82807741921356	PI:1.000	peroxisomal biogenesis factor 5 like	KRT18
+10	DNAJB6	10049	2.80355917708357	PI:1.000	DnaJ heat shock protein family (Hsp40) member B6	KRT18
+11	CCNB3	85417	2.79317780623167	PI:1.000	cyclin B3	KRT18
+12	CCDC42	146849	2.67659913076757	PI:1.000	coiled-coil domain containing 42	KRT18
+13	CCNI	10983	2.60565187853832	PI:1.000	cyclin I	KRT18
+14	TSG101	7251	2.58402317513597	PI:1.000	tumor susceptibility 101	KRT18
+15	YWHAZ	7534	2.58202929198017	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta	KRT18
+16	LILRB3	11025	2.56375688686569	PI:1.000	leukocyte immunoglobulin like receptor B3	KRT18
+17	CLEC3B	7123	2.52526533550632	PI:1.000	C-type lectin domain family 3 member B	KRT18
+18	PSTPIP2	9050	2.50711542894042	PI:1.000	proline-serine-threonine phosphatase interacting protein 2	KRT18
+19	CFTR	1080	2.4611162296682	PI:1.000	CF transmembrane conductance regulator	KRT18
+20	RHPN2	85415	2.42523803354538	PI:1.000	rhophilin Rho GTPase binding protein 2	KRT18
+21	SNTG2	54221	2.34184174745991	PI:1.000	syntrophin gamma 2	KRT18
+22	KRT71	112802	2.30469488669867	PI:1.000	keratin 71	KRT18
+23	KRT72	140807	2.2813103784239	PI:1.000	keratin 72	KRT18
+24	FRAT1	10023	2.25891110645243	PI:1.000	FRAT regulator of WNT signaling pathway 1	KRT18
+25	PKD1	5310	2.18712465814713	PI:1.000	polycystin 1, transient receptor potential channel interacting	KRT18
+26	COL17A1	1308	2.15903317476402	PI:1.000	collagen type XVII alpha 1 chain	KRT18
+27	KRT81	3887	2.1590331739347	PI:1.000	keratin 81	KRT18
+28	MACROD1	28992	2.14106976937157	PI:1.000	mono-ADP ribosylhydrolase 1	KRT18
+29	KRT79	338785	2.12366949395536	PI:1.000	keratin 79	KRT18
+30	IRAK3	11213	2.11516893170635	PI:1.000	interleukin 1 receptor associated kinase 3	KRT18
+31	CNTN1	1272	2.09041535599623	PI:1.000	contactin 1	KRT18
+32	IFIT2	3433	2.07213384746569	PI:1.000	interferon induced protein with tetratricopeptide repeats 2	KRT18
+33	TROAP	10024	2.07045518820797	PI:1.000	trophinin associated protein	KRT18
+34	ARL6IP4	51329	2.06641355903333	PI:1.000	ADP ribosylation factor like GTPase 6 interacting protein 4	KRT18
+35	CLEC14A	161198	2.05819658196956	PI:1.000	C-type lectin domain containing 14A	KRT18
+36	CUL7	9820	2.05780900954589	PI:1.000	cullin 7	KRT18
+37	CDH1	999	2.05628895722162	PI:1.000	cadherin 1	KRT18
+38	TXNDC11	51061	2.05609475172774	PI:1.000	thioredoxin domain containing 11	KRT18
+39	FOXRED2	80020	2.05472302920828	PI:1.000	FAD dependent oxidoreductase domain containing 2	KRT18
+39	BBS4	585	2.05472302920828	PI:1.000	Bardet-Biedl syndrome 4	KRT18
+41	BBS2	583	2.05404566222891	PI:1.000	Bardet-Biedl syndrome 2	KRT18
+42	EFHC1	114327	2.05270736336386	PI:1.000	EF-hand domain containing 1	KRT18
+43	CCDC146	57639	2.05139027565322	PI:1.000	coiled-coil domain containing 146	KRT18
+43	EMSY	56946	2.05139027565322	PI:1.000	EMSY transcriptional repressor, BRCA2 interacting	KRT18
+45	USP32	84669	2.05009360137607	PI:1.000	ubiquitin specific peptidase 32	KRT18
+45	CDC14A	8556	2.05009360137607	PI:1.000	cell division cycle 14A	KRT18
+47	ALK	238	2.04693638767517	PI:1.000	ALK receptor tyrosine kinase	KRT18
+48	WBP2	23558	2.0463187401969	PI:1.000	WW domain binding protein 2	KRT18
+49	PKP1	5317	2.04449195862674	PI:1.000	plakophilin 1	KRT18
+50	TXN2	25828	2.03979991858846	PI:1.000	thioredoxin 2	KRT18
+51	KRT6A	3853	2.03866487045492	PI:1.000	keratin 6A	KRT18
+52	VCAM1	7412	2.03843821376651	PI:1.000	vascular cell adhesion molecule 1	KRT18
+53	PKP3	11187	2.03754406499142	PI:1.000	plakophilin 3	KRT18
+54	BBS7	55212	2.03698886771172	PI:1.000	Bardet-Biedl syndrome 7	KRT18
+55	TCHP	84260	2.0348015788607	PI:1.000	trichoplein keratin filament binding	KRT18
+56	KRT5	3852	2.03266557241756	PI:1.000	keratin 5	KRT18
+57	GIT2	9815	2.03266557231361	PI:1.000	GIT ArfGAP 2	KRT18
+58	TEKT4	150483	2.03213924164408	PI:1.000	tektin 4	KRT18
+59	FGA	2243	2.03109548417524	PI:1.000	fibrinogen alpha chain	KRT18
+60	UCHL3	7347	2.03006332719999	PI:1.000	ubiquitin C-terminal hydrolase L3	KRT18
+61	RCHY1	25898	2.02409726306686	PI:1.000	ring finger and CHY zinc finger domain containing 1	KRT18
+62	PPM1B	5495	2.02409726298925	PI:1.000	protein phosphatase, Mg2+/Mn2+ dependent 1B	KRT18
+63	YTHDC1	91746	2.02218852857234	PI:1.000	YTH domain containing 1	KRT18
+64	SYCE1	93426	2.0198540898368	PI:1.000	synaptonemal complex central element protein 1	KRT18
+65	YWHAG	7532	2.0194168227989	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein gamma	KRT18
+66	PKP2	5318	2.01847959668786	PI:1.000	plakophilin 2	KRT18
+66	BBS1	582	2.01847959668786	PI:1.000	Bardet-Biedl syndrome 1	KRT18
+68	ORC5	5001	2.01623024546606	PI:1.000	origin recognition complex subunit 5	KRT18
+69	CCDC85B	11007	2.01446643631244	PI:1.000	coiled-coil domain containing 85B	KRT18
+70	RCOR3	55758	2.01446643623246	PI:1.000	REST corepressor 3	KRT18
+71	PRKCE	5581	2.01403025777974	PI:1.000	protein kinase C epsilon	KRT18
+72	SVIL	6840	2.01230402693036	PI:1.000	supervillin	KRT18
+73	SCARB2	950	2.01187699202039	PI:1.000	scavenger receptor class B member 2	KRT18
+74	C1orf109	54955	2.00852296266151	PI:1.000	chromosome 1 open reading frame 109	KRT18
+75	NOS2	4843	2.00648028449152	PI:1.000	nitric oxide synthase 2	KRT18
+76	EXOC8	149371	2.00487418953433	PI:1.000	exocyst complex component 8	KRT18
+77	AHCTF1	25909	2.0017328340037	PI:1.000	AT-hook containing transcription factor 1	KRT18
+77	LDOC1	23641	2.0017328340037	PI:1.000	LDOC1 regulator of NFKB signaling	KRT18
+77	KRT17	3872	2.0017328340037	PI:1.000	keratin 17	KRT18
+80	URI1	8725	1.99905719293752	PI:1.000	URI1 prefoldin like chaperone	KRT18
+81	LASP1	3927	1.99718531576186	PI:1.000	LIM and SH3 protein 1	KRT18
+82	CD4	920	1.99571031117944	PI:1.000	CD4 molecule	KRT18
+83	PDE4DIP	9659	1.99425457679562	PI:1.000	phosphodiesterase 4D interacting protein	KRT18
+84	HAUS1	115106	1.98895671573093	PI:1.000	HAUS augmin like complex subunit 1	KRT18
+85	PNN	5411	1.98895671565401	PI:1.000	pinin, desmosome associated protein	KRT18
+86	DSP	1832	1.98792592723399	PI:1.000	desmoplakin	KRT18
+87	PIAS4	51588	1.98792592715523	PI:1.000	protein inhibitor of activated STAT 4	KRT18
+88	NEFL	4747	1.98656563169029	PI:1.000	neurofilament light chain	KRT18
+89	WDR76	79968	1.98522099589352	PI:1.000	WD repeat domain 76	KRT18
+90	TRADD	8717	1.98455440583237	PI:1.000	TNFRSF1A associated via death domain	KRT18
+91	TUBGCP4	27229	1.98323240323072	PI:1.000	tubulin gamma complex associated protein 4	KRT18
+92	ARMC8	25852	1.97935204990234	PI:1.000	armadillo repeat containing 8	KRT18
+93	H3C6	8353	1.97808583923346	PI:1.000	H3 clustered histone 6	KRT18
+94	UPF2	26019	1.97683263444883	PI:1.000	UPF2 regulator of nonsense mediated mRNA decay	KRT18
+95	CTCF	10664	1.97559209013861	PI:1.000	CCCTC-binding factor	KRT18
+96	TNFRSF1B	7133	1.9752838929775	PI:1.000	TNF receptor superfamily member 1B	KRT18
+97	METTL3	56339	1.97375429137571	PI:1.000	methyltransferase 3, N6-adenosine-methyltransferase complex catalytic subunit	KRT18
+98	POT1	25913	1.97284546130861	PI:1.000	protection of telomeres 1	KRT18
+99	SEC16A	9919	1.97075008873829	PI:1.000	SEC16 homolog A, endoplasmic reticulum export factor	KRT18
+100	IQCB1	9657	1.96986259480373	PI:1.000	IQ motif containing B1	KRT18
+101	TES	26136	1.96868881004701	PI:1.000	testin LIM domain protein	
+102	BYSL	705	1.9675256876982	PI:1.000	bystin like	
+103	KIFC3	3801	1.96186145303386	PI:1.000	kinesin family member C3	
+104	RHBDD1	84236	1.96186145287788	PI:1.000	rhomboid domain containing 1	
+105	PLEC	5339	1.9607572888786	PI:1.000	plectin	
+106	CCHCR1	54535	1.95642936492217	PI:1.000	coiled-coil alpha-helical rod protein 1	
+107	METTL14	57721	1.95484132597359	PI:1.000	methyltransferase 14, N6-adenosine-methyltransferase subunit	
+108	H2BC3	3018	1.95275205774665	PI:1.000	H2B clustered histone 3	
+109	SMARCD1	6602	1.95275205773199	PI:1.000	SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily d, member 1	
+110	H4C1	8359	1.95255422414116	PI:1.000	H4 clustered histone 1	
+111	FAF2	23197	1.95249310116975	PI:1.000	Fas associated factor family member 2	
+112	FBP1	2203	1.94641714636592	PI:1.000	fructose-bisphosphatase 1	
+113	NCBP3	55421	1.94298861462315	PI:1.000	nuclear cap binding subunit 3	
+114	ATF2	1386	1.9427467881346	PI:1.000	activating transcription factor 2	
+115	KPNA2	3838	1.94226433147971	PI:1.000	karyopherin subunit alpha 2	
+116	MCC	4163	1.939638732476	PI:1.000	MCC regulator of WNT signaling pathway	
+117	PAN2	9924	1.93822594648735	PI:1.000	poly(A) specific ribonuclease subunit PAN2	
+118	MCM5	4174	1.93775797109273	PI:1.000	minichromosome maintenance complex component 5	
+119	TGFB1	7040	1.93752452992569	PI:1.000	transforming growth factor beta 1	
+120	GRN	2896	1.92890884904058	PI:1.000	granulin precursor	
+121	H2AC4	8335	1.91969749308784	PI:1.000	H2A clustered histone 4	
+122	CCND1	595	1.91845278055532	PI:1.000	cyclin D1	
+123	HDAC6	10013	1.91824623728012	PI:1.000	histone deacetylase 6	
+124	FXR1	8087	1.91578752240109	PI:1.000	FMR1 autosomal homolog 1	
+125	FXR2	9513	1.91538122982665	PI:1.000	FMR1 autosomal homolog 2	
+126	DYNLL1	8655	1.91018621012023	PI:1.000	dynein light chain LC8-type 1	
+127	TNF	7124	1.90959680198912	PI:1.000	tumor necrosis factor	
+128	RNF31	55072	1.90784050352412	PI:1.000	ring finger protein 31	
+129	ITGA4	3676	1.90610169386369	PI:1.000	integrin subunit alpha 4	
+130	BECN1	8678	1.90286326332728	PI:1.000	beclin 1	
+131	HSPA4	3308	1.90267458855229	PI:1.000	heat shock protein family A (Hsp70) member 4	
+132	CCDC8	83987	1.89692116669497	PI:1.000	coiled-coil domain containing 8	
+133	EED	8726	1.89028072815833	PI:1.000	embryonic ectoderm development	
+134	AAR2	25980	1.88592178951619	PI:1.000	AAR2 splicing factor	
+135	VIM	7431	1.88489006273651	PI:1.000	vimentin	
+136	INS	3630	1.88454735848301	PI:1.000	insulin	
+137	NUPR1	26471	1.8816581692013	PI:1.000	nuclear protein 1, transcriptional regulator	
+138	RAF1	5894	1.87194063752747	PI:1.000	Raf-1 proto-oncogene, serine/threonine kinase	
+139	PIH1D1	55011	1.87097759954548	PI:1.000	PIH1 domain containing 1	
+140	PRPF8	10594	1.8645113374138	PI:1.000	pre-mRNA processing factor 8	
+141	HSPB1	3315	1.8621932708897	PI:1.000	heat shock protein family B (small) member 1	
+142	CHD4	1108	1.85642748227279	PI:1.000	chromodomain helicase DNA binding protein 4	
+143	FANCD2	2177	1.85389517701538	PI:1.000	FA complementation group D2	
+144	CDK9	1025	1.85286057440131	PI:1.000	cyclin dependent kinase 9	
+145	LMBR1L	55716	1.84646090798787	PI:1.000	limb development membrane protein 1 like	
+146	OBSL1	23363	1.84588766602945	PI:1.000	obscurin like cytoskeletal adaptor 1	
+147	FN1	2335	1.84191295212536	PI:1.000	fibronectin 1	
+148	HEXIM1	10614	1.84078922529137	PI:1.000	HEXIM P-TEFb complex subunit 1	
+149	CDC5L	988	1.83786374636862	PI:1.000	cell division cycle 5 like	
+150	CBL	867	1.82795205233542	PI:1.000	Cbl proto-oncogene	
+151	IKBKG	8517	1.82609416004544	PI:1.000	inhibitor of nuclear factor kappa B kinase regulatory subunit gamma	
+152	PPP1CC	5501	1.82254770659217	PI:1.000	protein phosphatase 1 catalytic subunit gamma	
+153	HRAS	3265	1.8208568587762	PI:1.000	HRas proto-oncogene, GTPase	
+154	SNRNP70	6625	1.81982159606303	PI:1.000	small nuclear ribonucleoprotein U1 subunit 70	
+155	MCM2	4171	1.8133125013793	PI:1.000	minichromosome maintenance complex component 2	
+156	RNF4	6047	1.7805197536451	PI:1.000	ring finger protein 4	

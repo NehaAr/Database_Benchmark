@@ -1,0 +1,36 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	TRIM24	8805	4.15895965237147	PI:1.000	tripartite motif containing 24	NR3C2
+2	NRIP1	8204	3.79527401650759	PI:1.000	nuclear receptor interacting protein 1	NR3C2
+3	FAF1	11124	3.48341814492301	PI:1.000	Fas associated factor 1	NR3C2
+4	NR3C1	2908	3.40314017082936	PI:1.000	nuclear receptor subfamily 3 group C member 1	NR3C2
+5	NCOA1	8648	3.34907363444049	PI:1.000	nuclear receptor coactivator 1	NR3C2
+6	PROX1	5629	2.87229546219669	PI:1.000	prospero homeobox 1	NR3C2
+7	CARNMT1	138199	2.74072813601425	PI:1.000	carnosine N-methyltransferase 1	NR3C2
+8	ACSL1	2180	2.65536560610452	PI:1.000	acyl-CoA synthetase long chain family member 1	NR3C2
+9	PPID	5481	2.58803804213923	PI:1.000	peptidylprolyl isomerase D	NR3C2
+10	AIP	9049	2.49853609768513	PI:1.000	aryl hydrocarbon receptor interacting protein	NR3C2
+11	PPP5C	5536	2.34339077243346	PI:1.000	protein phosphatase 5 catalytic subunit	NR3C2
+12	FKBP4	2288	2.32726257300454	PI:1.000	FKBP prolyl isomerase 4	NR3C2
+13	RABAC1	10567	2.3039650456242	PI:1.000	Rab acceptor 1	NR3C2
+14	DNAJC7	7266	2.21981903096068	PI:1.000	DnaJ heat shock protein family (Hsp40) member C7	NR3C2
+15	FKBP5	2289	2.0946055390145	PI:1.000	FKBP prolyl isomerase 5	NR3C2
+16	KAT2A	2648	2.07443506544198	PI:1.000	lysine acetyltransferase 2A	NR3C2
+17	PTGES3	10728	2.06551665047148	PI:1.000	prostaglandin E synthase 3	NR3C2
+18	CAV1	857	2.05872043251019	PI:1.000	caveolin 1	NR3C2
+19	KAT2B	8850	2.05501892224596	PI:1.000	lysine acetyltransferase 2B	NR3C2
+20	SUMO1	7341	2.04996530896899	PI:1.000	small ubiquitin like modifier 1	NR3C2
+20	RXRA	6256	2.04996530896899	PI:1.000	retinoid X receptor alpha	NR3C2
+22	MED1	5469	2.04874819109914	PI:1.000	mediator complex subunit 1	NR3C2
+23	DAXX	1616	2.04353940930425	PI:1.000	death domain associated protein	NR3C2
+24	PSMC5	5705	2.03649904208306	PI:1.000	proteasome 26S subunit, ATPase 5	NR3C2
+25	HSPA4	3308	2.03499429120969	PI:1.000	heat shock protein family A (Hsp70) member 4	NR3C2
+26	CAND1	55832	2.01089679986157	PI:1.000	cullin associated and neddylation dissociated 1	NR3C2
+27	STUB1	10273	2.00489937275565	PI:1.000	STIP1 homology and U-box containing protein 1	NR3C2
+28	PPP1CA	5499	2.00338940199481	PI:1.000	protein phosphatase 1 catalytic subunit alpha	NR3C2
+29	CREBBP	1387	1.99946359418152	PI:1.000	CREB binding protein	NR3C2
+30	UBE2I	7329	1.99505495788404	PI:1.000	ubiquitin conjugating enzyme E2 I	NR3C2
+31	HSP90AB1	3326	1.98773354139714	PI:1.000	heat shock protein 90 alpha family class B member 1	NR3C2
+32	EGLN3	112399	1.97343230779371	PI:1.000	egl-9 family hypoxia inducible factor 3	NR3C2
+33	EP300	2033	1.95710456848297	PI:1.000	E1A binding protein p300	NR3C2
+34	HSP90AA1	3320	1.94673686941335	PI:1.000	heat shock protein 90 alpha family class A member 1	NR3C2
+35	VIRMA	25962	1.90127620469062	PI:1.000	vir like m6A methyltransferase associated	NR3C2

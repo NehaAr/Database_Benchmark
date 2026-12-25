@@ -1,0 +1,27 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	ENG	2022	4.74420502864555	PI:1.000	endoglin	ACVRL1
+2	GDF2	2658	4.68110844711754	PI:1.000	growth differentiation factor 2	ACVRL1
+3	TGFBR2	7048	4.4158282457708	PI:1.000	transforming growth factor beta receptor 2	ACVRL1
+4	TGFB1	7040	4.07270704029215	PI:1.000	transforming growth factor beta 1	ACVRL1
+5	ACVR2A	92	3.76867885442603	PI:1.000	activin A receptor type 2A	ACVRL1
+6	GDF7	151449	3.56549410141266	PI:1.000	growth differentiation factor 7	ACVRL1
+7	LRG1	116844	3.1603230238768	PI:1.000	leucine rich alpha-2-glycoprotein 1	ACVRL1
+8	IGSF1	3547	3.14092874939198	PI:1.000	immunoglobulin superfamily member 1	ACVRL1
+9	BAMBI	25805	3.05783741086757	PI:1.000	BMP and activin membrane bound inhibitor	ACVRL1
+10	INHBA	3624	2.81609095564533	PI:1.000	inhibin subunit beta A	ACVRL1
+11	TGFB3	7043	2.77140363785996	PI:1.000	transforming growth factor beta 3	ACVRL1
+12	TGFBR3	7049	2.69992904851696	PI:1.000	transforming growth factor beta receptor 3	ACVRL1
+13	TGFBRAP1	9392	2.69397494269027	PI:1.000	transforming growth factor beta receptor associated protein 1	ACVRL1
+14	BMP10	27302	2.66534135373176	PI:1.000	bone morphogenetic protein 10	ACVRL1
+15	SLC25A24	29957	2.65437973041462	PI:1.000	solute carrier family 25 member 24	ACVRL1
+16	PEG10	23089	2.6384181653656	PI:1.000	paternally expressed 10	ACVRL1
+17	ACVR1	90	2.59838268357435	PI:1.000	activin A receptor type 1	ACVRL1
+18	FKBP1A	2280	2.47641072048986	PI:1.000	FKBP prolyl isomerase 1A	ACVRL1
+19	SNX6	58533	2.38183312554302	PI:1.000	sorting nexin 6	ACVRL1
+20	ITGA5	3678	2.36367126007525	PI:1.000	integrin subunit alpha 5	ACVRL1
+21	TSC22D1	8848	2.25890734154242	PI:1.000	TSC22 domain family member 1	ACVRL1
+22	TGFBR1	7046	2.11424341744674	PI:1.000	transforming growth factor beta receptor 1	ACVRL1
+23	SMAD1	4086	2.07366082339919	PI:1.000	SMAD family member 1	ACVRL1
+24	CAV1	857	2.05587051817815	PI:1.000	caveolin 1	ACVRL1
+25	CSNK2B	1460	2.02888681472227	PI:1.000	casein kinase 2 beta	ACVRL1
+26	HSP90AA1	3320	1.94233624724758	PI:1.000	heat shock protein 90 alpha family class A member 1	ACVRL1

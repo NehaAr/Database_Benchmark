@@ -1,0 +1,8 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	CTBP1	1487	3.93455066743949	PI:1.000	C-terminal binding protein 1	HSD11B2
+2	KAT2A	2648	2.67662218067969	PI:1.000	lysine acetyltransferase 2A	HSD11B2
+3	BRAF	673	2.62293647070357	PI:1.000	B-Raf proto-oncogene, serine/threonine kinase	HSD11B2
+4	KAT2B	8850	2.55567854849815	PI:1.000	lysine acetyltransferase 2B	HSD11B2
+5	HNRNPH1	3187	2.0786149972322	PI:1.000	heterogeneous nuclear ribonucleoprotein H1	HSD11B2
+6	HDAC1	3065	2.06758001919593	PI:1.000	histone deacetylase 1	HSD11B2
+7	HNRNPL	3191	2.06245718001749	PI:1.000	heterogeneous nuclear ribonucleoprotein L	HSD11B2

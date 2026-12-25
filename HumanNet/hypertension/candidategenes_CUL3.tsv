@@ -1,0 +1,637 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	KEAP1	9817	4.86645569283504	PI:1.000	kelch like ECH associated protein 1	CUL3
+2	KLHL3	26249	4.8263378459622	PI:1.000	kelch like family member 3	CUL3
+3	SPOP	8405	4.76401752166152	PI:1.000	speckle type BTB/POZ protein	CUL3
+4	RBX1	9978	4.63523113044317	PI:1.000	ring-box 1	CUL3
+5	KCTD6	200845	4.63073966962092	PI:1.000	potassium channel tetramerization domain containing 6	CUL3
+6	KLHL12	59349	4.5986567488713	PI:1.000	kelch like family member 12	CUL3
+7	KLHL13	90293	4.5411798571701	PI:1.000	kelch like family member 13	CUL3
+8	BTBD1	53339	4.5048154563435	PI:1.000	BTB domain containing 1	CUL3
+9	KCTD13	253980	4.48281252323973	PI:1.000	potassium channel tetramerization domain containing 13	CUL3
+10	KLHL21	9903	4.46585588098087	PI:1.000	kelch like family member 21	CUL3
+11	KLHL9	55958	4.45415929696355	PI:1.000	kelch like family member 9	CUL3
+12	KCTD10	83892	4.40848905720171	PI:1.000	potassium channel tetramerization domain containing 10	CUL3
+13	RHOBTB1	9886	4.35653179544853	PI:1.000	Rho related BTB domain containing 1	CUL3
+14	DCUN1D1	54165	4.32912621669907	PI:1.000	defective in cullin neddylation 1 domain containing 1	CUL3
+15	KLHL42	57542	4.26687445874219	PI:1.000	kelch like family member 42	CUL3
+16	KLHL25	64410	4.2445701855707	PI:1.000	kelch like family member 25	CUL3
+17	KLHL22	84861	4.20888988865872	PI:1.000	kelch like family member 22	CUL3
+18	KBTBD8	84541	4.17520000829149	PI:1.000	kelch repeat and BTB domain containing 8	CUL3
+19	KCTD5	54442	4.15486156349828	PI:1.000	potassium channel tetramerization domain containing 5	CUL3
+20	BTBD2	55643	4.10908788780022	PI:1.000	BTB domain containing 2	CUL3
+21	KBTBD2	25948	4.03922888040793	PI:1.000	kelch repeat and BTB domain containing 2	CUL3
+22	TNFAIP1	7126	4.03857766921277	PI:1.000	TNF alpha induced protein 1	CUL3
+23	KLHL18	23276	4.00651876629865	PI:1.000	kelch like family member 18	CUL3
+23	DCUN1D3	123879	4.00651876629865	PI:1.000	defective in cullin neddylation 1 domain containing 3	CUL3
+25	KLHL5	51088	3.97792699207373	PI:1.000	kelch like family member 5	CUL3
+26	KCTD7	154881	3.96866852790996	PI:1.000	potassium channel tetramerization domain containing 7	CUL3
+27	IBTK	25998	3.96652541714226	PI:1.000	inhibitor of Bruton tyrosine kinase	CUL3
+28	KCTD11	147040	3.95883111907259	PI:1.000	potassium channel tetramerization domain containing 11	CUL3
+29	KLHL2	11275	3.94992468444886	PI:1.000	kelch like family member 2	CUL3
+30	KLHL20	27252	3.9445024031363	PI:1.000	kelch like family member 20	CUL3
+31	BTBD10	84280	3.88759515395694	PI:1.000	BTB domain containing 10	CUL3
+32	KCTD9	54793	3.87661290741012	PI:1.000	potassium channel tetramerization domain containing 9	CUL3
+33	COPS2	9318	3.83136011718559	PI:1.000	COP9 signalosome subunit 2	CUL3
+34	KCTD17	79734	3.82095465173145	PI:1.000	potassium channel tetramerization domain containing 17	CUL3
+35	ABTB1	80325	3.80741527771173	PI:1.000	ankyrin repeat and BTB domain containing 1	CUL3
+36	KLHL15	80311	3.74979718384537	PI:1.000	kelch like family member 15	CUL3
+37	SHKBP1	92799	3.69961074006235	PI:1.000	SH3KBP1 binding protein 1	CUL3
+38	ENC1	8507	3.69323175938501	PI:1.000	ectodermal-neural cortex 1	CUL3
+39	KBTBD6	89890	3.68114500420253	PI:1.000	kelch repeat and BTB domain containing 6	CUL3
+40	RHOBTB3	22836	3.66285886107742	PI:1.000	Rho related BTB domain containing 3	CUL3
+41	KCTD2	23510	3.61571940058401	PI:1.000	potassium channel tetramerization domain containing 2	CUL3
+42	KLHL7	55975	3.57898581578625	PI:1.000	kelch like family member 7	CUL3
+43	DCUN1D2	55208	3.4975787713833	PI:1.000	defective in cullin neddylation 1 domain containing 2	CUL3
+44	LZTR1	8216	3.49402366756442	PI:1.000	leucine zipper like transcription regulator 1	CUL3
+45	KLHL36	79786	3.47528930410637	PI:1.000	kelch like family member 36	CUL3
+46	RHOBTB2	23221	3.47171085530489	PI:1.000	Rho related BTB domain containing 2	CUL3
+47	KCTD20	222658	3.29031364216901	PI:1.000	potassium channel tetramerization domain containing 20	CUL3
+48	KLHL11	55175	3.28983581780777	PI:1.000	kelch like family member 11	CUL3
+49	DCUN1D5	84259	3.23295577866493	PI:1.000	defective in cullin neddylation 1 domain containing 5	CUL3
+50	LRRC42	115353	3.17203685395691	PI:1.000	leucine rich repeat containing 42	CUL3
+51	GMCL1	64395	3.15335026758646	PI:1.000	germ cell-less 1, spermatogenesis associated	CUL3
+52	COPS7A	50813	3.09475638083688	PI:1.000	COP9 signalosome subunit 7A	CUL3
+53	KLHL28	54813	3.04444441131693	PI:1.000	kelch like family member 28	CUL3
+54	KLHL6	89857	3.02097949366427	PI:1.000	kelch like family member 6	CUL3
+55	GPS1	2873	3.00895663057441	PI:1.000	G protein pathway suppressor 1	CUL3
+56	RCBTB1	55213	2.97575316579627	PI:1.000	RCC1 and BTB domain containing protein 1	CUL3
+57	DCUN1D4	23142	2.95392408508142	PI:1.000	defective in cullin neddylation 1 domain containing 4	CUL3
+58	CAND1	55832	2.92412387073871	PI:1.000	cullin associated and neddylation dissociated 1	CUL3
+59	KBTBD7	84078	2.90271644513373	PI:1.000	kelch repeat and BTB domain containing 7	CUL3
+60	KLHL8	57563	2.87403559882593	PI:1.000	kelch like family member 8	CUL3
+61	IPP	3652	2.87118529565513	PI:1.000	intracisternal A particle-promoted polypeptide	CUL3
+62	ZMAT4	79698	2.83224529723948	PI:1.000	zinc finger matrin-type 4	CUL3
+63	ARMC5	79798	2.79472550410773	PI:1.000	armadillo repeat containing 5	CUL3
+64	KLHL23	151230	2.77645928974085	PI:1.000	kelch like family member 23	CUL3
+65	NEDD8	4738	2.75990443258812	PI:1.000	NEDD8 ubiquitin like modifier	CUL3
+66	KBTBD4	55709	2.7585036819513	PI:1.000	kelch repeat and BTB domain containing 4	CUL3
+67	WNK4	65266	2.67296914494317	PI:1.000	WNK lysine deficient protein kinase 4	CUL3
+68	COPS7B	64708	2.64631798822201	PI:1.000	COP9 signalosome subunit 7B	CUL3
+69	COPS3	8533	2.63747171204302	PI:1.000	COP9 signalosome subunit 3	CUL3
+70	KBTBD13	390594	2.61649648558512	PI:1.000	kelch repeat and BTB domain containing 13	CUL3
+71	PRAMEF8	391002	2.4601555595767	PI:1.000	PRAME family member 8	CUL3
+72	CCNE1	898	2.45566940076991	PI:1.000	cyclin E1	CUL3
+73	COPS8	10920	2.44244767591367	PI:1.000	COP9 signalosome subunit 8	CUL3
+74	COPS9	150678	2.43633208146778	PI:1.000	COP9 signalosome subunit 9	CUL3
+75	KLHL24	54800	2.42303349822776	PI:1.000	kelch like family member 24	CUL3
+76	COPS5	10987	2.40003866692015	PI:1.000	COP9 signalosome subunit 5	CUL3
+77	WDFY4	57705	2.3415593812267	PI:1.000	WDFY family member 4	CUL3
+78	KBTBD11	9920	2.34155938096241	PI:1.000	kelch repeat and BTB domain containing 11	CUL3
+79	ANKRD39	51239	2.29763971929489	PI:1.000	ankyrin repeat domain 39	CUL3
+80	COPS4	51138	2.26880615614726	PI:1.000	COP9 signalosome subunit 4	CUL3
+81	CCDC39	339829	2.24507697659833	PI:1.000	coiled-coil domain containing 39	CUL3
+81	CPN2	1370	2.24507697659833	PI:1.000	carboxypeptidase N subunit 2	CUL3
+81	KLHL4	56062	2.24507697659833	PI:1.000	kelch like family member 4	CUL3
+84	COMMD8	54951	2.21705167825675	PI:1.000	COMM domain containing 8	CUL3
+85	ANKFY1	51479	2.18408959394977	PI:1.000	ankyrin repeat and FYVE domain containing 1	CUL3
+86	OR2T35	403244	2.16330882088072	PI:1.000	olfactory receptor family 2 subfamily T member 35	CUL3
+87	KLHL26	55295	2.1626012297325	PI:1.000	kelch like family member 26	CUL3
+88	BCDIN3D	144233	2.09211878593889	PI:1.000	BCDIN3 domain containing RNA methyltransferase	CUL3
+88	LRFN2	57497	2.09211878593889	PI:1.000	leucine rich repeat and fibronectin type III domain containing 2	CUL3
+88	BTBD7	55727	2.09211878593889	PI:1.000	BTB domain containing 7	CUL3
+91	GAN	8139	2.07684573773434	PI:1.000	gigaxonin	CUL3
+92	CCDC110	256309	2.07381158634907	PI:1.000	coiled-coil domain containing 110	CUL3
+93	PPIG	9360	2.06847719236814	PI:1.000	peptidylprolyl isomerase G	CUL3
+94	SRPX	8406	2.06696582308053	PI:1.000	sushi repeat containing protein X-linked	CUL3
+95	PWP2	5822	2.06193417249017	PI:1.000	PWP2 small subunit processome component	CUL3
+96	ABCA13	154664	2.06067803384647	PI:1.000	ATP binding cassette subfamily A member 13	CUL3
+96	PCDHA6	56142	2.06067803384647	PI:1.000	protocadherin alpha 6	CUL3
+96	OLIG2	10215	2.06067803384647	PI:1.000	oligodendrocyte transcription factor 2	CUL3
+99	PEF1	553115	2.05980313659768	PI:1.000	penta-EF-hand domain containing 1	CUL3
+100	USP25	29761	2.05665059930883	PI:1.000	ubiquitin specific peptidase 25	CUL3
+101	SEC31A	22872	2.0515075611172	PI:1.000	SEC31 homolog A, COPII coat complex component	
+102	PLRG1	5356	2.05049485277857	PI:1.000	pleiotropic regulator 1	
+103	CASP8	841	2.04962425942553	PI:1.000	caspase 8	
+104	NYAP1	222950	2.04940828508424	PI:1.000	neuronal tyrosine phosphorylated phosphoinositide-3-kinase adaptor 1	
+105	ARIH1	25820	2.04543026583664	PI:1.000	ariadne RBR E3 ubiquitin protein ligase 1	
+106	RTN4RL1	146760	2.04429585904708	PI:1.000	reticulon 4 receptor like 1	
+107	MAT2A	4144	2.04160147525382	PI:1.000	methionine adenosyltransferase 2A	
+108	COPS6	10980	2.03984155102976	PI:1.000	COP9 signalosome subunit 6	
+109	TNFSF10	8743	2.03967609506391	PI:1.000	TNF superfamily member 10	
+110	KRT84	3890	2.0394680261481	PI:1.000	keratin 84	
+110	PXDNL	137902	2.0394680261481	PI:1.000	peroxidasin like	
+110	TMTC2	160335	2.0394680261481	PI:1.000	transmembrane O-mannosyltransferase targeting cadherins 2	
+113	CFAP300	85016	2.03946802603477	PI:1.000	cilia and flagella associated protein 300	
+114	KLHL17	339451	2.03488882723992	PI:1.000	kelch like family member 17	
+114	KCTD18	130535	2.03488882723992	PI:1.000	potassium channel tetramerization domain containing 18	
+114	DNTT	1791	2.03488882723992	PI:1.000	DNA nucleotidylexotransferase	
+117	DPH7	92715	2.03488882722801	PI:1.000	diphthamide biosynthesis 7	
+118	PDHA2	5161	2.03052891744804	PI:1.000	pyruvate dehydrogenase E1 subunit alpha 2	
+119	CD84	8832	2.02237379261368	PI:1.000	CD84 molecule	
+120	BTBD3	22903	2.02237379256217	PI:1.000	BTB domain containing 3	
+120	NAALADL2	254827	2.02237379256217	PI:1.000	N-acetylated alpha-linked acidic dipeptidase like 2	
+120	FOLR1	2348	2.02237379256217	PI:1.000	folate receptor alpha	
+120	KEL	3792	2.02237379256217	PI:1.000	Kell metallo-endopeptidase (Kell blood group)	
+120	EIF2D	1939	2.02237379256217	PI:1.000	eukaryotic translation initiation factor 2D	
+125	ACLY	47	2.02218982302852	PI:1.000	ATP citrate lyase	
+126	FUCA1	2517	2.0185410369983	PI:1.000	alpha-L-fucosidase 1	
+127	DYRK4	8798	2.0185410368345	PI:1.000	dual specificity tyrosine phosphorylation regulated kinase 4	
+127	BTBD6	90135	2.0185410368345	PI:1.000	BTB domain containing 6	
+129	KCTD3	51133	2.01693709348103	PI:1.000	potassium channel tetramerization domain containing 3	
+130	ZNF711	7552	2.01485104798443	PI:1.000	zinc finger protein 711	
+130	TTC7B	145567	2.01485104798443	PI:1.000	tetratricopeptide repeat domain 7B	
+132	ADAR	103	2.0126469490188	PI:1.000	adenosine deaminase RNA specific	
+132	UBXN7	26043	2.0126469490188	PI:1.000	UBX domain protein 7	
+134	DPAGT1	1798	2.01129115934494	PI:1.000	dolichyl-phosphate N-acetylglucosaminephosphotransferase 1	
+134	PTPRT	11122	2.01129115934494	PI:1.000	protein tyrosine phosphatase receptor type T	
+134	LRRC7	57554	2.01129115934494	PI:1.000	leucine rich repeat containing 7	
+137	TNFRSF10A	8797	2.00843125557281	PI:1.000	TNF receptor superfamily member 10a	
+138	SHLD1	149840	2.00785037536124	PI:1.000	shieldin complex subunit 1	
+138	BUD23	114049	2.00785037536124	PI:1.000	BUD23 rRNA methyltransferase and ribosome maturation factor	
+140	KNDC1	85442	2.00785037531397	PI:1.000	kinase non-catalytic C-lobe domain containing 1	
+141	WNT7B	7477	2.00451908609536	PI:1.000	Wnt family member 7B	
+141	FAM193B	54540	2.00451908609536	PI:1.000	family with sequence similarity 193 member B	
+141	MYNN	55892	2.00451908609536	PI:1.000	myoneurin	
+144	PBDC1	51260	2.00128883941356	PI:1.000	polysaccharide biosynthesis domain containing 1	
+144	DDX4	54514	2.00128883941356	PI:1.000	DEAD-box helicase 4	
+144	QDPR	5860	2.00128883941356	PI:1.000	quinoid dihydropteridine reductase	
+147	N4BP1	9683	2.00128883926723	PI:1.000	NEDD4 binding protein 1	
+148	NUDCD3	23386	2.00020729343273	PI:1.000	NudC domain containing 3	
+149	EIF1AY	9086	1.99815215982061	PI:1.000	eukaryotic translation initiation factor 1A Y-linked	
+150	MLLT11	10962	1.99815215976166	PI:1.000	MLLT11 transcription factor 7 cofactor	
+151	PGAM5	192111	1.99699004315626	PI:1.000	PGAM family member 5, mitochondrial serine/threonine protein phosphatase	
+152	H4C4	8360	1.99510240143766	PI:1.000	H4 clustered histone 4	
+153	PDIA6	10130	1.99302288852552	PI:1.000	protein disulfide isomerase family A member 6	
+153	LARS1	51520	1.99302288852552	PI:1.000	leucyl-tRNA synthetase 1	
+155	TUBA4B	80086	1.99213362718412	PI:1.000	tubulin alpha 4b	
+156	UBE2M	9040	1.99120471144695	PI:1.000	ubiquitin conjugating enzyme E2 M	
+157	DLGAP3	58512	1.98924051065159	PI:1.000	DLG associated protein 3	
+158	GPT2	84706	1.98924051050669	PI:1.000	glutamic--pyruvic transaminase 2	
+159	FN3KRP	79672	1.98641825318718	PI:1.000	fructosamine 3 kinase related protein	
+159	H4C11	8363	1.98641825318718	PI:1.000	H4 clustered histone 11	
+159	KLHL41	10324	1.98641825318718	PI:1.000	kelch like family member 41	
+162	BTBD8	284697	1.98366251545755	PI:1.000	BTB domain containing 8	
+162	PRPF39	55015	1.98366251545755	PI:1.000	pre-mRNA processing factor 39	
+162	LRRC8B	23507	1.98366251545755	PI:1.000	leucine rich repeat containing 8 VRAC subunit B	
+162	WDR91	29062	1.98366251545755	PI:1.000	WD repeat domain 91	
+162	KCTD21	283219	1.98366251545755	PI:1.000	potassium channel tetramerization domain containing 21	
+162	H4C5	8367	1.98366251545755	PI:1.000	H4 clustered histone 5	
+168	KHSRP	8570	1.9829714505247	PI:1.000	KH-type splicing regulatory protein	
+169	WDR90	197335	1.98096935952983	PI:1.000	WD repeat domain 90	
+170	H4C8	8365	1.97833520046647	PI:1.000	H4 clustered histone 8	
+170	RHNO1	83695	1.97833520046647	PI:1.000	RAD9-HUS1-RAD1 interacting nuclear orphan 1	
+172	PDXK	8566	1.97833520040211	PI:1.000	pyridoxal kinase	
+173	AKAP8L	26993	1.97770452800002	PI:1.000	A-kinase anchoring protein 8 like	
+174	WDR35	57539	1.97575676410023	PI:1.000	WD repeat domain 35	
+175	H4C15	554313	1.97323105225348	PI:1.000	H4 clustered histone 15	
+175	DDR2	4921	1.97323105225348	PI:1.000	discoidin domain receptor tyrosine kinase 2	
+177	SELENOF	9403	1.9732310521889	PI:1.000	selenoprotein F	
+178	RCBTB2	1102	1.97075531118114	PI:1.000	RCC1 and BTB domain containing protein 2	
+178	WDR81	124997	1.97075531118114	PI:1.000	WD repeat domain 81	
+178	EIF3CL	728689	1.97075531118114	PI:1.000	eukaryotic translation initiation factor 3 subunit C like	
+178	FUCA2	2519	1.97075531118114	PI:1.000	alpha-L-fucosidase 2	
+178	FAM120B	84498	1.97075531118114	PI:1.000	family with sequence similarity 120B	
+178	PDIA2	64714	1.97075531118114	PI:1.000	protein disulfide isomerase family A member 2	
+178	SLC25A23	79085	1.97075531118114	PI:1.000	solute carrier family 25 member 23	
+178	QPCT	25797	1.97075531118114	PI:1.000	glutaminyl-peptide cyclotransferase	
+178	ATP1A4	480	1.97075531118114	PI:1.000	ATPase Na+/K+ transporting subunit alpha 4	
+178	VIPAS39	63894	1.97075531118114	PI:1.000	VPS33B interacting protein, apical-basolateral polarity regulator, spe-39 homolog	
+188	CAMK1D	57118	1.96832700562605	PI:1.000	calcium/calmodulin dependent protein kinase ID	
+188	YAE1	57002	1.96832700562605	PI:1.000	YAE1 maturation factor of ABCE1	
+188	NLRP1	22861	1.96832700562605	PI:1.000	NLR family pyrin domain containing 1	
+188	KRT71	112802	1.96832700562605	PI:1.000	keratin 71	
+192	RBM45	129831	1.96672644264299	PI:1.000	RNA binding motif protein 45	
+193	EPOP	100170841	1.96594379607111	PI:1.000	elongin BC and polycomb repressive complex 2 associated protein	
+194	CKMT1A	548596	1.96360351878598	PI:1.000	creatine kinase, mitochondrial 1A	
+195	MTFR2	113115	1.961304168036	PI:1.000	mitochondrial fission regulator 2	
+195	SEPTIN10	151011	1.961304168036	PI:1.000	septin 10	
+197	SLC1A3	6507	1.95904388075733	PI:1.000	solute carrier family 1 member 3	
+198	CPOX	1371	1.95682092376062	PI:1.000	coproporphyrinogen oxidase	
+199	FAM98B	283742	1.95463368059799	PI:1.000	family with sequence similarity 98 member B	
+200	GFPT2	9945	1.95248064204233	PI:1.000	glutamine-fructose-6-phosphate transaminase 2	
+201	PGM3	5238	1.95248064203925	PI:1.000	phosphoglucomutase 3	
+202	RBMXL2	27288	1.95036039651822	PI:1.000	RBMX like 2	
+202	H4C3	8364	1.95036039651822	PI:1.000	H4 clustered histone 3	
+202	UST	10090	1.95036039651822	PI:1.000	uronyl 2-sulfotransferase	
+202	CIITA	4261	1.95036039651822	PI:1.000	class II major histocompatibility complex transactivator	
+202	CKMT1B	1159	1.95036039651822	PI:1.000	creatine kinase, mitochondrial 1B	
+202	ATP1A2	477	1.95036039651822	PI:1.000	ATPase Na+/K+ transporting subunit alpha 2	
+208	DRD4	1815	1.94924832404333	PI:1.000	dopamine receptor D4	
+209	CBWD2	150472	1.94827162140553	PI:1.000	COBW domain containing 2	
+209	GLI2	2736	1.94827162140553	PI:1.000	GLI family zinc finger 2	
+209	TMEM165	55858	1.94827162140553	PI:1.000	transmembrane protein 165	
+209	RO60	6738	1.94827162140553	PI:1.000	Ro60, Y RNA binding protein	
+209	HK3	3101	1.94827162140553	PI:1.000	hexokinase 3	
+214	EEF1A2	1917	1.94788952505927	PI:1.000	eukaryotic translation elongation factor 1 alpha 2	
+215	TRMT6	51605	1.94621307551968	PI:1.000	tRNA methyltransferase 6 non-catalytic subunit	
+216	NOSIP	51070	1.9441835931526	PI:1.000	nitric oxide synthase interacting protein	
+216	SEPHS1	22929	1.9441835931526	PI:1.000	selenophosphate synthetase 1	
+218	GCAT	23464	1.94218207676478	PI:1.000	glycine C-acetyltransferase	
+218	DUT	1854	1.94218207676478	PI:1.000	deoxyuridine triphosphatase	
+218	KLHL10	317719	1.94218207676478	PI:1.000	kelch like family member 10	
+221	ZSWIM8	23053	1.94020749284579	PI:1.000	zinc finger SWIM-type containing 8	
+221	GMPPA	29926	1.94020749284579	PI:1.000	GDP-mannose pyrophosphorylase A	
+221	EIF5A2	56648	1.94020749284579	PI:1.000	eukaryotic translation initiation factor 5A2	
+221	GCLM	2730	1.94020749284579	PI:1.000	glutamate-cysteine ligase modifier subunit	
+221	BRWD1	54014	1.94020749284579	PI:1.000	bromodomain and WD repeat domain containing 1	
+226	NFE2L2	4780	1.93852530481	PI:1.000	nuclear factor, erythroid 2 like 2	
+227	TIPRL	261726	1.93633527574255	PI:1.000	TOR signaling pathway regulator	
+227	KRT24	192666	1.93633527574255	PI:1.000	keratin 24	
+227	MEMO1	51072	1.93633527574255	PI:1.000	mediator of cell motility 1	
+227	PCID2	55795	1.93633527574255	PI:1.000	PCI domain containing 2	
+227	METTL13	51603	1.93633527574255	PI:1.000	methyltransferase 13, eEF1A lysine and N-terminal methyltransferase	
+227	LDHD	197257	1.93633527574255	PI:1.000	lactate dehydrogenase D	
+227	CSTB	1476	1.93633527574255	PI:1.000	cystatin B	
+227	H4C12	8362	1.93633527574255	PI:1.000	H4 clustered histone 12	
+227	H4C2	8366	1.93633527574255	PI:1.000	H4 clustered histone 2	
+227	POGLUT2	79070	1.93633527574255	PI:1.000	protein O-glucosyltransferase 2	
+237	BCKDHB	594	1.93443585078243	PI:1.000	branched chain keto acid dehydrogenase E1 subunit beta	
+237	KRT85	3891	1.93443585078243	PI:1.000	keratin 85	
+239	LRR1	122769	1.93255976708855	PI:1.000	leucine rich repeat protein 1	
+239	AGL	178	1.93255976708855	PI:1.000	amylo-alpha-1, 6-glucosidase, 4-alpha-glucanotransferase	
+241	SUCLG2	8801	1.93255976693727	PI:1.000	succinate-CoA ligase GDP-forming subunit beta	
+242	GALK1	2584	1.93070624372497	PI:1.000	galactokinase 1	
+242	MASP1	5648	1.93070624372497	PI:1.000	MBL associated serine protease 1	
+244	TTC5	91875	1.93070624366755	PI:1.000	tetratricopeptide repeat domain 5	
+245	DHX15	1665	1.9306907819421	PI:1.000	DEAH-box helicase 15	
+246	H4C13	8368	1.92887453893618	PI:1.000	H4 clustered histone 13	
+247	TTC37	9652	1.92706395013599	PI:1.000	tetratricopeptide repeat domain 37	
+248	BTBD9	114781	1.92706395013271	PI:1.000	BTB domain containing 9	
+248	KRT78	196374	1.92706395013271	PI:1.000	keratin 78	
+250	ADD3	120	1.92527380823263	PI:1.000	adducin 3	
+250	MIPEP	4285	1.92527380823263	PI:1.000	mitochondrial intermediate peptidase	
+252	TUBA3D	113457	1.92350347690792	PI:1.000	tubulin alpha 3d	
+252	NUDT16L1	84309	1.92350347690792	PI:1.000	nudix hydrolase 16 like 1	
+254	FTSJ3	117246	1.92175459109121	PI:1.000	FtsJ RNA 2'-O-methyltransferase 3	
+255	COMMD10	51397	1.92175235026938	PI:1.000	COMM domain containing 10	
+255	EGLN2	112398	1.92175235026938	PI:1.000	egl-9 family hypoxia inducible factor 2	
+255	UMPS	7372	1.92175235026938	PI:1.000	uridine monophosphate synthetase	
+255	PHLPP2	23035	1.92175235026938	PI:1.000	PH domain and leucine rich repeat protein phosphatase 2	
+255	CNNM4	26504	1.92175235026938	PI:1.000	cyclin and CBS domain divalent metal cation transport mediator 4	
+260	MTHFD2	10797	1.92001985193932	PI:1.000	methylenetetrahydrofolate dehydrogenase (NADP+ dependent) 2, methenyltetrahydrofolate cyclohydrolase	
+260	SARS2	54938	1.92001985193932	PI:1.000	seryl-tRNA synthetase 2, mitochondrial	
+260	KRT76	51350	1.92001985193932	PI:1.000	keratin 76	
+260	SHLD2	54537	1.92001985193932	PI:1.000	shieldin complex subunit 2	
+264	FAR1	84188	1.91830543102543	PI:1.000	fatty acyl-CoA reductase 1	
+265	GPSM1	26086	1.91660856146201	PI:1.000	G protein signaling modulator 1	
+266	ENO2	2026	1.91492874214869	PI:1.000	enolase 2	
+266	COMMD2	51122	1.91492874214869	PI:1.000	COMM domain containing 2	
+268	RNMT	8731	1.91492874209635	PI:1.000	RNA guanine-7 methyltransferase	
+269	NLE1	54475	1.913265493274	PI:1.000	notchless homolog 1	
+269	KLHL34	257240	1.913265493274	PI:1.000	kelch like family member 34	
+269	CRYBG1	202	1.913265493274	PI:1.000	crystallin beta-gamma domain containing 1	
+269	CALM2	805	1.913265493274	PI:1.000	calmodulin 2	
+273	RHOA	387	1.91061876075044	PI:1.000	ras homolog family member A	
+274	COMMD5	28991	1.90998688912269	PI:1.000	COMM domain containing 5	
+274	KRT4	3851	1.90998688912269	PI:1.000	keratin 4	
+274	CWC15	51503	1.90998688912269	PI:1.000	CWC15 spliceosome associated protein homolog	
+274	LANCL1	10314	1.90998688912269	PI:1.000	LanC like 1	
+278	POC1B	282809	1.9083706736873	PI:1.000	POC1 centriolar protein B	
+278	MSI2	124540	1.9083706736873	PI:1.000	musashi RNA binding protein 2	
+280	SMNDC1	10285	1.90676930536742	PI:1.000	survival motor neuron domain containing 1	
+280	FMOD	2331	1.90676930536742	PI:1.000	fibromodulin	
+280	ALDH1B1	219	1.90676930536742	PI:1.000	aldehyde dehydrogenase 1 family member B1	
+280	TFB2M	64216	1.90676930536742	PI:1.000	transcription factor B2, mitochondrial	
+284	DLG5	9231	1.90676930527661	PI:1.000	discs large MAGUK scaffold protein 5	
+285	PJA2	9867	1.90518239760934	PI:1.000	praja ring finger ubiquitin ligase 2	
+285	KRT36	8689	1.90518239760934	PI:1.000	keratin 36	
+287	ARL1	400	1.90518239754051	PI:1.000	ADP ribosylation factor like GTPase 1	
+287	CLCC1	23155	1.90518239754051	PI:1.000	chloride channel CLIC like 1	
+287	RPP25L	138716	1.90518239754051	PI:1.000	ribonuclease P/MRP subunit p25 like	
+287	TRIM3	10612	1.90518239754051	PI:1.000	tripartite motif containing 3	
+287	H4C6	8361	1.90518239754051	PI:1.000	H4 clustered histone 6	
+287	CALM3	808	1.90518239754051	PI:1.000	calmodulin 3	
+293	NACC1	112939	1.90360957827851	PI:1.000	nucleus accumbens associated 1	
+294	ANK1	286	1.90205049102488	PI:1.000	ankyrin 1	
+295	H2AZ2	94239	1.90205049097992	PI:1.000	H2A.Z variant histone 2	
+296	DYNLRB1	83658	1.9005047925	PI:1.000	dynein light chain roadblock-type 1	
+296	AK2	204	1.9005047925	PI:1.000	adenylate kinase 2	
+298	RAMAC	83640	1.89745225740564	PI:1.000	RNA guanine-7 methyltransferase activating subunit	
+298	SS18L1	26039	1.89745225740564	PI:1.000	SS18L1 subunit of BAF chromatin remodeling complex	
+298	CDX1	1044	1.89745225740564	PI:1.000	caudal type homeobox 1	
+298	COMMD4	54939	1.89745225740564	PI:1.000	COMM domain containing 4	
+298	RPP30	10556	1.89745225740564	PI:1.000	ribonuclease P/MRP subunit p30	
+303	CPNE7	27132	1.89594479828482	PI:1.000	copine 7	
+303	RAB1B	81876	1.89594479828482	PI:1.000	RAB1B, member RAS oncogene family	
+303	H4C14	8370	1.89594479828482	PI:1.000	H4 clustered histone 14	
+303	ADSS2	159	1.89594479828482	PI:1.000	adenylosuccinate synthase 2	
+307	WDR1	9948	1.89594479822855	PI:1.000	WD repeat domain 1	
+308	ACOT7	11332	1.89296602618338	PI:1.000	acyl-CoA thioesterase 7	
+308	MLLT6	4302	1.89296602618338	PI:1.000	MLLT6, PHD finger containing	
+308	FBXO3	26273	1.89296602618338	PI:1.000	F-box protein 3	
+308	BCL7A	605	1.89296602618338	PI:1.000	BAF chromatin remodeling complex subunit BCL7A	
+308	PDE12	201626	1.89296602618338	PI:1.000	phosphodiesterase 12	
+313	TIA1	7072	1.89149415696491	PI:1.000	TIA1 cytotoxic granule associated RNA binding protein	
+313	RAB18	22931	1.89149415696491	PI:1.000	RAB18, member RAS oncogene family	
+313	TAF9B	51616	1.89149415696491	PI:1.000	TATA-box binding protein associated factor 9b	
+313	H4C9	8294	1.89149415696491	PI:1.000	H4 clustered histone 9	
+313	DAZAP1	26528	1.89149415696491	PI:1.000	DAZ associated protein 1	
+313	NTPCR	84284	1.89149415696491	PI:1.000	nucleoside-triphosphatase, cancer-related	
+319	MRTO4	51154	1.88858413561654	PI:1.000	MRT4 homolog, ribosome maturation factor	
+319	UTP15	84135	1.88858413561654	PI:1.000	UTP15 small subunit processome component	
+319	SMN2	6607	1.88858413561654	PI:1.000	survival of motor neuron 2, centromeric	
+322	SCO2	9997	1.88858413549938	PI:1.000	synthesis of cytochrome C oxidase 2	
+323	LNPK	80856	1.88714548414435	PI:1.000	lunapark, ER junction formation factor	
+323	WDR18	57418	1.88714548414435	PI:1.000	WD repeat domain 18	
+325	VPS4B	9525	1.88714548392929	PI:1.000	vacuolar protein sorting 4 homolog B	
+326	RTEL1	51750	1.88571741970196	PI:1.000	regulator of telomere elongation helicase 1	
+326	HTATSF1	27336	1.88571741970196	PI:1.000	HIV-1 Tat specific factor 1	
+328	PWP1	11137	1.88429971412444	PI:1.000	PWP1 homolog, endonuclein	
+328	TARS1	6897	1.88429971412444	PI:1.000	threonyl-tRNA synthetase 1	
+328	NT5DC2	64943	1.88429971412444	PI:1.000	5'-nucleotidase domain containing 2	
+328	KATNA1	11104	1.88429971412444	PI:1.000	katanin catalytic subunit A1	
+332	MTMR3	8897	1.88429971407633	PI:1.000	myotubularin related protein 3	
+333	SEC24A	10802	1.88289214595	PI:1.000	SEC24 homolog A, COPII coat complex component	
+333	ALDH2	217	1.88289214595	PI:1.000	aldehyde dehydrogenase 2 family member	
+333	KCTD12	115207	1.88289214595	PI:1.000	potassium channel tetramerization domain containing 12	
+333	FAU	2197	1.88289214595	PI:1.000	FAU ubiquitin like and ribosomal protein S30 fusion	
+333	MRPL14	64928	1.88289214595	PI:1.000	mitochondrial ribosomal protein L14	
+333	HK2	3099	1.88289214595	PI:1.000	hexokinase 2	
+339	GTPBP1	9567	1.88289214580704	PI:1.000	GTP binding protein 1	
+340	OSTF1	26578	1.88149450125104	PI:1.000	osteoclast stimulating factor 1	
+340	NISCH	11188	1.88149450125104	PI:1.000	nischarin	
+340	SS18	6760	1.88149450125104	PI:1.000	SS18 subunit of BAF chromatin remodeling complex	
+340	WDTC1	23038	1.88149450125104	PI:1.000	WD and tetratricopeptide repeats 1	
+344	PPIH	10465	1.88010657283149	PI:1.000	peptidylprolyl isomerase H	
+344	SPATA5L1	79029	1.88010657283149	PI:1.000	spermatogenesis associated 5 like 1	
+344	GART	2618	1.88010657283149	PI:1.000	phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase	
+344	XPNPEP3	63929	1.88010657283149	PI:1.000	X-prolyl aminopeptidase 3	
+344	ACBD3	64746	1.88010657283149	PI:1.000	acyl-CoA binding domain containing 3	
+349	FAF1	11124	1.87977760764223	PI:1.000	Fas associated factor 1	
+350	DMWD	1762	1.87872816064552	PI:1.000	DM1 locus, WD repeat containing	
+351	SLC25A22	79751	1.87735907054154	PI:1.000	solute carrier family 25 member 22	
+351	COMMD3	23412	1.87735907054154	PI:1.000	COMM domain containing 3	
+351	AKAP11	11215	1.87735907054154	PI:1.000	A-kinase anchoring protein 11	
+351	THADA	63892	1.87735907054154	PI:1.000	THADA armadillo repeat containing	
+355	GMPS	8833	1.87735907045808	PI:1.000	guanine monophosphate synthase	
+356	MCCC2	64087	1.87599911471466	PI:1.000	methylcrotonyl-CoA carboxylase subunit 2	
+356	PFKM	5213	1.87599911471466	PI:1.000	phosphofructokinase, muscle	
+356	ACTR1B	10120	1.87599911471466	PI:1.000	actin related protein 1B	
+356	HBS1L	10767	1.87599911471466	PI:1.000	HBS1 like translational GTPase	
+360	NPEPPS	9520	1.87599911450375	PI:1.000	aminopeptidase puromycin sensitive	
+361	BOLA2	552900	1.8746481116994	PI:1.000	bolA family member 2	
+361	RRP15	51018	1.8746481116994	PI:1.000	ribosomal RNA processing 15 homolog	
+363	LLGL1	3996	1.87330588489673	PI:1.000	LLGL scribble cell polarity complex component 1	
+363	ACADM	34	1.87330588489673	PI:1.000	acyl-CoA dehydrogenase medium chain	
+363	BBS4	585	1.87330588489673	PI:1.000	Bardet-Biedl syndrome 4	
+366	SMU1	55234	1.87197226307096	PI:1.000	SMU1 DNA replication regulator and spliceosomal factor	
+367	KRT6B	3854	1.87064708063116	PI:1.000	keratin 6B	
+367	RBM22	55696	1.87064708063116	PI:1.000	RNA binding motif protein 22	
+369	WDR77	79084	1.87014145699503	PI:1.000	WD repeat domain 77	
+370	PDPR	55066	1.86933017617296	PI:1.000	pyruvate dehydrogenase phosphatase regulatory subunit	
+370	PELO	53918	1.86933017617296	PI:1.000	pelota mRNA surveillance and ribosome rescue factor	
+372	AGK	55750	1.86802139454736	PI:1.000	acylglycerol kinase	
+372	MRPS21	54460	1.86802139454736	PI:1.000	mitochondrial ribosomal protein S21	
+374	DNAJC13	23317	1.86672058338953	PI:1.000	DnaJ heat shock protein family (Hsp40) member C13	
+374	ABTB2	25841	1.86672058338953	PI:1.000	ankyrin repeat and BTB domain containing 2	
+376	ZRANB2	9406	1.86672058311485	PI:1.000	zinc finger RANBP2-type containing 2	
+377	LAS1L	81887	1.8654275952069	PI:1.000	LAS1 like ribosome biogenesis factor	
+377	SLC16A1	6566	1.8654275952069	PI:1.000	solute carrier family 16 member 1	
+379	USP32	84669	1.86414228837433	PI:1.000	ubiquitin specific peptidase 32	
+380	HPRT1	3251	1.8641422882539	PI:1.000	hypoxanthine phosphoribosyltransferase 1	
+380	PHF6	84295	1.8641422882539	PI:1.000	PHD finger protein 6	
+382	CD274	29126	1.86286452199635	PI:1.000	CD274 molecule	
+382	TBL2	26608	1.86286452199635	PI:1.000	transducin beta like 2	
+384	PURB	5814	1.86159416210477	PI:1.000	purine rich element binding protein B	
+384	NIPSNAP2	2631	1.86159416210477	PI:1.000	nipsnap homolog 2	
+384	PMS1	5378	1.86159416210477	PI:1.000	PMS1 homolog 1, mismatch repair system component	
+387	KRT9	3857	1.8603310774825	PI:1.000	keratin 9	
+387	CTPS1	1503	1.8603310774825	PI:1.000	CTP synthase 1	
+387	CALD1	800	1.8603310774825	PI:1.000	caldesmon 1	
+390	MTHFD1L	25902	1.85907513958171	PI:1.000	methylenetetrahydrofolate dehydrogenase (NADP+ dependent) 1 like	
+390	DNAJC9	23234	1.85907513958171	PI:1.000	DnaJ heat shock protein family (Hsp40) member C9	
+392	MTMR9	66036	1.85782622489873	PI:1.000	myotubularin related protein 9	
+392	PAK1IP1	55003	1.85782622489873	PI:1.000	PAK1 interacting protein 1	
+394	ZMYM4	9202	1.85658421232034	PI:1.000	zinc finger MYM-type containing 4	
+395	TASOR2	54906	1.8565842122197	PI:1.000	transcription activation suppressor family member 2	
+396	TIAL1	7073	1.85534898354438	PI:1.000	TIA1 cytotoxic granule associated RNA binding protein like 1	
+396	FARSA	2193	1.85534898354438	PI:1.000	phenylalanyl-tRNA synthetase subunit alpha	
+396	ZCCHC8	55596	1.85534898354438	PI:1.000	zinc finger CCHC-type containing 8	
+399	FAM98A	25940	1.85412042423947	PI:1.000	family with sequence similarity 98 member A	
+399	GPN1	11321	1.85412042423947	PI:1.000	GPN-loop GTPase 1	
+399	ALDH18A1	5832	1.85412042423947	PI:1.000	aldehyde dehydrogenase 18 family member A1	
+399	ILVBL	10994	1.85412042423947	PI:1.000	ilvB acetolactate synthase like	
+403	FBXL17	64839	1.85289842293665	PI:1.000	F-box and leucine rich repeat protein 17	
+404	FUBP1	8880	1.85289842283231	PI:1.000	far upstream element binding protein 1	
+405	KRT10	3858	1.85047366213081	PI:1.000	keratin 10	
+405	TARS2	80222	1.85047366213081	PI:1.000	threonyl-tRNA synthetase 2, mitochondrial	
+405	UGGT1	56886	1.85047366213081	PI:1.000	UDP-glucose glycoprotein glucosyltransferase 1	
+405	KRT13	3860	1.85047366213081	PI:1.000	keratin 13	
+405	ARF4	378	1.85047366213081	PI:1.000	ADP ribosylation factor 4	
+405	SMARCD2	6603	1.85047366213081	PI:1.000	SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily d, member 2	
+411	YLPM1	56252	1.8492706931197	PI:1.000	YLP motif containing 1	
+412	LPL	4023	1.84807386345266	PI:1.000	lipoprotein lipase	
+413	TUBA3C	7278	1.84688307524415	PI:1.000	tubulin alpha 3c	
+413	DROSHA	29102	1.84688307524415	PI:1.000	drosha ribonuclease III	
+413	BRMS1	25855	1.84688307524415	PI:1.000	BRMS1 transcriptional repressor and anoikis regulator	
+413	PSPC1	55269	1.84688307524415	PI:1.000	paraspeckle component 1	
+417	SEC24C	9632	1.8468830752222	PI:1.000	SEC24 homolog C, COPII coat complex component	
+418	PSMC1	5700	1.84546423861723	PI:1.000	proteasome 26S subunit, ATPase 1	
+419	UBAP2	55833	1.84451924064279	PI:1.000	ubiquitin associated protein 2	
+419	SUPV3L1	6832	1.84451924064279	PI:1.000	Suv3 like RNA helicase	
+421	CDKN2AIP	55602	1.84334601027921	PI:1.000	CDKN2A interacting protein	
+422	BCKDHA	593	1.84217845161092	PI:1.000	branched chain keto acid dehydrogenase E1 subunit alpha	
+422	KRT33B	3884	1.84217845161092	PI:1.000	keratin 33B	
+422	FECH	2235	1.84217845161092	PI:1.000	ferrochelatase	
+422	NSUN2	54888	1.84217845161092	PI:1.000	NOP2/Sun RNA methyltransferase 2	
+422	TXNDC5	81567	1.84217845161092	PI:1.000	thioredoxin domain containing 5	
+422	HLA-DMB	3109	1.84217845161092	PI:1.000	major histocompatibility complex, class II, DM beta	
+422	PRPH	5630	1.84217845161092	PI:1.000	peripherin	
+429	ZBTB10	65986	1.84101647810359	PI:1.000	zinc finger and BTB domain containing 10	
+429	MACF1	23499	1.84101647810359	PI:1.000	microtubule actin crosslinking factor 1	
+429	TOE1	114034	1.84101647810359	PI:1.000	target of EGR1, exonuclease	
+429	PLD2	5338	1.84101647810359	PI:1.000	phospholipase D2	
+433	SF3B3	23450	1.8401258812226	PI:1.000	splicing factor 3b subunit 3	
+434	HSF2	3298	1.83986000499393	PI:1.000	heat shock transcription factor 2	
+434	CCDC47	57003	1.83986000499393	PI:1.000	coiled-coil domain containing 47	
+434	RBM7	10179	1.83986000499393	PI:1.000	RNA binding motif protein 7	
+437	DDX46	9879	1.83870894893478	PI:1.000	DEAD-box helicase 46	
+438	AHCY	191	1.83870894893076	PI:1.000	adenosylhomocysteinase	
+438	ERC1	23085	1.83870894893076	PI:1.000	ELKS/RAB6-interacting/CAST family member 1	
+440	MAP1LC3C	440738	1.83756323049804	PI:1.000	microtubule associated protein 1 light chain 3 gamma	
+440	KIF13B	23303	1.83756323049804	PI:1.000	kinesin family member 13B	
+440	SEC23B	10483	1.83756323049804	PI:1.000	SEC23 homolog B, COPII coat complex component	
+440	DNAJC10	54431	1.83756323049804	PI:1.000	DnaJ heat shock protein family (Hsp40) member C10	
+444	WDR6	11180	1.83642276926784	PI:1.000	WD repeat domain 6	
+444	NSFL1C	55968	1.83642276926784	PI:1.000	NSFL1 cofactor	
+444	LSM12	124801	1.83642276926784	PI:1.000	LSM12 homolog	
+444	MRPS15	64960	1.83642276926784	PI:1.000	mitochondrial ribosomal protein S15	
+448	RRBP1	6238	1.83528748863204	PI:1.000	ribosome binding protein 1	
+448	AKAP8	10270	1.83528748863204	PI:1.000	A-kinase anchoring protein 8	
+448	NAP1L4	4676	1.83528748863204	PI:1.000	nucleosome assembly protein 1 like 4	
+448	H4-16	121504	1.83528748863204	PI:1.000	H4 histone 16	
+452	SEC24B	10427	1.83415731286336	PI:1.000	SEC24 homolog B, COPII coat complex component	
+452	P4HA1	5033	1.83415731286336	PI:1.000	prolyl 4-hydroxylase subunit alpha 1	
+452	MTHFD1	4522	1.83415731286336	PI:1.000	methylenetetrahydrofolate dehydrogenase, cyclohydrolase and formyltetrahydrofolate synthetase 1	
+452	EGLN1	54583	1.83415731286336	PI:1.000	egl-9 family hypoxia inducible factor 1	
+452	DYNC1LI2	1783	1.83415731286336	PI:1.000	dynein cytoplasmic 1 light intermediate chain 2	
+457	NACA	4666	1.83303216821912	PI:1.000	nascent polypeptide associated complex subunit alpha	
+458	DNMT3B	1789	1.8319119831939	PI:1.000	DNA methyltransferase 3 beta	
+458	BOP1	23246	1.8319119831939	PI:1.000	BOP1 ribosomal biogenesis factor	
+458	SLC1A5	6510	1.8319119831939	PI:1.000	solute carrier family 1 member 5	
+461	MCMBP	79892	1.83079668669766	PI:1.000	minichromosome maintenance complex binding protein	
+461	ERG	2078	1.83079668669766	PI:1.000	ETS transcription factor ERG	
+463	PRDX4	10549	1.82968621007292	PI:1.000	peroxiredoxin 4	
+463	LARP1B	55132	1.82968621007292	PI:1.000	La ribonucleoprotein 1B	
+465	MRPL19	9801	1.82968620998557	PI:1.000	mitochondrial ribosomal protein L19	
+466	KRT5	3852	1.82858048556888	PI:1.000	keratin 5	
+466	ATXN2L	11273	1.82858048556888	PI:1.000	ataxin 2 like	
+466	KPNA5	3841	1.82858048556888	PI:1.000	karyopherin subunit alpha 5	
+466	PFKP	5214	1.82858048556888	PI:1.000	phosphofructokinase, platelet	
+466	ZNF444	55311	1.82858048556888	PI:1.000	zinc finger protein 444	
+466	GPRASP2	114928	1.82858048556888	PI:1.000	G protein-coupled receptor associated sorting protein 2	
+472	OBI1	79596	1.82747944778919	PI:1.000	ORC ubiquitin ligase 1	
+472	FTSJ1	24140	1.82747944778919	PI:1.000	FtsJ RNA 2'-O-methyltransferase 1	
+474	IPO4	79711	1.82638303155314	PI:1.000	importin 4	
+474	RTRAF	51637	1.82638303155314	PI:1.000	RNA transcription, translation and transport factor	
+474	DCD	117159	1.82638303155314	PI:1.000	dermcidin	
+474	NVL	4931	1.82638303155314	PI:1.000	nuclear VCP like	
+474	TAF5	6877	1.82638303155314	PI:1.000	TATA-box binding protein associated factor 5	
+479	HACD3	51495	1.82529117395352	PI:1.000	3-hydroxyacyl-CoA dehydratase 3	
+479	NCAPG	64151	1.82529117395352	PI:1.000	non-SMC condensin I complex subunit G	
+481	DLC1	10395	1.82420381250665	PI:1.000	DLC1 Rho GTPase activating protein	
+482	RMC1	29919	1.82312088785364	PI:1.000	regulator of MON1-CCZ1	
+482	ATXN10	25814	1.82312088785364	PI:1.000	ataxin 10	
+482	HIRA	7290	1.82312088785364	PI:1.000	histone cell cycle regulator	
+482	SNX9	51429	1.82312088785364	PI:1.000	sorting nexin 9	
+486	RCN1	5954	1.82204233945175	PI:1.000	reticulocalbin 1	
+486	DARS1	1615	1.82204233945175	PI:1.000	aspartyl-tRNA synthetase 1	
+486	SAFB	6294	1.82204233945175	PI:1.000	scaffold attachment factor B	
+486	CIRBP	1153	1.82204233945175	PI:1.000	cold inducible RNA binding protein	
+490	GTF3C5	9328	1.82204233913679	PI:1.000	general transcription factor IIIC subunit 5	
+490	HAT1	8520	1.82204233913679	PI:1.000	histone acetyltransferase 1	
+492	LARP4	113251	1.82096811012626	PI:1.000	La ribonucleoprotein 4	
+492	VARS1	7407	1.82096811012626	PI:1.000	valyl-tRNA synthetase 1	
+492	ATP2A1	487	1.82096811012626	PI:1.000	ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 1	
+495	PLOD3	8985	1.8209681099723	PI:1.000	procollagen-lysine,2-oxoglutarate 5-dioxygenase 3	
+496	PURA	5813	1.81989814235303	PI:1.000	purine rich element binding protein A	
+496	DERL2	51009	1.81989814235303	PI:1.000	derlin 2	
+496	CKB	1152	1.81989814235303	PI:1.000	creatine kinase B	
+496	PAICS	10606	1.81989814235303	PI:1.000	phosphoribosylaminoimidazole carboxylase and phosphoribosylaminoimidazolesuccinocarboxamide synthase	
+496	GSTP1	2950	1.81989814235303	PI:1.000	glutathione S-transferase pi 1	
+501	PHAX	51808	1.81883238100396	PI:1.000	phosphorylated adaptor for RNA export	
+501	KRT14	3861	1.81883238100396	PI:1.000	keratin 14	
+501	GLUD1	2746	1.81883238100396	PI:1.000	glutamate dehydrogenase 1	
+501	SDHB	6390	1.81883238100396	PI:1.000	succinate dehydrogenase complex iron sulfur subunit B	
+505	RBM17	84991	1.81883238083711	PI:1.000	RNA binding motif protein 17	
+505	SAFB2	9667	1.81883238083711	PI:1.000	scaffold attachment factor B2	
+507	ACAT1	38	1.81777077020255	PI:1.000	acetyl-CoA acetyltransferase 1	
+508	NDUFS3	4722	1.81768920753699	PI:1.000	NADH	
+509	ZCCHC3	85364	1.81671325777683	PI:1.000	zinc finger CCHC-type containing 3	
+510	ZNF326	284695	1.81671325766657	PI:1.000	zinc finger protein 326	
+510	DYNC1LI1	51143	1.81671325766657	PI:1.000	dynein cytoplasmic 1 light intermediate chain 1	
+512	PLOD1	5351	1.81565979093223	PI:1.000	procollagen-lysine,2-oxoglutarate 5-dioxygenase 1	
+512	KPNA4	3840	1.81565979093223	PI:1.000	karyopherin subunit alpha 4	
+512	ASPM	259266	1.81565979093223	PI:1.000	assembly factor for spindle microtubules	
+515	EXOSC6	118460	1.81461031793697	PI:1.000	exosome component 6	
+515	KRT16	3868	1.81461031793697	PI:1.000	keratin 16	
+515	TKT	7086	1.81461031793697	PI:1.000	transketolase	
+515	DHX8	1659	1.81461031793697	PI:1.000	DEAH-box helicase 8	
+519	UBE2E2	7325	1.8135647879333	PI:1.000	ubiquitin conjugating enzyme E2 E2	
+519	CSDE1	7812	1.8135647879333	PI:1.000	cold shock domain containing E1	
+521	FARS2	10667	1.81252315275347	PI:1.000	phenylalanyl-tRNA synthetase 2, mitochondrial	
+521	ALDH3A2	224	1.81252315275347	PI:1.000	aldehyde dehydrogenase 3 family member A2	
+521	CCDC22	28952	1.81252315275347	PI:1.000	coiled-coil domain containing 22	
+521	GLMN	11146	1.81252315275347	PI:1.000	glomulin, FKBP associated protein	
+521	TIMM13	26517	1.81252315275347	PI:1.000	translocase of inner mitochondrial membrane 13	
+526	EPPK1	83481	1.81148536262961	PI:1.000	epiplakin 1	
+527	TECR	9524	1.81148536239368	PI:1.000	trans-2,3-enoyl-CoA reductase	
+528	MARS1	4141	1.81045137096712	PI:1.000	methionyl-tRNA synthetase 1	
+528	MAP1B	4131	1.81045137096712	PI:1.000	microtubule associated protein 1B	
+528	PFN1	5216	1.81045137096712	PI:1.000	profilin 1	
+528	PCBD1	5092	1.81045137096712	PI:1.000	pterin-4 alpha-carbinolamine dehydratase 1	
+532	ELP1	8518	1.81045137087095	PI:1.000	elongator acetyltransferase complex subunit 1	
+533	P3H1	64175	1.80942113014396	PI:1.000	prolyl 3-hydroxylase 1	
+533	RPL7L1	285855	1.80942113014396	PI:1.000	ribosomal protein L7 like 1	
+535	DNAJB11	51726	1.80839459536238	PI:1.000	DnaJ heat shock protein family (Hsp40) member B11	
+535	PON2	5445	1.80839459536238	PI:1.000	paraoxonase 2	
+535	LDHB	3945	1.80839459536238	PI:1.000	lactate dehydrogenase B	
+535	CASP1	834	1.80839459536238	PI:1.000	caspase 1	
+539	IPO8	10526	1.80737172106299	PI:1.000	importin 8	
+539	C8orf33	65265	1.80737172106299	PI:1.000	chromosome 8 open reading frame 33	
+539	OPA1	4976	1.80737172106299	PI:1.000	OPA1 mitochondrial dynamin like GTPase	
+539	SAMHD1	25939	1.80737172106299	PI:1.000	SAM and HD domain containing deoxynucleoside triphosphate triphosphohydrolase 1	
+543	MRPL49	740	1.80635246349986	PI:1.000	mitochondrial ribosomal protein L49	
+543	PYCR2	29920	1.80635246349986	PI:1.000	pyrroline-5-carboxylate reductase 2	
+545	RARS1	5917	1.80432462636641	PI:1.000	arginyl-tRNA synthetase 1	
+545	MRPL30	51263	1.80432462636641	PI:1.000	mitochondrial ribosomal protein L30	
+545	MTREX	23517	1.80432462636641	PI:1.000	Mtr4 exosome RNA helicase	
+545	TRMT10C	54931	1.80432462636641	PI:1.000	tRNA methyltransferase 10C, mitochondrial RNase P subunit	
+549	MCM7	4176	1.80348152948856	PI:1.000	minichromosome maintenance complex component 7	
+550	ATP6V1A	523	1.80231074636966	PI:1.000	ATPase H+ transporting V1 subunit A	
+550	HNRNPCL1	343069	1.80231074636966	PI:1.000	heterogeneous nuclear ribonucleoprotein C like 1	
+552	RBM3	5935	1.80130893898266	PI:1.000	RNA binding motif protein 3	
+552	RTCB	51493	1.80130893898266	PI:1.000	RNA 2',3'-cyclic phosphate and 5'-OH ligase	
+554	COPB2	9276	1.80130893897833	PI:1.000	COPI coat complex subunit beta 2	
+555	STRBP	55342	1.79931539108501	PI:1.000	spermatid perinuclear RNA binding protein	
+555	COMMD1	150684	1.79931539108501	PI:1.000	copper metabolism domain containing 1	
+555	MRPS28	28957	1.79931539108501	PI:1.000	mitochondrial ribosomal protein S28	
+555	LRRK1	79705	1.79931539108501	PI:1.000	leucine rich repeat kinase 1	
+555	MRPL21	219927	1.79931539108501	PI:1.000	mitochondrial ribosomal protein L21	
+555	NKAPD1	55216	1.79931539108501	PI:1.000	NKAP domain containing 1	
+561	KRT75	9119	1.79832357356187	PI:1.000	keratin 75	
+562	ABCD3	5825	1.79832357339316	PI:1.000	ATP binding cassette subfamily D member 3	
+562	KRT1	3848	1.79832357339316	PI:1.000	keratin 1	
+562	PKP2	5318	1.79832357339316	PI:1.000	plakophilin 2	
+562	CDC45	8318	1.79832357339316	PI:1.000	cell division cycle 45	
+566	ELAVL2	1993	1.79733501090731	PI:1.000	ELAV like RNA binding protein 2	
+566	PALB2	79728	1.79733501090731	PI:1.000	partner and localizer of BRCA2	
+568	ELOC	6921	1.79648323985602	PI:1.000	elongin C	
+569	EXOSC9	5393	1.79634966619828	PI:1.000	exosome component 9	
+570	CLINT1	9685	1.79634966602747	PI:1.000	clathrin interactor 1	
+571	FLOT2	2319	1.79438848489765	PI:1.000	flotillin 2	
+571	PES1	23481	1.79438848489765	PI:1.000	pescadillo ribosomal biogenesis factor 1	
+573	CAMK2G	818	1.79341257861788	PI:1.000	calcium/calmodulin dependent protein kinase II gamma	
+573	YTHDC2	64848	1.79341257861788	PI:1.000	YTH domain containing 2	
+573	PPP1R15A	23645	1.79341257861788	PI:1.000	protein phosphatase 1 regulatory subunit 15A	
+573	DYNC1I1	1780	1.79341257861788	PI:1.000	dynein cytoplasmic 1 intermediate chain 1	
+577	SND1	27044	1.79243974933757	PI:1.000	staphylococcal nuclease and tudor domain containing 1	
+577	PDCD6	10016	1.79243974933757	PI:1.000	programmed cell death 6	
+577	HTR7	3363	1.79243974933757	PI:1.000	5-hydroxytryptamine receptor 7	
+577	PAIP1	10605	1.79243974933757	PI:1.000	poly(A) binding protein interacting protein 1	
+577	GPATCH4	54865	1.79243974933757	PI:1.000	G-patch domain containing 4	
+582	U2AF1	7307	1.79146996299976	PI:1.000	U2 small nuclear RNA auxiliary factor 1	
+582	UBXN1	51035	1.79146996299976	PI:1.000	UBX domain protein 1	
+582	PCMT1	5110	1.79146996299976	PI:1.000	protein-L-isoaspartate (D-aspartate) O-methyltransferase	
+582	U2SURP	23350	1.79146996299976	PI:1.000	U2 snRNP associated SURP domain containing	
+586	DDX18	8886	1.79146996264331	PI:1.000	DEAD-box helicase 18	
+587	MRPL24	79590	1.79050318681357	PI:1.000	mitochondrial ribosomal protein L24	
+587	SEC23A	10484	1.79050318681357	PI:1.000	SEC23 homolog A, COPII coat complex component	
+589	FBF1	85302	1.79050318673036	PI:1.000	Fas binding factor 1	
+590	PYCR1	5831	1.78953938819416	PI:1.000	pyrroline-5-carboxylate reductase 1	
+590	MAGED2	10916	1.78953938819416	PI:1.000	MAGE family member D2	
+592	BAG5	9529	1.78953938811203	PI:1.000	BAG cochaperone 5	
+593	NUP88	4927	1.78857853474387	PI:1.000	nucleoporin 88	
+594	DNAJB1	3337	1.78762059530187	PI:1.000	DnaJ heat shock protein family (Hsp40) member B1	
+594	ERAL1	26284	1.78762059530187	PI:1.000	Era like 12S mitochondrial rRNA chaperone 1	
+594	XAB2	56949	1.78762059530187	PI:1.000	XPA binding protein 2	
+597	FLNC	2318	1.7866655385145	PI:1.000	filamin C	
+597	NOP58	51602	1.7866655385145	PI:1.000	NOP58 ribonucleoprotein	
+597	DIS3	22894	1.7866655385145	PI:1.000	DIS3 homolog, exosome endoribonuclease and 3'-5' exoribonuclease	
+597	POLRMT	5442	1.7866655385145	PI:1.000	RNA polymerase mitochondrial	
+597	FBXW5	54461	1.7866655385145	PI:1.000	F-box and WD repeat domain containing 5	
+602	USP21	27005	1.78571333460666	PI:1.000	ubiquitin specific peptidase 21	
+602	TARBP2	6895	1.78571333460666	PI:1.000	TARBP2 subunit of RISC loading complex	
+602	TUBB1	81027	1.78571333460666	PI:1.000	tubulin beta 1 class VI	
+602	ALDOA	226	1.78571333460666	PI:1.000	aldolase, fructose-bisphosphate A	
+606	DDX56	54606	1.78476395250811	PI:1.000	DEAD-box helicase 56	
+606	KPNA6	23633	1.78476395250811	PI:1.000	karyopherin subunit alpha 6	
+606	NSF	4905	1.78476395250811	PI:1.000	N-ethylmaleimide sensitive factor, vesicle fusing ATPase	
+606	IMPDH2	3615	1.78476395250811	PI:1.000	inosine monophosphate dehydrogenase 2	
+606	ACIN1	22985	1.78476395250811	PI:1.000	apoptotic chromatin condensation inducer 1	
+611	CLPB	81570	1.78381736378379	PI:1.000	caseinolytic mitochondrial matrix peptidase chaperone subunit B	
+611	ARID1A	8289	1.78381736378379	PI:1.000	AT-rich interaction domain 1A	
+611	KRT2	3849	1.78381736378379	PI:1.000	keratin 2	
+614	SART1	9092	1.78381736345252	PI:1.000	spliceosome associated factor 1, recruiter of U4/U6.U5 tri-snRNP	
+615	PHGDH	26227	1.78287353940254	PI:1.000	phosphoglycerate dehydrogenase	
+615	ELOA	6924	1.78287353940254	PI:1.000	elongin A	
+615	ZFR	51663	1.78287353940254	PI:1.000	zinc finger RNA binding protein	
+615	HNRNPH3	3189	1.78287353940254	PI:1.000	heterogeneous nuclear ribonucleoprotein H3	
+619	MRPL45	84311	1.78193244933705	PI:1.000	mitochondrial ribosomal protein L45	
+620	AGO3	192669	1.78005836410382	PI:1.000	argonaute RISC catalytic component 3	
+621	RBFOX2	23543	1.7791253132849	PI:1.000	RNA binding fox-1 homolog 2	
+621	PRDX3	10935	1.7791253132849	PI:1.000	peroxiredoxin 3	
+621	DHX36	170506	1.7791253132849	PI:1.000	DEAH-box helicase 36	
+621	PHIP	55023	1.7791253132849	PI:1.000	pleckstrin homology domain interacting protein	
+625	WDR48	57599	1.77819488800891	PI:1.000	WD repeat domain 48	
+625	CMTR1	23070	1.77819488800891	PI:1.000	cap methyltransferase 1	
+625	POLDIP2	26073	1.77819488800891	PI:1.000	DNA polymerase delta interacting protein 2	
+625	IARS1	3376	1.77819488800891	PI:1.000	isoleucyl-tRNA synthetase 1	
+629	RFC2	5982	1.77726706112897	PI:1.000	replication factor C subunit 2	
+630	RCN2	5955	1.77634180813466	PI:1.000	reticulocalbin 2	
+630	LDHA	3939	1.77634180813466	PI:1.000	lactate dehydrogenase A	
+630	CLTCL1	8218	1.77634180813466	PI:1.000	clathrin heavy chain like 1	
+633	HSPH1	10808	1.77449891882892	PI:1.000	heat shock protein family H (Hsp110) member 1	
+634	VDAC2	7417	1.77358123248072	PI:1.000	voltage dependent anion channel 2	
+634	MRPL1	65008	1.77358123248072	PI:1.000	mitochondrial ribosomal protein L1	
+634	MRPL37	51253	1.77358123248072	PI:1.000	mitochondrial ribosomal protein L37	

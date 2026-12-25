@@ -1,0 +1,77 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	NEDD4L	23327	4.80012425452702	PI:1.000	NEDD4 like E3 ubiquitin protein ligase	SCNN1A
+2	NEDD4	4734	4.60669193377572	PI:1.000	NEDD4 E3 ubiquitin protein ligase	SCNN1A
+3	SCNN1G	6340	4.54320803076072	PI:1.000	sodium channel epithelial 1 subunit gamma	SCNN1A
+4	SCNN1B	6338	4.52582110215266	PI:1.000	sodium channel epithelial 1 subunit beta	SCNN1A
+5	USP2	9099	3.20762395921107	PI:1.000	ubiquitin specific peptidase 2	SCNN1A
+6	WWP1	11059	3.20575642695937	PI:1.000	WW domain containing E3 ubiquitin protein ligase 1	SCNN1A
+7	CLEC4C	170482	2.72200326706063	PI:1.000	C-type lectin domain family 4 member C	SCNN1A
+8	TSPAN18	90139	2.67865486092057	PI:1.000	tetraspanin 18	SCNN1A
+9	FUT1	2523	2.60276556715362	PI:1.000	fucosyltransferase 1 (H blood group)	SCNN1A
+9	HECW1	23072	2.60276556715362	PI:1.000	HECT, C2 and WW domain containing E3 ubiquitin protein ligase 1	SCNN1A
+11	SGK3	23678	2.58000997720358	PI:1.000	serum/glucocorticoid regulated kinase family member 3	SCNN1A
+12	WNK3	65267	2.55830416033295	PI:1.000	WNK lysine deficient protein kinase 3	SCNN1A
+13	WNK2	65268	2.50799849247325	PI:1.000	WNK lysine deficient protein kinase 2	SCNN1A
+14	CHRNA1	1134	2.50799849194843	PI:1.000	cholinergic receptor nicotinic alpha 1 subunit	SCNN1A
+15	WNK4	65266	2.49853609784081	PI:1.000	WNK lysine deficient protein kinase 4	SCNN1A
+16	SCNN1D	6339	2.48925347178671	PI:1.000	sodium channel epithelial 1 subunit delta	SCNN1A
+17	APOM	55937	2.48925347118492	PI:1.000	apolipoprotein M	SCNN1A
+18	SGK2	10110	2.48014321882224	PI:1.000	serum/glucocorticoid regulated kinase 2	SCNN1A
+19	SERP1	27230	2.3895904561085	PI:1.000	stress associated endoplasmic reticulum protein 1	SCNN1A
+20	COMMD10	51397	2.3602970219769	PI:1.000	COMM domain containing 10	SCNN1A
+21	WWP2	11060	2.34591052303503	PI:1.000	WW domain containing E3 ubiquitin protein ligase 2	SCNN1A
+22	UBE2I	7329	2.34027940698162	PI:1.000	ubiquitin conjugating enzyme E2 I	SCNN1A
+23	ADAM30	11085	2.33936829637364	PI:1.000	ADAM metallopeptidase domain 30	SCNN1A
+24	ITM2C	81618	2.33936829616524	PI:1.000	integral membrane protein 2C	SCNN1A
+25	FCER1A	2205	2.32586915121319	PI:1.000	Fc fragment of IgE receptor Ia	SCNN1A
+26	CHRND	1144	2.29987076855222	PI:1.000	cholinergic receptor nicotinic delta subunit	SCNN1A
+26	UGT1A7	54577	2.29987076855222	PI:1.000	UDP glucuronosyltransferase family 1 member A7	SCNN1A
+28	CD1A	909	2.28117913753073	PI:1.000	CD1a molecule	SCNN1A
+29	CLEC4E	26253	2.27509199394557	PI:1.000	C-type lectin domain family 4 member E	SCNN1A
+30	CST11	140880	2.26312229365347	PI:1.000	cystatin 11	SCNN1A
+31	CST9L	128821	2.23431773515207	PI:1.000	cystatin 9 like	SCNN1A
+32	TSC22D3	1831	2.21774566273086	PI:1.000	TSC22 domain family member 3	SCNN1A
+33	PCSK9	255738	2.18093471801898	PI:1.000	proprotein convertase subtilisin/kexin type 9	SCNN1A
+34	AP1M2	10053	2.1006054595853	PI:1.000	adaptor related protein complex 1 subunit mu 2	SCNN1A
+35	SIGLECL1	284369	2.07929056274587	PI:1.000	SIGLEC family like 1	SCNN1A
+36	SNX3	8724	2.07682961498661	PI:1.000	sorting nexin 3	SCNN1A
+37	CD3E	916	2.07351702431913	PI:1.000	CD3e molecule	SCNN1A
+38	GP9	2815	2.07351702424256	PI:1.000	glycoprotein IX platelet	SCNN1A
+39	ECEL1	9427	2.07168820878499	PI:1.000	endothelin converting enzyme like 1	SCNN1A
+40	EPN1	29924	2.06990270864108	PI:1.000	epsin 1	SCNN1A
+41	NCR3	259197	2.06645236486541	PI:1.000	natural cytotoxicity triggering receptor 3	SCNN1A
+42	SGK1	6446	2.06645236483228	PI:1.000	serum/glucocorticoid regulated kinase 1	SCNN1A
+43	SLURP1	57152	2.06478334403866	PI:1.000	secreted LY6/PLAUR domain containing 1	SCNN1A
+44	PON2	5445	2.06355459174187	PI:1.000	paraoxonase 2	SCNN1A
+45	USP8	9101	2.06314924559475	PI:1.000	ubiquitin specific peptidase 8	SCNN1A
+46	WNK1	65125	2.06115314616891	PI:1.000	WNK lysine deficient protein kinase 1	SCNN1A
+47	BTNL2	56244	2.06115314615655	PI:1.000	butyrophilin like 2	SCNN1A
+48	NRG1	3084	2.06036854732819	PI:1.000	neuregulin 1	SCNN1A
+49	DNAJB9	4189	2.05920590088201	PI:1.000	DnaJ heat shock protein family (Hsp40) member B9	SCNN1A
+50	HYOU1	10525	2.05655657530588	PI:1.000	hypoxia up-regulated 1	SCNN1A
+51	TAFAZZIN	6901	2.05150220772545	PI:1.000	tafazzin, phospholipid-lysophospholipid transacylase	SCNN1A
+52	HLA-G	3135	2.05115269923768	PI:1.000	major histocompatibility complex, class I, G	SCNN1A
+53	CLEC2D	29121	2.04706786913545	PI:1.000	C-type lectin domain family 2 member D	SCNN1A
+54	GGH	8836	2.04542202582036	PI:1.000	gamma-glutamyl hydrolase	SCNN1A
+55	USP10	9100	2.04444940219438	PI:1.000	ubiquitin specific peptidase 10	SCNN1A
+56	HLA-DPB1	3115	2.04444940217814	PI:1.000	major histocompatibility complex, class II, DP beta 1	SCNN1A
+57	TMEM106A	113277	2.04066399695541	PI:1.000	transmembrane protein 106A	SCNN1A
+58	DERL1	79139	2.03974256229635	PI:1.000	derlin 1	SCNN1A
+59	LDLRAD1	388633	2.03913354361133	PI:1.000	low density lipoprotein receptor class A domain containing 1	SCNN1A
+60	HLA-DRB1	3123	2.03297609836369	PI:1.000	major histocompatibility complex, class II, DR beta 1	SCNN1A
+61	SFTPC	6440	2.03269302321603	PI:1.000	surfactant protein C	SCNN1A
+62	HLA-DQA1	3117	2.03101256039998	PI:1.000	major histocompatibility complex, class II, DQ alpha 1	SCNN1A
+63	SDF2L1	23753	2.02588210967178	PI:1.000	stromal cell derived factor 2 like 1	SCNN1A
+64	STX1A	6804	2.02457692074577	PI:1.000	syntaxin 1A	SCNN1A
+65	HLA-DRA	3122	2.02126392587776	PI:1.000	major histocompatibility complex, class II, DR alpha	SCNN1A
+66	PDGFRA	5156	1.99806659472014	PI:1.000	platelet derived growth factor receptor alpha	SCNN1A
+67	TSG101	7251	1.99608162134251	PI:1.000	tumor susceptibility 101	SCNN1A
+68	ITCH	83737	1.9927862506999	PI:1.000	itchy E3 ubiquitin protein ligase	SCNN1A
+69	HGS	9146	1.95475465179741	PI:1.000	hepatocyte growth factor-regulated tyrosine kinase substrate	SCNN1A
+70	HUWE1	10075	1.95433306783711	PI:1.000	HECT, UBA and WWE domain containing E3 ubiquitin protein ligase 1	SCNN1A
+71	RAF1	5894	1.93968520009674	PI:1.000	Raf-1 proto-oncogene, serine/threonine kinase	SCNN1A
+72	UBB	7314	1.93618049569985	PI:1.000	ubiquitin B	SCNN1A
+73	RPS27A	6233	1.9344582505188	PI:1.000	ribosomal protein S27a	SCNN1A
+74	CSNK2A1	1457	1.93348278754256	PI:1.000	casein kinase 2 alpha 1	SCNN1A
+75	UBA52	7311	1.91341641771315	PI:1.000	ubiquitin A-52 residue ribosomal protein fusion product 1	SCNN1A
+76	HNRNPL	3191	1.84410824999331	PI:1.000	heterogeneous nuclear ribonucleoprotein L	SCNN1A

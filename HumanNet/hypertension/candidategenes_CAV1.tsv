@@ -1,0 +1,281 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	CAV2	858	4.55140130440754	PI:1.000	caveolin 2	CAV1
+2	EGFR	1956	4.49580288350939	PI:1.000	epidermal growth factor receptor	CAV1
+3	NOS3	4846	4.39133054311132	PI:1.000	nitric oxide synthase 3	CAV1
+4	PTGS2	5743	4.30979129951997	PI:1.000	prostaglandin-endoperoxide synthase 2	CAV1
+5	TRPC1	7220	4.04816918237665	PI:1.000	transient receptor potential cation channel subfamily C member 1	CAV1
+6	KCNA5	3741	3.90950705854745	PI:1.000	potassium voltage-gated channel subfamily A member 5	CAV1
+7	PTGIS	5740	3.89900394972366	PI:1.000	prostaglandin I2 synthase	CAV1
+8	RCVRN	5957	3.58278734274617	PI:1.000	recoverin	CAV1
+9	KCNA3	3738	3.54711441642307	PI:1.000	potassium voltage-gated channel subfamily A member 3	CAV1
+10	CSK	1445	3.47818256987567	PI:1.000	C-terminal Src kinase	CAV1
+11	ABCB1	5243	3.46125928306616	PI:1.000	ATP binding cassette subfamily B member 1	CAV1
+12	SCP2	6342	3.41295536438755	PI:1.000	sterol carrier protein 2	CAV1
+13	TGFBR1	7046	3.37593535237673	PI:1.000	transforming growth factor beta receptor 1	CAV1
+14	PTPN11	5781	3.36334312063334	PI:1.000	protein tyrosine phosphatase non-receptor type 11	CAV1
+15	CAVIN3	112464	3.30121647650668	PI:1.000	caveolae associated protein 3	CAV1
+16	GJB2	2706	3.16958891772294	PI:1.000	gap junction protein beta 2	CAV1
+17	BMX	660	3.02682831613103	PI:1.000	BMX non-receptor tyrosine kinase	CAV1
+18	GJA1	2697	2.92367254457784	PI:1.000	gap junction protein alpha 1	CAV1
+19	DLC1	10395	2.84929528696262	PI:1.000	DLC1 Rho GTPase activating protein	CAV1
+20	SRC	6714	2.7795558483475	PI:1.000	SRC proto-oncogene, non-receptor tyrosine kinase	CAV1
+21	LRP6	4040	2.74479779148116	PI:1.000	LDL receptor related protein 6	CAV1
+22	F2R	2149	2.7276338027486	PI:1.000	coagulation factor II thrombin receptor	CAV1
+23	CAVIN1	284119	2.56563236779743	PI:1.000	caveolae associated protein 1	CAV1
+24	RASA1	5921	2.51877614605475	PI:1.000	RAS p21 protein activator 1	CAV1
+25	VCP	7415	2.50825540535904	PI:1.000	valosin containing protein	CAV1
+26	GLIPR2	152007	2.46676741177721	PI:1.000	GLI pathogenesis related 2	CAV1
+27	MYRIP	25924	2.43452187638564	PI:1.000	myosin VIIA and Rab interacting protein	CAV1
+28	RAC1	5879	2.43062238839528	PI:1.000	Rac family small GTPase 1	CAV1
+29	KCNN3	3782	2.40422311731522	PI:1.000	potassium calcium-activated channel subfamily N member 3	CAV1
+29	POU3F3	5455	2.40422311731522	PI:1.000	POU class 3 homeobox 3	CAV1
+31	FAS	355	2.35123289036977	PI:1.000	Fas cell surface death receptor	CAV1
+32	NEU3	10825	2.34854341033669	PI:1.000	neuraminidase 3	CAV1
+33	S1PR1	1901	2.30319593107347	PI:1.000	sphingosine-1-phosphate receptor 1	CAV1
+34	PCED1A	64773	2.29826318732198	PI:1.000	PC-esterase domain containing 1A	CAV1
+34	GRK1	6011	2.29826318732198	PI:1.000	G protein-coupled receptor kinase 1	CAV1
+34	MAP1LC3B2	643246	2.29826318732198	PI:1.000	microtubule associated protein 1 light chain 3 beta 2	CAV1
+37	FNDC4	64838	2.27481437762108	PI:1.000	fibronectin type III domain containing 4	CAV1
+38	ABCG1	9619	2.2748143763941	PI:1.000	ATP binding cassette subfamily G member 1	CAV1
+39	JPT1	51155	2.25235401054312	PI:1.000	Jupiter microtubule associated homolog 1	CAV1
+40	INSR	3643	2.24572619842796	PI:1.000	insulin receptor	CAV1
+41	NOSTRIN	115677	2.23079564693785	PI:1.000	nitric oxide synthase trafficking	CAV1
+42	PTGS1	5742	2.21006410554366	PI:1.000	prostaglandin-endoperoxide synthase 1	CAV1
+43	SLC19A1	6573	2.19009355485462	PI:1.000	solute carrier family 19 member 1	CAV1
+44	SLC37A3	84255	2.17082600189745	PI:1.000	solute carrier family 37 member 3	CAV1
+45	AKR1A1	10327	2.13420002656135	PI:1.000	aldo-keto reductase family 1 member A1	CAV1
+45	SLC5A8	160728	2.13420002656135	PI:1.000	solute carrier family 5 member 8	CAV1
+45	MSRB2	22921	2.13420002656135	PI:1.000	methionine sulfoxide reductase B2	CAV1
+48	VDAC1	7416	2.12051974139687	PI:1.000	voltage dependent anion channel 1	CAV1
+49	TMSB10	9168	2.11675494315434	PI:1.000	thymosin beta 10	CAV1
+50	MMGT1	93380	2.09546525460497	PI:1.000	membrane magnesium transporter 1	CAV1
+51	ESD	2098	2.07841540438229	PI:1.000	esterase D	CAV1
+51	CAVIN2	8436	2.07841540438229	PI:1.000	caveolae associated protein 2	CAV1
+51	FAP	2191	2.07841540438229	PI:1.000	fibroblast activation protein alpha	CAV1
+54	SMPD3	55512	2.07656343539881	PI:1.000	sphingomyelin phosphodiesterase 3	CAV1
+55	SLC31A2	1318	2.07475695914429	PI:1.000	solute carrier family 31 member 2	CAV1
+56	PDGFRA	5156	2.07341037689669	PI:1.000	platelet derived growth factor receptor alpha	CAV1
+57	ANXA3	306	2.07299340495041	PI:1.000	annexin A3	CAV1
+58	PROCR	10544	2.07127042182293	PI:1.000	protein C receptor	CAV1
+58	SMPDL3B	27293	2.07127042182293	PI:1.000	sphingomyelin phosphodiesterase acid like 3B	CAV1
+60	SORD	6652	2.06793771174395	PI:1.000	sorbitol dehydrogenase	CAV1
+61	CUEDC2	79004	2.06632417149502	PI:1.000	CUE domain containing 2	CAV1
+62	MLC1	23209	2.06474354061749	PI:1.000	modulator of VRAC current 1	CAV1
+63	PTPN6	5777	2.06384271884842	PI:1.000	protein tyrosine phosphatase non-receptor type 6	CAV1
+64	TSPAN12	23554	2.06319425398229	PI:1.000	tetraspanin 12	CAV1
+65	PRKACA	5566	2.06278037228336	PI:1.000	protein kinase cAMP-activated catalytic subunit alpha	CAV1
+66	KCNMA1	3778	2.06167485868728	PI:1.000	potassium calcium-activated channel subfamily M alpha 1	CAV1
+66	MTAP	4507	2.06167485868728	PI:1.000	methylthioadenosine phosphorylase	CAV1
+68	NR3C2	4306	2.05872043251019	PI:1.000	nuclear receptor subfamily 3 group C member 2	CAV1
+69	ACVRL1	94	2.05587051817815	PI:1.000	activin A receptor like type 1	CAV1
+70	MBOAT1	154141	2.05448205169221	PI:1.000	membrane bound O-acyltransferase domain containing 1	CAV1
+70	RAB27B	5874	2.05448205169221	PI:1.000	RAB27B, member RAS oncogene family	CAV1
+72	ALDH1A3	220	2.05311660673398	PI:1.000	aldehyde dehydrogenase 1 family member A3	CAV1
+73	TXNDC12	51060	2.05177327939827	PI:1.000	thioredoxin domain containing 12	CAV1
+73	CMPK1	51727	2.05177327939827	PI:1.000	cytidine/uridine monophosphate kinase 1	CAV1
+75	RADIL	55698	2.04914962713391	PI:1.000	Rap associating with DIL domain	CAV1
+75	NQO1	1728	2.04914962713391	PI:1.000	NAD(P)H quinone dehydrogenase 1	CAV1
+77	EHD2	30846	2.04786774759913	PI:1.000	EH domain containing 2	CAV1
+77	DMBT1	1755	2.04786774759913	PI:1.000	deleted in malignant brain tumors 1	CAV1
+79	TBCA	6902	2.04660486910685	PI:1.000	tubulin folding cofactor A	CAV1
+80	ABCC1	4363	2.04413346053631	PI:1.000	ATP binding cassette subfamily C member 1	CAV1
+81	TRAF2	7186	2.04320069235065	PI:1.000	TNF receptor associated factor 2	CAV1
+82	SLC6A15	55117	2.0429236916322	PI:1.000	solute carrier family 6 member 15	CAV1
+82	TMSB4X	7114	2.0429236916322	PI:1.000	thymosin beta 4 X-linked	CAV1
+82	DPP4	1803	2.0429236916322	PI:1.000	dipeptidyl peptidase 4	CAV1
+85	TALDO1	6888	2.04173044063526	PI:1.000	transaldolase 1	CAV1
+86	PPARG	5468	2.03654561718992	PI:1.000	peroxisome proliferator activated receptor gamma	CAV1
+87	PLIN1	5346	2.03488926838726	PI:1.000	perilipin 1	CAV1
+88	ATIC	471	2.03271932540926	PI:1.000	5-aminoimidazole-4-carboxamide ribonucleotide formyltransferase/IMP cyclohydrolase	CAV1
+89	ANXA6	309	2.03165326337335	PI:1.000	annexin A6	CAV1
+89	TXNRD1	7296	2.03165326337335	PI:1.000	thioredoxin reductase 1	CAV1
+89	ENDOD1	23052	2.03165326337335	PI:1.000	endonuclease domain containing 1	CAV1
+92	TEK	7010	2.03059933312025	PI:1.000	TEK receptor tyrosine kinase	CAV1
+93	TOM1L1	10040	2.02852653672049	PI:1.000	target of myb1 like 1 membrane trafficking protein	CAV1
+93	SELENOS	55829	2.02852653672049	PI:1.000	selenoprotein S	CAV1
+95	CAV3	859	2.02852653667639	PI:1.000	caveolin 3	CAV1
+96	SARS1	6301	2.0275070396294	PI:1.000	seryl-tRNA synthetase 1	CAV1
+96	KCNH2	3757	2.0275070396294	PI:1.000	potassium voltage-gated channel subfamily H member 2	CAV1
+96	CC2D1A	54862	2.0275070396294	PI:1.000	coiled-coil and C2 domain containing 1A	CAV1
+99	PDE3A	5139	2.02451263634156	PI:1.000	phosphodiesterase 3A	CAV1
+100	TMEM169	92691	2.02451263628305	PI:1.000	transmembrane protein 169	CAV1
+101	G6PD	2539	2.02353495568069	PI:1.000	glucose-6-phosphate dehydrogenase	
+102	PLAA	9373	2.02160875051588	PI:1.000	phospholipase A2 activating protein	
+103	YIPF5	81555	2.01971985326717	PI:1.000	Yip1 domain family member 5	
+104	ACOT7	11332	2.01878884033752	PI:1.000	acyl-CoA thioesterase 7	
+105	SLC5A6	8884	2.01878884017515	PI:1.000	solute carrier family 5 member 6	
+106	PTPN1	5770	2.01784323441002	PI:1.000	protein tyrosine phosphatase non-receptor type 1	
+107	SCARB1	949	2.01604707259158	PI:1.000	scavenger receptor class B member 1	
+108	GJB1	2705	2.01514959652072	PI:1.000	gap junction protein beta 1	
+109	ID1	3397	2.01426003790127	PI:1.000	inhibitor of DNA binding 1, HLH protein	
+109	PRPSAP2	5636	2.01426003790127	PI:1.000	phosphoribosyl pyrophosphate synthetase associated protein 2	
+111	RABL3	285282	2.01163716048794	PI:1.000	RAB, member of RAS oncogene family like 3	
+112	NPEPPS	9520	2.00824093877932	PI:1.000	aminopeptidase puromycin sensitive	
+113	TMEM184A	202915	2.00334452941164	PI:1.000	transmembrane protein 184A	
+114	PRPSAP1	5635	2.00176114915162	PI:1.000	phosphoribosyl pyrophosphate synthetase associated protein 1	
+115	ATP4A	495	2.000978089298	PI:1.000	ATPase H+/K+ transporting subunit alpha	
+115	PTPA	5524	2.000978089298	PI:1.000	protein phosphatase 2 phosphatase activator	
+117	BMPR2	659	1.99790096961328	PI:1.000	bone morphogenetic protein receptor type 2	
+118	MAPK1	5594	1.99675689611649	PI:1.000	mitogen-activated protein kinase 1	
+119	PRKACG	5568	1.99344026704603	PI:1.000	protein kinase cAMP-activated catalytic subunit gamma	
+120	ANKRD13A	88455	1.9919919284588	PI:1.000	ankyrin repeat domain 13A	
+121	MMP14	4323	1.99199192842211	PI:1.000	matrix metallopeptidase 14	
+122	CAPN2	824	1.98985342269041	PI:1.000	calpain 2	
+123	AR	367	1.98920304733973	PI:1.000	androgen receptor	
+124	SLC22A9	114571	1.98914936558504	PI:1.000	solute carrier family 22 member 9	
+124	PLD1	5337	1.98914936558504	PI:1.000	phospholipase D1	
+126	HK1	3098	1.98844958188981	PI:1.000	hexokinase 1	
+127	PPP2CA	5515	1.98824966798127	PI:1.000	protein phosphatase 2 catalytic subunit alpha	
+128	ATG12	9140	1.98775400549417	PI:1.000	autophagy related 12	
+129	ABL1	25	1.98710995340305	PI:1.000	ABL proto-oncogene 1, non-receptor tyrosine kinase	
+130	PLD2	5338	1.98706257076216	PI:1.000	phospholipase D2	
+130	USP5	8078	1.98706257076216	PI:1.000	ubiquitin specific peptidase 5	
+132	IVNS1ABP	10625	1.98569187486855	PI:1.000	influenza virus NS1A binding protein	
+132	STK38	11329	1.98569187486855	PI:1.000	serine/threonine kinase 38	
+134	ABL2	27	1.98299749149977	PI:1.000	ABL proto-oncogene 2, non-receptor tyrosine kinase	
+134	MTHFD1	4522	1.98299749149977	PI:1.000	methylenetetrahydrofolate dehydrogenase, cyclohydrolase and formyltetrahydrofolate synthetase 1	
+136	COX6B1	1340	1.98233335394421	PI:1.000	cytochrome c oxidase subunit 6B1	
+137	RAB2A	5862	1.98167288994681	PI:1.000	RAB2A, member RAS oncogene family	
+138	SUMO3	6612	1.97906673495572	PI:1.000	small ubiquitin like modifier 3	
+138	ATP6V0A2	23545	1.97906673495572	PI:1.000	ATPase H+ transporting V0 subunit a2	
+140	FGFR1OP2	26127	1.97714822369992	PI:1.000	FGFR1 oncogene partner 2	
+140	DNM1	1759	1.97714822369992	PI:1.000	dynamin 1	
+142	MIS18A	54069	1.97651534706655	PI:1.000	MIS18 kinetochore protein A	
+143	GRB7	2886	1.97525926705476	PI:1.000	growth factor receptor bound protein 7	
+144	AK4	205	1.97463597814777	PI:1.000	adenylate kinase 4	
+145	NCF1	653361	1.97339869489374	PI:1.000	neutrophil cytosolic factor 1	
+146	GARRE1	9710	1.97278462004517	PI:1.000	granule associated Rac and RHOG effector 1	
+147	NGFR	4804	1.97278462002431	PI:1.000	nerve growth factor receptor	
+148	TMEM63B	55362	1.97217353755093	PI:1.000	transmembrane protein 63B	
+149	STIM1	6786	1.96975837447452	PI:1.000	stromal interaction molecule 1	
+149	BID	637	1.96975837447452	PI:1.000	BH3 interacting domain death agonist	
+151	CAPN1	823	1.96916169375723	PI:1.000	calpain 1	
+152	CYB5R3	1727	1.96856778635161	PI:1.000	cytochrome b5 reductase 3	
+152	NF1	4763	1.96856778635161	PI:1.000	neurofibromin 1	
+154	SLC25A51	92014	1.96797661851944	PI:1.000	solute carrier family 25 member 51	
+155	UFD1	7353	1.9673881572996	PI:1.000	ubiquitin recognition factor in ER associated degradation 1	
+156	ETFB	2109	1.96680236941681	PI:1.000	electron transfer flavoprotein subunit beta	
+156	TLR4	7099	1.96680236941681	PI:1.000	toll like receptor 4	
+158	MALL	7851	1.96506072883488	PI:1.000	mal, T cell differentiation protein like	
+159	EDNRB	1910	1.96448531979585	PI:1.000	endothelin receptor type B	
+160	DAG1	1605	1.9627740895651	PI:1.000	dystroglycan 1	
+161	UBXN7	26043	1.9622085823369	PI:1.000	UBX domain protein 7	
+162	PTPRF	5792	1.96052638272428	PI:1.000	protein tyrosine phosphatase receptor type F	
+163	FLOT2	2319	1.95997033405667	PI:1.000	flotillin 2	
+164	REEP4	80346	1.95886510801616	PI:1.000	receptor accessory protein 4	
+165	PPM1G	5496	1.95831588033866	PI:1.000	protein phosphatase, Mg2+/Mn2+ dependent 1G	
+166	DNAJB1	3337	1.95614097151154	PI:1.000	DnaJ heat shock protein family (Hsp40) member B1	
+167	FLOT1	10211	1.95560262739793	PI:1.000	flotillin 1	
+167	SH2D3C	10044	1.95560262739793	PI:1.000	SH2 domain containing 3C	
+169	RHOC	389	1.95453223920674	PI:1.000	ras homolog family member C	
+169	YIPF3	25844	1.95453223920674	PI:1.000	Yip1 domain family member 3	
+171	SLC22A4	6583	1.9534701064714	PI:1.000	solute carrier family 22 member 4	
+172	RABGEF1	27342	1.95294208221009	PI:1.000	RAB guanine nucleotide exchange factor 1	
+173	TACR1	6869	1.95136992997545	PI:1.000	tachykinin receptor 1	
+174	LPAR4	2846	1.9482774950886	PI:1.000	lysophosphatidic acid receptor 4	
+174	VDAC2	7417	1.9482774950886	PI:1.000	voltage dependent anion channel 2	
+176	SQSTM1	8878	1.94726231541144	PI:1.000	sequestosome 1	
+177	NOS2	4843	1.94726150063533	PI:1.000	nitric oxide synthase 2	
+178	ITPR3	3710	1.94675620085266	PI:1.000	inositol 1,4,5-trisphosphate receptor type 3	
+178	CHRM5	1133	1.94675620085266	PI:1.000	cholinergic receptor muscarinic 5	
+180	SLC25A1	6576	1.94475258602469	PI:1.000	solute carrier family 25 member 1	
+181	PPP2R1B	5519	1.94376109823761	PI:1.000	protein phosphatase 2 scaffold subunit Abeta	
+182	VCL	7414	1.94326787790323	PI:1.000	vinculin	
+183	RAB5C	5878	1.94277631936906	PI:1.000	RAB5C, member RAS oncogene family	
+184	BCAP31	10134	1.94228640734765	PI:1.000	B cell receptor associated protein 31	
+184	GRB10	2887	1.94228640734765	PI:1.000	growth factor receptor bound protein 10	
+186	GOLT1B	51026	1.94131146278375	PI:1.000	golgi transport 1B	
+187	PRKAR2A	5576	1.94082640055686	PI:1.000	protein kinase cAMP-dependent type II regulatory subunit alpha	
+188	PRKACB	5567	1.94034292546407	PI:1.000	protein kinase cAMP-activated catalytic subunit beta	
+189	TAS2R19	259294	1.93842461921899	PI:1.000	taste 2 receptor member 19	
+190	WASL	8976	1.93794887220065	PI:1.000	WASP like actin nucleation promoting factor	
+191	RPS6KA2	6196	1.93559245155936	PI:1.000	ribosomal protein S6 kinase A2	
+192	GLP1R	2740	1.93512554118178	PI:1.000	glucagon like peptide 1 receptor	
+193	ATG5	9474	1.93466005972711	PI:1.000	autophagy related 5	
+194	LPAR6	10161	1.93419599545585	PI:1.000	lysophosphatidic acid receptor 6	
+195	DERL1	79139	1.93281218466788	PI:1.000	derlin 1	
+196	TOLLIP	54472	1.93189651439264	PI:1.000	toll interacting protein	
+197	GRK2	156	1.93053308936971	PI:1.000	G protein-coupled receptor kinase 2	
+198	PRPS2	5634	1.93008125883379	PI:1.000	phosphoribosyl pyrophosphate synthetase 2	
+199	BTK	695	1.9296307325764	PI:1.000	Bruton tyrosine kinase	
+200	SERPINH1	871	1.92963073250794	PI:1.000	serpin family H member 1	
+201	CHRM3	1131	1.92695439047968	PI:1.000	cholinergic receptor muscarinic 3	
+202	TSC2	7249	1.9265127092432	PI:1.000	TSC complex subunit 2	
+203	SUN2	25777	1.92432247624655	PI:1.000	Sad1 and UNC84 domain containing 2	
+204	AQP3	360	1.92259154858552	PI:1.000	aquaporin 3 (Gill blood group)	
+205	BMPR1A	657	1.92216169531066	PI:1.000	bone morphogenetic protein receptor type 1A	
+206	PIK3CB	5291	1.92045354054612	PI:1.000	phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit beta	
+207	TFRC	7037	1.92002927516314	PI:1.000	transferrin receptor	
+207	TMEM216	51259	1.92002927516314	PI:1.000	transmembrane protein 216	
+209	TRADD	8717	1.91960610295321	PI:1.000	TNFRSF1A associated via death domain	
+210	VAV2	7410	1.91918401594649	PI:1.000	vav guanine nucleotide exchange factor 2	
+211	GAB1	2549	1.91876300610187	PI:1.000	GRB2 associated binding protein 1	
+211	PDIA3	2923	1.91876300610187	PI:1.000	protein disulfide isomerase family A member 3	
+213	LATS1	9113	1.91876300594645	PI:1.000	large tumor suppressor kinase 1	
+214	MCL1	4170	1.91750636326713	PI:1.000	MCL1 apoptosis regulator, BCL2 family member	
+215	P2RY10	27334	1.91708958562555	PI:1.000	P2Y receptor family member 10	
+216	PRPS1	5631	1.91420083826422	PI:1.000	phosphoribosyl pyrophosphate synthetase 1	
+217	FASN	2194	1.9133844927249	PI:1.000	fatty acid synthase	
+218	P2RY12	64805	1.91257205116431	PI:1.000	purinergic receptor P2Y12	
+219	TRIM33	51592	1.91216727782552	PI:1.000	tripartite motif containing 33	
+220	THRAP3	9967	1.9105576824708	PI:1.000	thyroid hormone receptor associated protein 3	
+221	TNFRSF1B	7133	1.90777649715485	PI:1.000	TNF receptor superfamily member 1B	
+222	TEX101	83639	1.90698996120454	PI:1.000	testis expressed 101	
+223	TNS2	23371	1.90620693489261	PI:1.000	tensin 2	
+224	PTCH1	5727	1.90387847069513	PI:1.000	patched 1	
+225	CYCS	54205	1.90349334287137	PI:1.000	cytochrome c, somatic	
+226	RAB7A	7879	1.90310904355806	PI:1.000	RAB7A, member RAS oncogene family	
+227	HTR2C	3358	1.90082036505625	PI:1.000	5-hydroxytryptamine receptor 2C	
+228	PDGFRB	5159	1.90044172478907	PI:1.000	platelet derived growth factor receptor beta	
+229	CSNK1D	1453	1.89968680601248	PI:1.000	casein kinase 1 delta	
+230	ADCY5	111	1.89856026063685	PI:1.000	adenylate cyclase 5	
+231	TPT1	7178	1.89706889412482	PI:1.000	tumor protein, translationally-controlled 1	
+232	GRK5	2869	1.89632771288412	PI:1.000	G protein-coupled receptor kinase 5	
+233	ARIH1	25820	1.89448761180837	PI:1.000	ariadne RBR E3 ubiquitin protein ligase 1	
+234	PHB2	11331	1.89412176105381	PI:1.000	prohibitin 2	
+235	DBN1	1627	1.89230312512023	PI:1.000	drebrin 1	
+235	BSG	682	1.89230312512023	PI:1.000	basigin (Ok blood group)	
+237	NPC1	4864	1.88765461040321	PI:1.000	NPC intracellular cholesterol transporter 1	
+238	ADCY6	112	1.8848486955193	PI:1.000	adenylate cyclase 6	
+239	EMC1	23065	1.8838067671673	PI:1.000	ER membrane protein complex subunit 1	
+240	UBXN6	80700	1.88311519543721	PI:1.000	UBX domain protein 6	
+241	LIMA1	51474	1.8820823449721	PI:1.000	LIM domain and actin binding 1	
+242	TGFBR2	7048	1.87935393473195	PI:1.000	transforming growth factor beta receptor 2	
+243	FAF2	23197	1.87834024860281	PI:1.000	Fas associated factor family member 2	
+244	LAMP1	3916	1.87599446589123	PI:1.000	lysosomal associated membrane protein 1	
+245	DNM2	1785	1.87499730329911	PI:1.000	dynamin 2	
+246	IRAK1	3654	1.86782710253733	PI:1.000	interleukin 1 receptor associated kinase 1	
+247	AGTR1	185	1.86527872484105	PI:1.000	angiotensin II receptor type 1	
+248	VAPA	9218	1.86433078766487	PI:1.000	VAMP associated protein A	
+249	TMEM17	200728	1.8627600089843	PI:1.000	transmembrane protein 17	
+250	OCIAD1	54940	1.86182292356978	PI:1.000	OCIA domain containing 1	
+251	AXIN1	8312	1.86151144681304	PI:1.000	axin 1	
+252	ITCH	83737	1.85965174668189	PI:1.000	itchy E3 ubiquitin protein ligase	
+253	NR3C1	2908	1.85416356423518	PI:1.000	nuclear receptor subfamily 3 group C member 1	
+254	CTNNB1	1499	1.85394905208178	PI:1.000	catenin beta 1	
+255	PAK1	5058	1.85386252532796	PI:1.000	p21 (RAC1) activated kinase 1	
+256	NEDD8	4738	1.84529794547184	PI:1.000	NEDD8 ubiquitin like modifier	
+257	PLCG1	5335	1.83646973991391	PI:1.000	phospholipase C gamma 1	
+258	HSP90AA1	3320	1.8333204205686	PI:1.000	heat shock protein 90 alpha family class A member 1	
+259	HDAC6	10013	1.83313519213848	PI:1.000	histone deacetylase 6	
+260	MAPK3	5595	1.83258368846489	PI:1.000	mitogen-activated protein kinase 3	
+261	PRNP	5621	1.8282138982488	PI:1.000	prion protein	
+262	PIK3CA	5290	1.82794322534072	PI:1.000	phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha	
+263	SNCA	6622	1.82659405922163	PI:1.000	synuclein alpha	
+264	UBE2N	7334	1.82525180265958	PI:1.000	ubiquitin conjugating enzyme E2 N	
+265	DYNLL1	8655	1.82232259458979	PI:1.000	dynein light chain LC8-type 1	
+266	TNF	7124	1.82152927185589	PI:1.000	tumor necrosis factor	
+267	RAD18	56852	1.82047513604369	PI:1.000	RAD18 E3 ubiquitin protein ligase	
+268	CLTC	1213	1.81994960852775	PI:1.000	clathrin heavy chain	
+269	RPA3	6119	1.81269621528019	PI:1.000	replication protein A3	
+270	RHOA	387	1.80687554336347	PI:1.000	ras homolog family member A	
+271	LGALS9	3965	1.80537634789604	PI:1.000	galectin 9	
+272	TARDBP	23435	1.80116994762176	PI:1.000	TAR DNA binding protein	
+273	BAG2	9532	1.79945514932404	PI:1.000	BAG cochaperone 2	
+274	MAP1LC3B	81631	1.79847966314384	PI:1.000	microtubule associated protein 1 light chain 3 beta	
+275	SUMO2	6613	1.79078645768908	PI:1.000	small ubiquitin like modifier 2	
+276	UBE2M	9040	1.7849057327472	PI:1.000	ubiquitin conjugating enzyme E2 M	
+277	NUPR1	26471	1.78351035375617	PI:1.000	nuclear protein 1, transcriptional regulator	
+278	RPA2	6118	1.77730406004029	PI:1.000	replication protein A2	
+279	CHMP4B	128866	1.7752608950577	PI:1.000	charged multivesicular body protein 4B	
+280	PSMD14	10213	1.77458259439501	PI:1.000	proteasome 26S subunit, non-ATPase 14	

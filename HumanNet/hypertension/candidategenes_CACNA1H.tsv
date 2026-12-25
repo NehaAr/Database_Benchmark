@@ -1,0 +1,16 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	USP5	8078	4.43795067665831	PI:1.000	ubiquitin specific peptidase 5	CACNA1H
+2	KLHL1	57626	3.24158218492815	PI:1.000	kelch like family member 1	CACNA1H
+3	MAPK15	225689	3.16674168874907	PI:1.000	mitogen-activated protein kinase 15	CACNA1H
+4	KCND2	3751	3.10600391851097	PI:1.000	potassium voltage-gated channel subfamily D member 2	CACNA1H
+5	PCDH10	57575	2.97431009955955	PI:1.000	protocadherin 10	CACNA1H
+6	CAV3	859	2.95102988580024	PI:1.000	caveolin 3	CACNA1H
+7	PPP3CB	5532	2.88100698437856	PI:1.000	protein phosphatase 3 catalytic subunit beta	CACNA1H
+8	KDM5B	10765	2.86257639974921	PI:1.000	lysine demethylase 5B	CACNA1H
+9	NCAM1	4684	2.78711801022879	PI:1.000	neural cell adhesion molecule 1	CACNA1H
+10	CCR4	1233	2.49909505225806	PI:1.000	C-C motif chemokine receptor 4	CACNA1H
+11	GAN	8139	2.4896301412816	PI:1.000	gigaxonin	CACNA1H
+12	TTYH1	57348	2.43217068923007	PI:1.000	tweety family member 1	CACNA1H
+13	NEK4	6787	2.15829362895495	PI:1.000	NIMA related kinase 4	CACNA1H
+14	HNRNPL	3191	2.01698276619743	PI:1.000	heterogeneous nuclear ribonucleoprotein L	CACNA1H
+15	VIRMA	25962	1.98192525927688	PI:1.000	vir like m6A methyltransferase associated	CACNA1H

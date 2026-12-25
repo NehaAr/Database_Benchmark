@@ -1,0 +1,29 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	KLHL3	26249	4.84397990125685	PI:1.000	kelch like family member 3	WNK4
+2	KLHL2	11275	3.81789411948771	PI:1.000	kelch like family member 2	WNK4
+3	SGK1	6446	3.78538142515744	PI:1.000	serum/glucocorticoid regulated kinase 1	WNK4
+4	NEDD4L	23327	3.43999918745723	PI:1.000	NEDD4 like E3 ubiquitin protein ligase	WNK4
+5	SGK3	23678	2.89900994902378	PI:1.000	serum/glucocorticoid regulated kinase family member 3	WNK4
+6	SCNN1D	6339	2.82366284606809	PI:1.000	sodium channel epithelial 1 subunit delta	WNK4
+7	SGK2	10110	2.81609095550972	PI:1.000	serum/glucocorticoid regulated kinase 2	WNK4
+8	SCNN1G	6340	2.75999352915443	PI:1.000	sodium channel epithelial 1 subunit gamma	WNK4
+9	SCNN1B	6338	2.69884069710503	PI:1.000	sodium channel epithelial 1 subunit beta	WNK4
+10	CUL3	8452	2.67296914494317	PI:1.000	cullin 3	WNK4
+11	STK39	27347	2.62529920494384	PI:1.000	serine/threonine kinase 39	WNK4
+12	TSC22D3	1831	2.59707735576766	PI:1.000	TSC22 domain family member 3	WNK4
+13	SCNN1A	6337	2.49853609784081	PI:1.000	sodium channel epithelial 1 subunit alpha	WNK4
+14	OXSR1	9943	2.48390494997024	PI:1.000	oxidative stress responsive kinase 1	WNK4
+15	BCL6	604	2.18018754215176	PI:1.000	BCL6 transcription repressor	WNK4
+16	WWP1	11059	2.1050506107014	PI:1.000	WW domain containing E3 ubiquitin protein ligase 1	WNK4
+17	HMGB1	3146	2.05994161056634	PI:1.000	high mobility group box 1	WNK4
+18	RAF1	5894	2.01660085723676	PI:1.000	Raf-1 proto-oncogene, serine/threonine kinase	WNK4
+19	UBB	7314	2.01398503134135	PI:1.000	ubiquitin B	WNK4
+20	RPS27A	6233	2.01270207186059	PI:1.000	ribosomal protein S27a	WNK4
+21	AKT1	207	2.00075643297533	PI:1.000	AKT serine/threonine kinase 1	WNK4
+22	UBA52	7311	1.99715858768252	PI:1.000	ubiquitin A-52 residue ribosomal protein fusion product 1	WNK4
+23	YWHAQ	10971	1.99645293831123	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein theta	WNK4
+24	HSP90AB1	3326	1.98773354139714	PI:1.000	heat shock protein 90 alpha family class B member 1	WNK4
+25	YWHAZ	7534	1.97343230776208	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta	WNK4
+26	HSP90AA1	3320	1.94673686941335	PI:1.000	heat shock protein 90 alpha family class A member 1	WNK4
+27	ESR2	2100	1.90402887608793	PI:1.000	estrogen receptor 2	WNK4
+28	UBC	7316	1.89743755964621	PI:1.000	ubiquitin C	WNK4

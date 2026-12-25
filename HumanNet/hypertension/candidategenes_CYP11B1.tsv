@@ -1,0 +1,5 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	CYP11B2	1585	3.7967519772762	PI:1.000	cytochrome P450 family 11 subfamily B member 2	CYP11B1
+2	POMC	5443	2.86603579826579	PI:1.000	proopiomelanocortin	CYP11B1
+3	CIT	11113	2.32236338767242	PI:1.000	citron rho-interacting serine/threonine kinase	CYP11B1
+4	KIF14	9928	2.21981335628541	PI:1.000	kinesin family member 14	CYP11B1

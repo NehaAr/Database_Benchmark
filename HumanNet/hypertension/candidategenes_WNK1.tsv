@@ -1,0 +1,124 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	KLHL3	26249	4.6015214150694	PI:1.000	kelch like family member 3	WNK1
+2	OXSR1	9943	4.40489310592347	PI:1.000	oxidative stress responsive kinase 1	WNK1
+3	NEDD4L	23327	4.11347671402627	PI:1.000	NEDD4 like E3 ubiquitin protein ligase	WNK1
+4	KLHL2	11275	4.06587214334913	PI:1.000	kelch like family member 2	WNK1
+5	SGK1	6446	4.03277997408985	PI:1.000	serum/glucocorticoid regulated kinase 1	WNK1
+6	FHL3	2275	3.75059172562605	PI:1.000	four and a half LIM domains 3	WNK1
+7	PRKAR1B	5575	3.16051319607554	PI:1.000	protein kinase cAMP-dependent type I regulatory subunit beta	WNK1
+8	ZNF839	55778	2.94655464751345	PI:1.000	zinc finger protein 839	WNK1
+9	IRAG2	4033	2.91037501384836	PI:1.000	inositol 1,4,5-triphosphate receptor associated 2	WNK1
+10	PLEC	5339	2.89197070389419	PI:1.000	plectin	WNK1
+11	METTL6	131965	2.74299209699093	PI:1.000	methyltransferase 6, methylcytidine	WNK1
+12	RIPOR2	9750	2.65946754382696	PI:1.000	RHO family interacting cell polarization regulator 2	WNK1
+13	RAP1GAP2	23108	2.60564274763852	PI:1.000	RAP1 GTPase activating protein 2	WNK1
+14	SYNPO2	171024	2.58900979344108	PI:1.000	synaptopodin 2	WNK1
+15	HIVEP2	3097	2.54236968638648	PI:1.000	HIVEP zinc finger 2	WNK1
+16	CGNL1	84952	2.52778467394297	PI:1.000	cingulin like 1	WNK1
+17	CLTC	1213	2.52737726227924	PI:1.000	clathrin heavy chain	WNK1
+18	HAO2	51179	2.51362783406606	PI:1.000	hydroxyacid oxidase 2	WNK1
+18	RASAL3	64926	2.51362783406606	PI:1.000	RAS protein activator like 3	WNK1
+20	SGK3	23678	2.43633304406101	PI:1.000	serum/glucocorticoid regulated kinase family member 3	WNK1
+21	RANGRF	29098	2.37994908381855	PI:1.000	RAN guanine nucleotide release factor	WNK1
+21	MSL2	55167	2.37994908381855	PI:1.000	MSL complex subunit 2	WNK1
+21	SIMC1	375484	2.37994908381855	PI:1.000	SUMO interacting motifs containing 1	WNK1
+24	TNS1	7145	2.36938335884934	PI:1.000	tensin 1	WNK1
+25	WNK2	65268	2.35902996855474	PI:1.000	WNK lysine deficient protein kinase 2	WNK1
+26	SCNN1D	6339	2.33892420811151	PI:1.000	sodium channel epithelial 1 subunit delta	WNK1
+27	SGK2	10110	2.3291552946124	PI:1.000	serum/glucocorticoid regulated kinase 2	WNK1
+28	AAMP	14	2.31956553269191	PI:1.000	angio associated migratory cell protein	WNK1
+29	ZNF106	64397	2.27407183692267	PI:1.000	zinc finger protein 106	WNK1
+30	SCNN1G	6340	2.25691166405629	PI:1.000	sodium channel epithelial 1 subunit gamma	WNK1
+31	AAK1	22848	2.23215851019516	PI:1.000	AP2 associated kinase 1	WNK1
+32	ME2	4200	2.22415358889095	PI:1.000	malic enzyme 2	WNK1
+33	MPHOSPH9	10198	2.21626522742646	PI:1.000	M-phase phosphoprotein 9	WNK1
+34	SCNN1B	6338	2.1784509480159	PI:1.000	sodium channel epithelial 1 subunit beta	WNK1
+35	KIAA0232	9778	2.16402677068213	PI:1.000	KIAA0232	WNK1
+36	FHOD1	29109	2.13626166915639	PI:1.000	formin homology 2 domain containing 1	WNK1
+37	MADD	8567	2.1295322073252	PI:1.000	MAP kinase activating death domain	WNK1
+38	AARSD1	80755	2.10981788332197	PI:1.000	alanyl-tRNA synthetase domain containing 1	WNK1
+39	STAMBPL1	57559	2.08456730130979	PI:1.000	STAM binding protein like 1	WNK1
+39	STK39	27347	2.08456730130979	PI:1.000	serine/threonine kinase 39	WNK1
+41	SERPINB13	5275	2.07828263796334	PI:1.000	serpin family B member 13	WNK1
+42	FAM53C	51307	2.07757346766749	PI:1.000	family with sequence similarity 53 member C	WNK1
+43	TSC22D3	1831	2.07617539779774	PI:1.000	TSC22 domain family member 3	WNK1
+44	FAM13B	51306	2.07548619719435	PI:1.000	family with sequence similarity 13 member B	WNK1
+45	CLTB	1212	2.06955413031674	PI:1.000	clathrin light chain B	WNK1
+46	YWHAB	7529	2.06847158937825	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein beta	WNK1
+47	SLC9A1	6548	2.06767575698543	PI:1.000	solute carrier family 9 member A1	WNK1
+48	ITPRID2	6744	2.06705970518204	PI:1.000	ITPR interacting domain containing 2	WNK1
+49	HDAC9	9734	2.0634626971912	PI:1.000	histone deacetylase 9	WNK1
+50	SCNN1A	6337	2.06115314616891	PI:1.000	sodium channel epithelial 1 subunit alpha	WNK1
+51	GLIS2	84662	2.06115314615655	PI:1.000	GLIS family zinc finger 2	WNK1
+52	GSTM3	2947	2.05835731513966	PI:1.000	glutathione S-transferase mu 3	WNK1
+53	HMGN2	3151	2.05355582624003	PI:1.000	high mobility group nucleosomal binding domain 2	WNK1
+54	CHCHD4	131474	2.05252586906579	PI:1.000	coiled-coil-helix-coiled-coil-helix domain containing 4	WNK1
+55	EPB41L2	2037	2.05150850969724	PI:1.000	erythrocyte membrane protein band 4.1 like 2	WNK1
+56	YWHAG	7532	2.05127837608939	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein gamma	WNK1
+57	PFKP	5214	2.04951013066444	PI:1.000	phosphofructokinase, platelet	WNK1
+58	TGM2	7052	2.04471080189941	PI:1.000	transglutaminase 2	WNK1
+59	CSDE1	7812	2.04286351176934	PI:1.000	cold shock domain containing E1	WNK1
+60	GAK	2580	2.04195432595782	PI:1.000	cyclin G associated kinase	WNK1
+61	TULP3	7289	2.04195432595689	PI:1.000	TUB like protein 3	WNK1
+62	CIAO2B	51647	2.04150324158234	PI:1.000	cytosolic iron-sulfur assembly component 2B	WNK1
+63	WWTR1	25937	2.04060794324894	PI:1.000	WW domain containing transcription regulator 1	WNK1
+64	PICALM	8301	2.03840848394117	PI:1.000	phosphatidylinositol binding clathrin assembly protein	WNK1
+65	TSC22D4	81628	2.03754365908689	PI:1.000	TSC22 domain family member 4	WNK1
+66	ZYX	7791	2.03668708031617	PI:1.000	zyxin	WNK1
+67	PVR	5817	2.03292955913543	PI:1.000	PVR cell adhesion molecule	WNK1
+68	FLNC	2318	2.03130775116578	PI:1.000	filamin C	WNK1
+69	BAG1	573	2.0281465848769	PI:1.000	BAG cochaperone 1	WNK1
+70	GTSE1	51512	2.02737264599732	PI:1.000	G2 and S-phase expressed 1	WNK1
+71	TSC22D1	8848	2.02698803826631	PI:1.000	TSC22 domain family member 1	WNK1
+72	MLF1	4291	2.02698803815008	PI:1.000	myeloid leukemia factor 1	WNK1
+73	CHAF1A	10036	2.0258434726607	PI:1.000	chromatin assembly factor 1 subunit A	WNK1
+74	SYNPO	11346	2.0254649858284	PI:1.000	synaptopodin	WNK1
+75	E2F3	1871	2.02212406687133	PI:1.000	E2F transcription factor 3	WNK1
+76	HSPA8	3312	2.02064380765246	PI:1.000	heat shock protein family A (Hsp70) member 8	WNK1
+77	RMND5A	64795	2.01854171028171	PI:1.000	required for meiotic nuclear division 5 homolog A	WNK1
+78	BAG4	9530	2.0174918920337	PI:1.000	BAG cochaperone 4	WNK1
+79	RANBP9	10048	2.01407001495437	PI:1.000	RAN binding protein 9	WNK1
+80	LCP2	3937	2.00755276635257	PI:1.000	lymphocyte cytosolic protein 2	WNK1
+81	WWP1	11059	1.99876653170353	PI:1.000	WW domain containing E3 ubiquitin protein ligase 1	WNK1
+82	S100P	6286	1.99847593473663	PI:1.000	S100 calcium binding protein P	WNK1
+83	UPF2	26019	1.9976087234463	PI:1.000	UPF2 regulator of nonsense mediated mRNA decay	WNK1
+84	BAD	572	1.99448580334046	PI:1.000	BCL2 associated agonist of cell death	WNK1
+85	CENPJ	55835	1.99420618842656	PI:1.000	centromere protein J	WNK1
+86	MMS19	64210	1.99172038482144	PI:1.000	MMS19 homolog, cytosolic iron-sulfur assembly component	WNK1
+86	TNRC6A	27327	1.99172038482144	PI:1.000	trinucleotide repeat containing adaptor 6A	WNK1
+88	APBB1	322	1.989555513111	PI:1.000	amyloid beta precursor protein binding family B member 1	WNK1
+89	RMDN3	55177	1.98848819765967	PI:1.000	regulator of microtubule dynamics 3	WNK1
+90	PRKAR1A	5573	1.98795821475219	PI:1.000	protein kinase cAMP-dependent type I regulatory subunit alpha	WNK1
+91	TNFAIP3	7128	1.98380284551322	PI:1.000	TNF alpha induced protein 3	WNK1
+92	MAP2K1	5604	1.98380284549617	PI:1.000	mitogen-activated protein kinase kinase 1	WNK1
+93	EEF1AKMT3	25895	1.97495040851728	PI:1.000	EEF1A lysine methyltransferase 3	WNK1
+94	SPDL1	54908	1.97330100242422	PI:1.000	spindle apparatus coiled-coil protein 1	WNK1
+95	OCRL	4952	1.97213604752383	PI:1.000	OCRL inositol polyphosphate-5-phosphatase	WNK1
+96	EIF3A	8661	1.9705230138787	PI:1.000	eukaryotic translation initiation factor 3 subunit A	WNK1
+97	ARAF	369	1.95913318243276	PI:1.000	A-Raf proto-oncogene, serine/threonine kinase	WNK1
+98	FHL2	2274	1.94708708672772	PI:1.000	four and a half LIM domains 2	WNK1
+99	MYH9	4627	1.9416132151663	PI:1.000	myosin heavy chain 9	WNK1
+100	CALM1	801	1.94087406481509	PI:1.000	calmodulin 1	WNK1
+101	MED4	29079	1.93332617735039	PI:1.000	mediator complex subunit 4	
+102	BAG2	9532	1.92118702069907	PI:1.000	BAG cochaperone 2	
+103	BAG3	9531	1.91781247417818	PI:1.000	BAG cochaperone 3	
+104	HSPA1A	3303	1.91513013171192	PI:1.000	heat shock protein family A (Hsp70) member 1A	
+105	ATXN1	6310	1.90807792761681	PI:1.000	ataxin 1	
+106	HSCB	150274	1.90539473925789	PI:1.000	HscB mitochondrial iron-sulfur cluster cochaperone	
+107	RAF1	5894	1.90187928305387	PI:1.000	Raf-1 proto-oncogene, serine/threonine kinase	
+108	UBB	7314	1.8978628295677	PI:1.000	ubiquitin B	
+109	RPS27A	6233	1.89588719208723	PI:1.000	ribosomal protein S27a	
+110	YWHAH	7533	1.8946281792098	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein eta	
+111	YWHAE	7531	1.88182325863067	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein epsilon	
+112	PPP1CA	5499	1.88143228231205	PI:1.000	protein phosphatase 1 catalytic subunit alpha	
+113	CDC42	998	1.87654468277335	PI:1.000	cell division cycle 42	
+114	UBA52	7311	1.87164715891113	PI:1.000	ubiquitin A-52 residue ribosomal protein fusion product 1	
+115	YWHAQ	10971	1.87053314798007	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein theta	
+116	UBE2I	7329	1.86832262379178	PI:1.000	ubiquitin conjugating enzyme E2 I	
+117	HDAC2	3066	1.85264999380447	PI:1.000	histone deacetylase 2	
+118	YWHAZ	7534	1.83352376215437	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta	
+119	HNRNPH1	3187	1.83195160451524	PI:1.000	heterogeneous nuclear ribonucleoprotein H1	
+120	COPS5	10987	1.83007772379784	PI:1.000	COP9 signalosome subunit 5	
+121	VCP	7415	1.82708707172493	PI:1.000	valosin containing protein	
+122	XPO1	7514	1.81881010929425	PI:1.000	exportin 1	
+123	EFTUD2	9343	1.80962160566059	PI:1.000	elongation factor Tu GTP binding domain containing 2	

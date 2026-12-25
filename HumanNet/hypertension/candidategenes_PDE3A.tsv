@@ -1,0 +1,68 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	XIRP2	129446	2.88543092943201	PI:1.000	xin actin binding repeat containing 2	PDE3A
+2	ABHD15	116236	2.82934443541765	PI:1.000	abhydrolase domain containing 15	PDE3A
+3	ZIC2	7546	2.71531714881931	PI:1.000	Zic family member 2	PDE3A
+4	GUCY1A2	2977	2.7054132927415	PI:1.000	guanylate cyclase 1 soluble subunit alpha 2	PDE3A
+5	LRIG3	121227	2.69572674167927	PI:1.000	leucine rich repeats and immunoglobulin like domains 3	PDE3A
+6	YWHAQ	10971	2.6564376408349	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein theta	PDE3A
+7	DNAJC18	202052	2.63321931839529	PI:1.000	DnaJ heat shock protein family (Hsp40) member C18	PDE3A
+8	TAOK2	9344	2.61683136803959	PI:1.000	TAO kinase 2	PDE3A
+9	ARL10	285598	2.60885051681616	PI:1.000	ADP ribosylation factor like GTPase 10	PDE3A
+10	GUCY1B1	2983	2.57822795674064	PI:1.000	guanylate cyclase 1 soluble subunit beta 1	PDE3A
+11	MFSD8	256471	2.56363396779313	PI:1.000	major facilitator superfamily domain containing 8	PDE3A
+12	MTFR1L	56181	2.56363396735574	PI:1.000	mitochondrial fission regulator 1 like	PDE3A
+13	DOLK	22845	2.54255104186311	PI:1.000	dolichol kinase	PDE3A
+14	GUCY1A1	2982	2.53572511096729	PI:1.000	guanylate cyclase 1 soluble subunit alpha 1	PDE3A
+15	SLC30A7	148867	2.49046608642057	PI:1.000	solute carrier family 30 member 7	PDE3A
+16	TRIM13	10206	2.4843303027116	PI:1.000	tripartite motif containing 13	PDE3A
+17	TMEM131L	23240	2.47228359579045	PI:1.000	transmembrane 131 like	PDE3A
+18	C1orf43	25912	2.46636869030611	PI:1.000	chromosome 1 open reading frame 43	PDE3A
+19	PPP1R15B	84919	2.46052356615301	PI:1.000	protein phosphatase 1 regulatory subunit 15B	PDE3A
+20	LMBR1	64327	2.449035556607	PI:1.000	limb development membrane protein 1	PDE3A
+21	PNPLA6	10908	2.44338929116288	PI:1.000	patatin like phospholipase domain containing 6	PDE3A
+22	LEMD2	221496	2.42682253086402	PI:1.000	LEM domain nuclear envelope protein 2	PDE3A
+23	PDE3B	5140	2.37521706475739	PI:1.000	phosphodiesterase 3B	PDE3A
+24	SNAP47	116841	2.3752170642735	PI:1.000	synaptosome associated protein 47	PDE3A
+25	GOSR1	9527	2.37033198915587	PI:1.000	golgi SNAP receptor complex member 1	PDE3A
+26	ARFGEF2	10564	2.33282882765049	PI:1.000	ADP ribosylation factor guanine nucleotide exchange factor 2	PDE3A
+27	WDR62	284403	2.32386062140716	PI:1.000	WD repeat domain 62	PDE3A
+28	ARFGEF1	10565	2.31504335538961	PI:1.000	ADP ribosylation factor guanine nucleotide exchange factor 1	PDE3A
+29	TMEM11	8834	2.30637158268436	PI:1.000	transmembrane protein 11	PDE3A
+30	ATF6	22926	2.30208863769177	PI:1.000	activating transcription factor 6	PDE3A
+31	AIP	9049	2.28117913701245	PI:1.000	aryl hydrocarbon receptor interacting protein	PDE3A
+32	JPH1	56704	2.26106088865531	PI:1.000	junctophilin 1	PDE3A
+33	SUN1	23353	2.25712655742067	PI:1.000	Sad1 and UNC84 domain containing 1	PDE3A
+34	TOR1AIP1	26092	2.23787604921192	PI:1.000	torsin 1A interacting protein 1	PDE3A
+35	CAV2	858	2.21928903473267	PI:1.000	caveolin 2	PDE3A
+36	CCDC88A	55704	2.16705689281711	PI:1.000	coiled-coil domain containing 88A	PDE3A
+37	FBXO11	80204	2.14747964751624	PI:1.000	F-box protein 11	PDE3A
+38	B3GNT2	10678	2.10729194358771	PI:1.000	UDP-GlcNAc	PDE3A
+39	REEP4	80346	2.08679226876892	PI:1.000	receptor accessory protein 4	PDE3A
+40	RMND1	55005	2.07418015992278	PI:1.000	required for meiotic nuclear division 1 homolog	PDE3A
+41	SARAF	51669	2.07202229811739	PI:1.000	store-operated calcium entry associated regulatory factor	PDE3A
+42	CCDC136	64753	2.065057732982	PI:1.000	coiled-coil domain containing 136	PDE3A
+43	SUN2	25777	2.05969533754146	PI:1.000	Sad1 and UNC84 domain containing 2	PDE3A
+44	KIF11	3832	2.0586648996571	PI:1.000	kinesin family member 11	PDE3A
+45	ADCY5	111	2.04457974016606	PI:1.000	adenylate cyclase 5	PDE3A
+45	ADCY7	113	2.04457974016606	PI:1.000	adenylate cyclase 7	PDE3A
+47	ADCY2	108	2.04436376357351	PI:1.000	adenylate cyclase 2	PDE3A
+47	ADCY4	196883	2.04436376357351	PI:1.000	adenylate cyclase 4	PDE3A
+49	PRKAR1A	5573	2.04329186440206	PI:1.000	protein kinase cAMP-dependent type I regulatory subunit alpha	PDE3A
+50	ADCY1	107	2.04244373631804	PI:1.000	adenylate cyclase 1	PDE3A
+51	ADCY8	114	2.04035859631549	PI:1.000	adenylate cyclase 8	PDE3A
+52	RHBDD1	84236	2.03994741480529	PI:1.000	rhomboid domain containing 1	PDE3A
+53	ADCY6	112	2.03672451353677	PI:1.000	adenylate cyclase 6	PDE3A
+54	ADCY3	109	2.03361284036471	PI:1.000	adenylate cyclase 3	PDE3A
+55	ADCY9	115	2.03323124026551	PI:1.000	adenylate cyclase 9	PDE3A
+56	CAV1	857	2.02451263634156	PI:1.000	caveolin 1	PDE3A
+57	EMD	2010	2.02416622209717	PI:1.000	emerin	PDE3A
+58	PRKACA	5566	2.02060185852614	PI:1.000	protein kinase cAMP-activated catalytic subunit alpha	PDE3A
+59	TUBA1C	84790	2.02043533741631	PI:1.000	tubulin alpha 1c	PDE3A
+60	FBXO7	25793	1.99299819808161	PI:1.000	F-box protein 7	PDE3A
+61	HSPB1	3315	1.96907340538688	PI:1.000	heat shock protein family B (small) member 1	PDE3A
+62	AKT1	207	1.95714180272031	PI:1.000	AKT serine/threonine kinase 1	PDE3A
+63	BTRC	8945	1.9518741006165	PI:1.000	beta-transducin repeat containing E3 ubiquitin protein ligase	PDE3A
+64	HSPA5	3309	1.95178183582757	PI:1.000	heat shock protein family A (Hsp70) member 5	PDE3A
+65	YWHAZ	7534	1.92466964628725	PI:1.000	tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta	PDE3A
+66	TRIM25	7706	1.86259121433331	PI:1.000	tripartite motif containing 25	PDE3A
+67	VIRMA	25962	1.83657036996773	PI:1.000	vir like m6A methyltransferase associated	PDE3A

@@ -1,0 +1,20 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	ACTN2	88	3.77328136551586	PI:1.000	actinin alpha 2	CACNA1D
+2	CALB1	793	3.35559485590673	PI:1.000	calbindin 1	CACNA1D
+3	KCNC2	3747	3.20349935801146	PI:1.000	potassium voltage-gated channel subfamily C member 2	CACNA1D
+3	KCNG2	26251	3.20349935801146	PI:1.000	potassium voltage-gated channel modifier subfamily G member 2	CACNA1D
+5	SYT5	6861	3.18045867492108	PI:1.000	synaptotagmin 5	CACNA1D
+6	ABCC8	6833	3.05283626885331	PI:1.000	ATP binding cassette subfamily C member 8	CACNA1D
+7	SHANK1	50944	3.04530325708376	PI:1.000	SH3 and multiple ankyrin repeat domains 1	CACNA1D
+8	KCNB1	3745	2.94778059630309	PI:1.000	potassium voltage-gated channel subfamily B member 1	CACNA1D
+9	KCNJ11	3767	2.94210184934992	PI:1.000	potassium inwardly rectifying channel subfamily J member 11	CACNA1D
+10	KCNS3	3790	2.92555311734468	PI:1.000	potassium voltage-gated channel modifier subfamily S member 3	CACNA1D
+11	CACNA2D2	9254	2.82166966307666	PI:1.000	calcium voltage-gated channel auxiliary subunit alpha2delta 2	CACNA1D
+12	NCAM1	4684	2.70266916228093	PI:1.000	neural cell adhesion molecule 1	CACNA1D
+13	SNAP25	6616	2.68113161975091	PI:1.000	synaptosome associated protein 25	CACNA1D
+14	STXBP1	6812	2.54450760578531	PI:1.000	syntaxin binding protein 1	CACNA1D
+15	VAMP2	6844	2.51628605367996	PI:1.000	vesicle associated membrane protein 2	CACNA1D
+16	BRK1	55845	2.43486940734645	PI:1.000	BRICK1 subunit of SCAR/WAVE actin nucleating complex	CACNA1D
+17	STX1A	6804	2.36484925306432	PI:1.000	syntaxin 1A	CACNA1D
+18	INS	3630	2.0629981983266	PI:1.000	insulin	CACNA1D
+19	VIRMA	25962	1.9609527533055	PI:1.000	vir like m6A methyltransferase associated	CACNA1D

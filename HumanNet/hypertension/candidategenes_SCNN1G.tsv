@@ -1,0 +1,32 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	NEDD4L	23327	4.75269073379392	PI:1.000	NEDD4 like E3 ubiquitin protein ligase	SCNN1G
+2	SCNN1A	6337	4.54320803076072	PI:1.000	sodium channel epithelial 1 subunit alpha	SCNN1G
+3	NEDD4	4734	4.48172746168145	PI:1.000	NEDD4 E3 ubiquitin protein ligase	SCNN1G
+4	SCNN1D	6339	4.00963736391069	PI:1.000	sodium channel epithelial 1 subunit delta	SCNN1G
+5	SCNN1B	6338	3.93364849611954	PI:1.000	sodium channel epithelial 1 subunit beta	SCNN1G
+6	USP2	9099	3.51344259881695	PI:1.000	ubiquitin specific peptidase 2	SCNN1G
+7	WWP2	11060	2.85535814586047	PI:1.000	WW domain containing E3 ubiquitin protein ligase 2	SCNN1G
+8	SGK3	23678	2.83063578809319	PI:1.000	serum/glucocorticoid regulated kinase family member 3	SCNN1G
+9	WNK3	65267	2.81182579045397	PI:1.000	WNK lysine deficient protein kinase 3	SCNN1G
+10	WNK2	65268	2.76820353074972	PI:1.000	WNK lysine deficient protein kinase 2	SCNN1G
+11	WNK4	65266	2.75999352915443	PI:1.000	WNK lysine deficient protein kinase 4	SCNN1G
+12	SGK2	10110	2.74403040548399	PI:1.000	serum/glucocorticoid regulated kinase 2	SCNN1G
+13	SOX4	6659	2.67864893859929	PI:1.000	SRY-box transcription factor 4	SCNN1G
+14	SERP1	27230	2.66534091147475	PI:1.000	stress associated endoplasmic reticulum protein 1	SCNN1G
+15	COMMD10	51397	2.63984573377712	PI:1.000	COMM domain containing 10	SCNN1G
+16	TSC22D3	1831	2.51544384729904	PI:1.000	TSC22 domain family member 3	SCNN1G
+17	PCSK9	255738	2.48321627122873	PI:1.000	proprotein convertase subtilisin/kexin type 9	SCNN1G
+18	AP1M2	10053	2.41271654408843	PI:1.000	adaptor related protein complex 1 subunit mu 2	SCNN1G
+19	EPN1	29924	2.32086780060237	PI:1.000	epsin 1	SCNN1G
+20	SGK1	6446	2.29558516076522	PI:1.000	serum/glucocorticoid regulated kinase 1	SCNN1G
+21	USP8	9101	2.27145585583884	PI:1.000	ubiquitin specific peptidase 8	SCNN1G
+22	WNK1	65125	2.25691166405629	PI:1.000	WNK lysine deficient protein kinase 1	SCNN1G
+23	COMMD1	150684	2.2483709972001	PI:1.000	copper metabolism domain containing 1	SCNN1G
+24	WWP1	11059	2.07079307682549	PI:1.000	WW domain containing E3 ubiquitin protein ligase 1	SCNN1G
+25	STX1A	6804	2.06992232052621	PI:1.000	syntaxin 1A	SCNN1G
+26	MRPL12	6182	2.06230320876983	PI:1.000	mitochondrial ribosomal protein L12	SCNN1G
+27	RAF1	5894	2.00075229372267	PI:1.000	Raf-1 proto-oncogene, serine/threonine kinase	SCNN1G
+28	UBB	7314	1.99796973899522	PI:1.000	ubiquitin B	SCNN1G
+29	RPS27A	6233	1.99660447335286	PI:1.000	ribosomal protein S27a	SCNN1G
+30	UBA52	7311	1.9800357794111	PI:1.000	ubiquitin A-52 residue ribosomal protein fusion product 1	SCNN1G
+31	UBC	7316	1.87246271414796	PI:1.000	ubiquitin C	SCNN1G

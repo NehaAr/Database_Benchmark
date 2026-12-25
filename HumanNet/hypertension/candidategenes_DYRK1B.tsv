@@ -1,0 +1,79 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	DCAF7	10238	4.69008957282576	PI:1.000	DDB1 and CUL4 associated factor 7	DYRK1B
+2	LZTS3	9762	3.97081232053352	PI:1.000	leucine zipper tumor suppressor family member 3	DYRK1B
+3	FAM117B	150864	3.74949062364302	PI:1.000	family with sequence similarity 117 member B	DYRK1B
+4	HNF1A	6927	3.74104267155122	PI:1.000	HNF1 homeobox A	DYRK1B
+5	TROAP	10024	3.73687660473669	PI:1.000	trophinin associated protein	DYRK1B
+6	LZTS2	84445	3.70874929470174	PI:1.000	leucine zipper tumor suppressor 2	DYRK1B
+7	FAM53C	51307	3.69713765180366	PI:1.000	family with sequence similarity 53 member C	DYRK1B
+8	MAPK14	1432	3.6937147349561	PI:1.000	mitogen-activated protein kinase 14	DYRK1B
+9	RNF169	254225	3.66040812642878	PI:1.000	ring finger protein 169	DYRK1B
+10	PCBD1	5092	3.49379126365558	PI:1.000	pterin-4 alpha-carbinolamine dehydratase 1	DYRK1B
+11	MAP2K3	5606	3.18981165215877	PI:1.000	mitogen-activated protein kinase kinase 3	DYRK1B
+12	PTGES3	10728	3.07836783750731	PI:1.000	prostaglandin E synthase 3	DYRK1B
+13	C10orf71	118461	3.00663417726139	PI:1.000	chromosome 10 open reading frame 71	DYRK1B
+14	PPP1R3F	89801	2.90520717941228	PI:1.000	protein phosphatase 1 regulatory subunit 3F	DYRK1B
+15	FAM117A	81558	2.88353254452276	PI:1.000	family with sequence similarity 117 member A	DYRK1B
+16	ZNF516	9658	2.80691029901604	PI:1.000	zinc finger protein 516	DYRK1B
+17	GLCCI1	113263	2.78979137985019	PI:1.000	glucocorticoid induced 1	DYRK1B
+18	KNDC1	85442	2.75750454611782	PI:1.000	kinase non-catalytic C-lobe domain containing 1	DYRK1B
+19	FANCD2OS	115795	2.72747958150321	PI:1.000	FANCD2 opposite strand	DYRK1B
+20	PLEKHG4B	153478	2.69938941546977	PI:1.000	pleckstrin homology and RhoGEF domain containing G4B	DYRK1B
+21	LPIN2	9663	2.64802885251417	PI:1.000	lipin 2	DYRK1B
+22	KIF24	347240	2.59103400851896	PI:1.000	kinesin family member 24	DYRK1B
+23	ICE1	23379	2.55990718936083	PI:1.000	interactor of little elongation complex ELL subunit 1	DYRK1B
+24	MSL3	10943	2.54023579030384	PI:1.000	MSL complex subunit 3	DYRK1B
+25	PLEKHG7	440107	2.47708632777354	PI:1.000	pleckstrin homology and RhoGEF domain containing G7	DYRK1B
+26	ARHGEF40	55701	2.46044393688083	PI:1.000	Rho guanine nucleotide exchange factor 40	DYRK1B
+27	PCBD2	84105	2.44434114344807	PI:1.000	pterin-4 alpha-carbinolamine dehydratase 2	DYRK1B
+28	ICE2	79664	2.39891721903486	PI:1.000	interactor of little elongation complex ELL subunit 2	DYRK1B
+29	GSC2	2928	2.38463695059859	PI:1.000	goosecoid homeobox 2	DYRK1B
+29	EGLN2	112398	2.38463695059859	PI:1.000	egl-9 family hypoxia inducible factor 2	DYRK1B
+31	KIAA0232	9778	2.35058271322266	PI:1.000	KIAA0232	DYRK1B
+32	SIPA1L3	23094	2.31862710813865	PI:1.000	signal induced proliferation associated 1 like 3	DYRK1B
+33	TCEAL1	9338	2.30637158307263	PI:1.000	transcription elongation factor A like 1	DYRK1B
+34	SIPA1L2	57568	2.25448200502253	PI:1.000	signal induced proliferation associated 1 like 2	DYRK1B
+34	RAD54L2	23132	2.25448200502253	PI:1.000	RAD54 like 2	DYRK1B
+36	KAT8	84148	2.22769030750618	PI:1.000	lysine acetyltransferase 8	DYRK1B
+37	AKAP11	11215	2.2122304174234	PI:1.000	A-kinase anchoring protein 11	DYRK1B
+38	ENAH	55740	2.16364936866595	PI:1.000	ENAH actin regulator	DYRK1B
+39	HIPK2	28996	2.07868859474209	PI:1.000	homeodomain interacting protein kinase 2	DYRK1B
+40	WDR6	11180	2.07822173070678	PI:1.000	WD repeat domain 6	DYRK1B
+41	SIPA1L1	26037	2.07683878286977	PI:1.000	signal induced proliferation associated 1 like 1	DYRK1B
+42	MAPK11	5600	2.07638353694805	PI:1.000	mitogen-activated protein kinase 11	DYRK1B
+43	ID2	3398	2.07370943942608	PI:1.000	inhibitor of DNA binding 2	DYRK1B
+44	MBP	4155	2.07283901641769	PI:1.000	myelin basic protein	DYRK1B
+45	TECR	9524	2.06822334517042	PI:1.000	trans-2,3-enoyl-CoA reductase	DYRK1B
+46	DCAF4	26094	2.06661177345015	PI:1.000	DDB1 and CUL4 associated factor 4	DYRK1B
+47	MISP	126353	2.06621408163721	PI:1.000	mitotic spindle positioning	DYRK1B
+48	FOXK1	221937	2.06310359428727	PI:1.000	forkhead box K1	DYRK1B
+48	ABCD3	5825	2.06310359428727	PI:1.000	ATP binding cassette subfamily D member 3	DYRK1B
+50	RBL2	5934	2.06272331771641	PI:1.000	RB transcriptional corepressor like 2	DYRK1B
+51	ARNTL	406	2.06196821353379	PI:1.000	aryl hydrocarbon receptor nuclear translocator like	DYRK1B
+52	RBL1	5933	2.05901750604393	PI:1.000	RB transcriptional corepressor like 1	DYRK1B
+53	EP400	57634	2.0517472533261	PI:1.000	E1A binding protein p400	DYRK1B
+54	ATAD3B	83858	2.05010652282288	PI:1.000	ATPase family AAA domain containing 3B	DYRK1B
+55	RANBP9	10048	2.04324151214642	PI:1.000	RAN binding protein 9	DYRK1B
+56	SKI	6497	2.03549273897754	PI:1.000	SKI proto-oncogene	DYRK1B
+57	MED23	9439	2.02053909638792	PI:1.000	mediator complex subunit 23	DYRK1B
+58	PRKAR1A	5573	2.02007097971749	PI:1.000	protein kinase cAMP-dependent type I regulatory subunit alpha	DYRK1B
+59	MAP3K1	4214	2.01243256035486	PI:1.000	mitogen-activated protein kinase kinase kinase 1	DYRK1B
+60	CCNA2	890	2.00986846975783	PI:1.000	cyclin A2	DYRK1B
+61	CTBP2	1488	1.99885626995582	PI:1.000	C-terminal binding protein 2	DYRK1B
+62	PKM	5315	1.99603793577523	PI:1.000	pyruvate kinase M1/2	DYRK1B
+63	PRKACA	5566	1.99511419314754	PI:1.000	protein kinase cAMP-activated catalytic subunit alpha	DYRK1B
+64	CDKN2A	1029	1.99419802480552	PI:1.000	cyclin dependent kinase inhibitor 2A	DYRK1B
+65	PAK1	5058	1.99383364286022	PI:1.000	p21 (RAC1) activated kinase 1	DYRK1B
+65	HDAC5	10014	1.99383364286022	PI:1.000	histone deacetylase 5	DYRK1B
+67	MCM7	4176	1.98274617922734	PI:1.000	minichromosome maintenance complex component 7	DYRK1B
+68	KPNB1	3837	1.97662412539021	PI:1.000	karyopherin subunit beta 1	DYRK1B
+69	DYNLL1	8655	1.97506287827032	PI:1.000	dynein light chain LC8-type 1	DYRK1B
+70	CIC	23152	1.96478838239856	PI:1.000	capicua transcriptional repressor	DYRK1B
+71	MAPK1	5594	1.9505484644591	PI:1.000	mitogen-activated protein kinase 1	DYRK1B
+72	DDB1	1642	1.9471126852613	PI:1.000	damage specific DNA binding protein 1	DYRK1B
+73	RB1	5925	1.9443730450078	PI:1.000	RB transcriptional corepressor 1	DYRK1B
+74	STUB1	10273	1.92981441784666	PI:1.000	STIP1 homology and U-box containing protein 1	DYRK1B
+75	CREBBP	1387	1.92259200801355	PI:1.000	CREB binding protein	DYRK1B
+76	HSP90AB1	3326	1.90688089355309	PI:1.000	heat shock protein 90 alpha family class B member 1	DYRK1B
+77	EP300	2033	1.86502450993203	PI:1.000	E1A binding protein p300	DYRK1B
+78	HSP90AA1	3320	1.85057611254674	PI:1.000	heat shock protein 90 alpha family class A member 1	DYRK1B

@@ -1,0 +1,34 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	NEDD4L	23327	4.79945199121261	PI:1.000	NEDD4 like E3 ubiquitin protein ligase	SCNN1B
+2	NEDD4	4734	4.71619056268032	PI:1.000	NEDD4 E3 ubiquitin protein ligase	SCNN1B
+3	SCNN1A	6337	4.52582110215266	PI:1.000	sodium channel epithelial 1 subunit alpha	SCNN1B
+4	SCNN1G	6340	3.93364849611954	PI:1.000	sodium channel epithelial 1 subunit gamma	SCNN1B
+5	TSC22D3	1831	3.82465399130401	PI:1.000	TSC22 domain family member 3	SCNN1B
+6	SGK1	6446	3.67160242080837	PI:1.000	serum/glucocorticoid regulated kinase 1	SCNN1B
+7	COMMD1	150684	3.63679039380373	PI:1.000	copper metabolism domain containing 1	SCNN1B
+8	WWP2	11060	3.63109170466137	PI:1.000	WW domain containing E3 ubiquitin protein ligase 2	SCNN1B
+9	RAF1	5894	2.92076542306659	PI:1.000	Raf-1 proto-oncogene, serine/threonine kinase	SCNN1B
+10	HECW1	23072	2.79247858266086	PI:1.000	HECT, C2 and WW domain containing E3 ubiquitin protein ligase 1	SCNN1B
+11	SGK3	23678	2.77204742770867	PI:1.000	serum/glucocorticoid regulated kinase family member 3	SCNN1B
+12	WNK3	65267	2.75255291526937	PI:1.000	WNK lysine deficient protein kinase 3	SCNN1B
+13	WNK2	65268	2.70734780230561	PI:1.000	WNK lysine deficient protein kinase 2	SCNN1B
+14	WNK4	65266	2.69884069710503	PI:1.000	WNK lysine deficient protein kinase 4	SCNN1B
+15	SCNN1D	6339	2.69049386380874	PI:1.000	sodium channel epithelial 1 subunit delta	SCNN1B
+16	SGK2	10110	2.68230069766668	PI:1.000	serum/glucocorticoid regulated kinase 2	SCNN1B
+17	SERP1	27230	2.60078501840065	PI:1.000	stress associated endoplasmic reticulum protein 1	SCNN1B
+18	COMMD10	51397	2.57438130051509	PI:1.000	COMM domain containing 10	SCNN1B
+19	PCSK9	255738	2.41226854226442	PI:1.000	proprotein convertase subtilisin/kexin type 9	SCNN1B
+20	AP1M2	10053	2.33936829616524	PI:1.000	adaptor related protein complex 1 subunit mu 2	SCNN1B
+21	EPN1	29924	2.24447032020716	PI:1.000	epsin 1	SCNN1B
+22	USP8	9101	2.19345964905563	PI:1.000	ubiquitin specific peptidase 8	SCNN1B
+23	WNK1	65125	2.1784509480159	PI:1.000	WNK lysine deficient protein kinase 1	SCNN1B
+24	USP2	9099	2.06059963697304	PI:1.000	ubiquitin specific peptidase 2	SCNN1B
+25	WWP1	11059	2.06037099389912	PI:1.000	WW domain containing E3 ubiquitin protein ligase 1	SCNN1B
+26	STX1A	6804	2.05946290354273	PI:1.000	syntaxin 1A	SCNN1B
+27	ITCH	83737	2.03197588255743	PI:1.000	itchy E3 ubiquitin protein ligase	SCNN1B
+28	HGS	9146	1.99960314198887	PI:1.000	hepatocyte growth factor-regulated tyrosine kinase substrate	SCNN1B
+29	UBB	7314	1.98399530143397	PI:1.000	ubiquitin B	SCNN1B
+30	RPS27A	6233	1.98255481778699	PI:1.000	ribosomal protein S27a	SCNN1B
+31	UBA52	7311	1.96504708129551	PI:1.000	ubiquitin A-52 residue ribosomal protein fusion product 1	SCNN1B
+32	KIF14	9928	1.91058150799804	PI:1.000	kinesin family member 14	SCNN1B
+33	UBC	7316	1.8501681825689	PI:1.000	ubiquitin C	SCNN1B
