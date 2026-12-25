@@ -1,0 +1,101 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	CFAP45	25790	3.10408888151075	PI:1.000	cilia and flagella associated protein 45	SAR1B
+2	TMEM175	84286	3.10408888127173	PI:1.000	transmembrane protein 175	SAR1B
+3	RASL11A	387496	2.92509027353123	PI:1.000	RAS like family 11 member A	SAR1B
+4	FAM171B	165215	2.82149205843611	PI:1.000	family with sequence similarity 171 member B	SAR1B
+5	ZBTB6	10773	2.80360352893593	PI:1.000	zinc finger and BTB domain containing 6	SAR1B
+6	FUOM	282969	2.7864499442523	PI:1.000	fucose mutarotase	SAR1B
+7	ERMAP	114625	2.72401241568737	PI:1.000	erythroblast membrane associated protein (Scianna blood group)	SAR1B
+8	ZNF3	7551	2.69586584140174	PI:1.000	zinc finger protein 3	SAR1B
+9	CDKL5	6792	2.68243647871464	PI:1.000	cyclin dependent kinase like 5	SAR1B
+10	CYS1	192668	2.68243647858896	PI:1.000	cystin 1	SAR1B
+11	PILRA	29992	2.65672838465127	PI:1.000	paired immunoglobin like type 2 receptor alpha	SAR1B
+12	FADS3	3995	2.64440265903302	PI:1.000	fatty acid desaturase 3	SAR1B
+13	METTL7A	25840	2.62070622613175	PI:1.000	methyltransferase like 7A	SAR1B
+14	OR6T1	219874	2.52683756800204	PI:1.000	olfactory receptor family 6 subfamily T member 1	SAR1B
+15	FAM177A1	283635	2.49924316765405	PI:1.000	family with sequence similarity 177 member A1	SAR1B
+16	TCL1B	9623	2.48167770860722	PI:1.000	TCL1 family AKT coactivator B	SAR1B
+17	GSX1	219409	2.47312486795064	PI:1.000	GS homeobox 1	SAR1B
+18	FIBP	9158	2.45645047081578	PI:1.000	FGF1 intracellular binding protein	SAR1B
+19	PKNOX1	5316	2.43244099444176	PI:1.000	PBX/knotted 1 homeobox 1	SAR1B
+20	APOA4	337	2.40211337082362	PI:1.000	apolipoprotein A4	SAR1B
+21	NDFIP2	54602	2.39480659578701	PI:1.000	Nedd4 family interacting protein 2	SAR1B
+22	GATC	283459	2.38760299382101	PI:1.000	glutamyl-tRNA amidotransferase subunit C	SAR1B
+23	PTS	5805	2.36658046210203	PI:1.000	6-pyruvoyltetrahydropterin synthase	SAR1B
+24	PLK2	10769	2.35975948385586	PI:1.000	polo like kinase 2	SAR1B
+25	PIGO	84720	2.35302731726053	PI:1.000	phosphatidylinositol glycan anchor biosynthesis class O	SAR1B
+26	FCN3	8547	2.34638146366454	PI:1.000	ficolin 3	SAR1B
+27	MBTPS1	8720	2.32693838439124	PI:1.000	membrane bound transcription factor peptidase, site 1	SAR1B
+28	SEC24D	9871	2.31436668978531	PI:1.000	SEC24 homolog D, COPII coat complex component	SAR1B
+28	PLPPR2	64748	2.31436668978531	PI:1.000	phospholipid phosphatase related 2	SAR1B
+30	IL1R2	7850	2.29605512527679	PI:1.000	interleukin 1 receptor type 2	SAR1B
+31	NT5E	4907	2.29008964388957	PI:1.000	5'-nucleotidase ecto	SAR1B
+32	SPIN1	10927	2.28419054075039	PI:1.000	spindlin 1	SAR1B
+33	PREB	10113	2.26687589084753	PI:1.000	prolactin regulatory element binding	SAR1B
+34	GINM1	116254	2.26122697248013	PI:1.000	glycoprotein integral membrane 1	SAR1B
+35	CIDEB	27141	2.25010477048387	PI:1.000	cell death inducing DFFA like effector b	SAR1B
+36	SEC24A	10802	2.22852739831253	PI:1.000	SEC24 homolog A, COPII coat complex component	SAR1B
+37	BTBD2	55643	2.21289133520809	PI:1.000	BTB domain containing 2	SAR1B
+38	HLA-DQA2	3118	2.10164432002452	PI:1.000	major histocompatibility complex, class II, DQ alpha 2	SAR1B
+39	SEC24C	9632	2.09745936903272	PI:1.000	SEC24 homolog C, COPII coat complex component	SAR1B
+40	SEC31A	22872	2.08508833581539	PI:1.000	SEC31 homolog A, COPII coat complex component	SAR1B
+41	HLA-DQB2	3120	2.07955079228856	PI:1.000	major histocompatibility complex, class II, DQ beta 2	SAR1B
+42	SAR1A	56681	2.07955079224805	PI:1.000	secretion associated Ras related GTPase 1A	SAR1B
+43	HLA-F	3134	2.07719583667813	PI:1.000	major histocompatibility complex, class I, F	SAR1B
+43	CBLN4	140689	2.07719583667813	PI:1.000	cerebellin 4 precursor	SAR1B
+45	SEC24B	10427	2.07673381850251	PI:1.000	SEC24 homolog B, COPII coat complex component	SAR1B
+46	SYT6	148281	2.07627468755837	PI:1.000	synaptotagmin 6	SAR1B
+47	GHITM	27069	2.07536491803137	PI:1.000	growth hormone inducible transmembrane protein	SAR1B
+48	SCAP	22937	2.07270067199974	PI:1.000	SREBF chaperone	SAR1B
+48	APOA2	336	2.07270067199974	PI:1.000	apolipoprotein A2	SAR1B
+50	HLA-E	3133	2.07226572264783	PI:1.000	major histocompatibility complex, class I, E	SAR1B
+51	USP47	55031	2.07097575237847	PI:1.000	ubiquitin specific peptidase 47	SAR1B
+52	HLA-DRB5	3127	2.07012783833097	PI:1.000	major histocompatibility complex, class II, DR beta 5	SAR1B
+53	TSGA10IP	254187	2.06928928084622	PI:1.000	testis specific 10 interacting protein	SAR1B
+54	SGPL1	8879	2.06804845842831	PI:1.000	sphingosine-1-phosphate lyase 1	SAR1B
+55	PON2	5445	2.06642458699595	PI:1.000	paraoxonase 2	SAR1B
+56	MTCH1	23787	2.06444145742635	PI:1.000	mitochondrial carrier 1	SAR1B
+57	SNRNP27	11017	2.06250735637198	PI:1.000	small nuclear ribonucleoprotein U4/U6.U5 subunit 27	SAR1B
+58	SEC23A	10484	2.05950784015475	PI:1.000	SEC23 homolog A, COPII coat complex component	SAR1B
+59	VPS28	51160	2.05914069753933	PI:1.000	VPS28 subunit of ESCRT-I	SAR1B
+60	SLC31A1	1317	2.05486017881627	PI:1.000	solute carrier family 31 member 1	SAR1B
+61	HLA-G	3135	2.0541680713426	PI:1.000	major histocompatibility complex, class I, G	SAR1B
+61	APOB	338	2.0541680713426	PI:1.000	apolipoprotein B	SAR1B
+63	HLA-DQB1	3119	2.05382418511074	PI:1.000	major histocompatibility complex, class II, DQ beta 1	SAR1B
+64	MID1	4281	2.05079168991723	PI:1.000	midline 1	SAR1B
+65	SREBF2	6721	2.04980481384218	PI:1.000	sterol regulatory element binding transcription factor 2	SAR1B
+66	CENPM	79019	2.04915325787535	PI:1.000	centromere protein M	SAR1B
+67	SREBF1	6720	2.04786498948196	PI:1.000	sterol regulatory element binding transcription factor 1	SAR1B
+68	HLA-DPB1	3115	2.04754594879606	PI:1.000	major histocompatibility complex, class II, DP beta 1	SAR1B
+69	FGB	2244	2.04691142226539	PI:1.000	fibrinogen beta chain	SAR1B
+70	SRRT	51593	2.04565629304193	PI:1.000	serrate, RNA effector molecule	SAR1B
+71	CD74	972	2.04441918683302	PI:1.000	CD74 molecule	SAR1B
+72	YTHDF1	54915	2.04080997275504	PI:1.000	YTH N6-methyladenosine RNA binding protein 1	SAR1B
+73	B2M	567	2.04051579423226	PI:1.000	beta-2-microglobulin	SAR1B
+74	HLA-DPA1	3113	2.04022259072095	PI:1.000	major histocompatibility complex, class II, DP alpha 1	SAR1B
+75	HLA-A	3105	2.03877092641951	PI:1.000	major histocompatibility complex, class I, A	SAR1B
+76	HLA-DRB1	3123	2.03621587504441	PI:1.000	major histocompatibility complex, class II, DR beta 1	SAR1B
+77	HLA-DQA1	3117	2.03427739731567	PI:1.000	major histocompatibility complex, class II, DQ alpha 1	SAR1B
+78	APOA1	335	2.03025660722226	PI:1.000	apolipoprotein A1	SAR1B
+78	KIF2C	11004	2.03025660722226	PI:1.000	kinesin family member 2C	SAR1B
+80	TMEM14B	81853	2.02843817632757	PI:1.000	transmembrane protein 14B	SAR1B
+81	TEX101	83639	2.02615061407723	PI:1.000	testis expressed 101	SAR1B
+82	HLA-DRA	3122	2.02465557671554	PI:1.000	major histocompatibility complex, class II, DR alpha	SAR1B
+83	SRPRB	58477	2.0244086573523	PI:1.000	SRP receptor subunit beta	SAR1B
+84	SEC13	6396	2.02367167914509	PI:1.000	SEC13 homolog, nuclear pore and COPII coat complex component	SAR1B
+85	DNAJB6	10049	2.02318347138054	PI:1.000	DnaJ heat shock protein family (Hsp40) member B6	SAR1B
+86	HLA-C	3107	2.01041003598386	PI:1.000	major histocompatibility complex, class I, C	SAR1B
+87	CREB3	10488	2.00579971552102	PI:1.000	cAMP responsive element binding protein 3	SAR1B
+88	CDC73	79577	2.00356808361451	PI:1.000	cell division cycle 73	SAR1B
+89	OTULINL	54491	1.99885422494708	PI:1.000	OTU deubiquitinase with linear linkage specificity like	SAR1B
+90	RNF11	26994	1.99808804968451	PI:1.000	ring finger protein 11	SAR1B
+91	RPL35A	6165	1.99694869118179	PI:1.000	ribosomal protein L35a	SAR1B
+92	HLA-B	3106	1.97946757168102	PI:1.000	major histocompatibility complex, class I, B	SAR1B
+93	CCR1	1230	1.9696372871737	PI:1.000	C-C motif chemokine receptor 1	SAR1B
+94	CANX	821	1.9477006682609	PI:1.000	calnexin	SAR1B
+95	PINK1	65018	1.94592662118832	PI:1.000	PTEN induced kinase 1	SAR1B
+96	BCAR1	9564	1.93524357520144	PI:1.000	BCAR1 scaffold protein, Cas family member	SAR1B
+97	AGR2	10551	1.91576796274575	PI:1.000	anterior gradient 2, protein disulphide isomerase family member	SAR1B
+98	VCAM1	7412	1.91076241921463	PI:1.000	vascular cell adhesion molecule 1	SAR1B
+99	PCNA	5111	1.90560512459101	PI:1.000	proliferating cell nuclear antigen	SAR1B
+100	VIRMA	25962	1.78386982093456	PI:1.000	vir like m6A methyltransferase associated	SAR1B

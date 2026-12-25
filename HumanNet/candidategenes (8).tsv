@@ -1,0 +1,78 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	LDLR	3949	4.78081770740359	PI:1.000	low density lipoprotein receptor	PCSK9
+2	ANXA2	302	3.96780985167873	PI:1.000	annexin A2	PCSK9
+3	ADAM18	8749	2.89989384720386	PI:1.000	ADAM metallopeptidase domain 18	PCSK9
+4	CLEC4C	170482	2.78197843922147	PI:1.000	C-type lectin domain family 4 member C	PCSK9
+5	FSTL4	23105	2.65573799889991	PI:1.000	follistatin like 4	PCSK9
+6	KLK2	3817	2.61378212670314	PI:1.000	kallikrein related peptidase 2	PCSK9
+7	CRISP2	7180	2.58464038117237	PI:1.000	cysteine rich secretory protein 2	PCSK9
+8	FCGR3B	2215	2.56617260636775	PI:1.000	Fc fragment of IgG receptor IIIb	PCSK9
+9	MSTN	2660	2.54839784503879	PI:1.000	myostatin	PCSK9
+10	INHBE	83729	2.51471283314812	PI:1.000	inhibin subunit beta E	PCSK9
+11	DPEP2	64174	2.50664606796226	PI:1.000	dipeptidase 2	PCSK9
+12	PRG3	10394	2.50664606698808	PI:1.000	proteoglycan 3, pro eosinophil major basic protein 2	PCSK9
+13	SCNN1G	6340	2.48321627122873	PI:1.000	sodium channel epithelial 1 subunit gamma	PCSK9
+14	NXPH3	11248	2.41892823730885	PI:1.000	neurexophilin 3	PCSK9
+15	SCNN1B	6338	2.41226854226442	PI:1.000	sodium channel epithelial 1 subunit beta	PCSK9
+16	FCN3	8547	2.39920593891009	PI:1.000	ficolin 3	PCSK9
+17	FIBIN	387758	2.37404336200812	PI:1.000	fin bud initiation factor homolog	PCSK9
+17	CA6	765	2.37404336200812	PI:1.000	carbonic anhydrase 6	PCSK9
+17	ADAMTS4	9507	2.37404336200812	PI:1.000	ADAM metallopeptidase with thrombospondin type 1 motif 4	PCSK9
+20	BACE1	23621	2.31602901126541	PI:1.000	beta-secretase 1	PCSK9
+21	FAM20C	56975	2.29980988361662	PI:1.000	FAM20C golgi associated secretory pathway kinase	PCSK9
+22	IL12RB1	3594	2.29451242379227	PI:1.000	interleukin 12 receptor subunit beta 1	PCSK9
+22	PI15	51050	2.29451242379227	PI:1.000	peptidase inhibitor 15	PCSK9
+24	TDGF1	6997	2.26879057085931	PI:1.000	teratocarcinoma-derived growth factor 1	PCSK9
+25	ELSPBP1	64100	2.2394749671612	PI:1.000	epididymal sperm binding protein 1	PCSK9
+26	C1QB	713	2.2347407378777	PI:1.000	complement C1q B chain	PCSK9
+27	AGK	55750	2.23004765983884	PI:1.000	acylglycerol kinase	PCSK9
+28	SCNN1A	6337	2.18093471801898	PI:1.000	sodium channel epithelial 1 subunit alpha	PCSK9
+29	IGLL5	100423062	2.17668127024857	PI:1.000	immunoglobulin lambda like polypeptide 5	PCSK9
+30	UGGT1	56886	2.16827184587433	PI:1.000	UDP-glucose glycoprotein glucosyltransferase 1	PCSK9
+31	EPHA7	2045	2.13585930764849	PI:1.000	EPH receptor A7	PCSK9
+32	DNAJC10	54431	2.12417669657855	PI:1.000	DnaJ heat shock protein family (Hsp40) member C10	PCSK9
+33	ALPP	250	2.12417669598214	PI:1.000	alkaline phosphatase, placental	PCSK9
+33	LYPD4	147719	2.12417669598214	PI:1.000	LY6/PLAUR domain containing 4	PCSK9
+35	CDIPT	10423	2.12033629570975	PI:1.000	CDP-diacylglycerol--inositol 3-phosphatidyltransferase	PCSK9
+36	CBLN4	140689	2.11652213695041	PI:1.000	cerebellin 4 precursor	PCSK9
+37	IDS	3423	2.10523333797098	PI:1.000	iduronate 2-sulfatase	PCSK9
+38	DNASE1L1	1774	2.09783190260758	PI:1.000	deoxyribonuclease 1 like 1	PCSK9
+39	TMEM87A	25963	2.07987869253423	PI:1.000	transmembrane protein 87A	PCSK9
+40	SLC25A10	1468	2.07903614149467	PI:1.000	solute carrier family 25 member 10	PCSK9
+41	RCN1	5954	2.07903614147139	PI:1.000	reticulocalbin 1	PCSK9
+42	ISLR	3671	2.07861850659515	PI:1.000	immunoglobulin superfamily containing leucine rich repeat	PCSK9
+43	PDIA4	9601	2.07820325498529	PI:1.000	protein disulfide isomerase family A member 4	PCSK9
+43	ARMC6	93436	2.07820325498529	PI:1.000	armadillo repeat containing 6	PCSK9
+45	NCR3	259197	2.07656544996694	PI:1.000	natural cytotoxicity triggering receptor 3	PCSK9
+46	MMP2	4313	2.07616164749189	PI:1.000	matrix metallopeptidase 2	PCSK9
+47	PSCA	8000	2.07378407660388	PI:1.000	prostate stem cell antigen	PCSK9
+47	DNAJB11	51726	2.07378407660388	PI:1.000	DnaJ heat shock protein family (Hsp40) member B11	PCSK9
+49	TCTN1	79600	2.0722401731303	PI:1.000	tectonic family member 1	PCSK9
+50	SEC11C	90701	2.06998211785271	PI:1.000	SEC11 homolog C, signal peptidase complex subunit	PCSK9
+51	C1orf54	79630	2.06707191860045	PI:1.000	chromosome 1 open reading frame 54	PCSK9
+52	RHOT1	55288	2.06636125639599	PI:1.000	ras homolog family member T1	PCSK9
+53	IL5RA	3568	2.0646125598515	PI:1.000	interleukin 5 receptor subunit alpha	PCSK9
+54	CLGN	1047	2.06358183842167	PI:1.000	calmegin	PCSK9
+55	TAFAZZIN	6901	2.06222823055798	PI:1.000	tafazzin, phospholipid-lysophospholipid transacylase	PCSK9
+56	APOB	338	2.06189342207037	PI:1.000	apolipoprotein B	PCSK9
+57	PGRMC1	10857	2.06056812990663	PI:1.000	progesterone receptor membrane component 1	PCSK9
+58	SLC25A1	6576	2.05862052290711	PI:1.000	solute carrier family 25 member 1	PCSK9
+59	TUBB6	84617	2.05734780868658	PI:1.000	tubulin beta 6 class V	PCSK9
+60	GGH	8836	2.05640621302931	PI:1.000	gamma-glutamyl hydrolase	PCSK9
+61	SLC25A12	8604	2.05425046317193	PI:1.000	solute carrier family 25 member 12	PCSK9
+62	DNAJA3	9093	2.04952412418737	PI:1.000	DnaJ heat shock protein family (Hsp40) member A3	PCSK9
+63	LY86	9450	2.04810007639245	PI:1.000	lymphocyte antigen 86	PCSK9
+64	EDN3	1908	2.04586998112075	PI:1.000	endothelin 3	PCSK9
+65	SDF2L1	23753	2.03773136926717	PI:1.000	stromal cell derived factor 2 like 1	PCSK9
+66	PRG2	5553	2.03477060261494	PI:1.000	proteoglycan 2, pro eosinophil major basic protein	PCSK9
+67	PTCH1	5727	2.03284898591203	PI:1.000	patched 1	PCSK9
+68	DNAJA1	3301	2.02039957343437	PI:1.000	DnaJ heat shock protein family (Hsp40) member A1	PCSK9
+69	DNAJA2	10294	2.01732057317478	PI:1.000	DnaJ heat shock protein family (Hsp40) member A2	PCSK9
+70	PDGFRA	5156	2.01124227461453	PI:1.000	platelet derived growth factor receptor alpha	PCSK9
+71	RPL28	6158	1.99357588292237	PI:1.000	ribosomal protein L28	PCSK9
+72	BIRC2	329	1.99293169622014	PI:1.000	baculoviral IAP repeat containing 2	PCSK9
+73	HSPB1	3315	1.94881450799839	PI:1.000	heat shock protein family B (small) member 1	PCSK9
+74	STUB1	10273	1.94120693753801	PI:1.000	STIP1 homology and U-box containing protein 1	PCSK9
+75	TRAF2	7186	1.90458980116112	PI:1.000	TNF receptor associated factor 2	PCSK9
+76	NXF1	10482	1.88987748324156	PI:1.000	nuclear RNA export factor 1	PCSK9
+77	TRIM25	7706	1.83261913121886	PI:1.000	tripartite motif containing 25	PCSK9

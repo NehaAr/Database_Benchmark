@@ -1,0 +1,417 @@
+# Rank	GeneSymbol	NCBIGeneID	Score	Evidences	Description	ConnectedQueriedGenes
+1	ABCG5	64240	5.37653687428883	DB:0.389;PI:0.350;CX:0.261	ATP binding cassette subfamily G member 5	ABCG8
+2	ABCG4	64137	5.06897077635176	DP:0.353;DB:0.342;CC:0.305	ATP binding cassette subfamily G member 4	ABCG8
+3	ABCG1	9619	4.93794890995468	DP:0.383;CC:0.344;DB:0.273	ATP binding cassette subfamily G member 1	ABCG8
+4	ABCA1	19	4.89127237477578	DB:0.462;CC:0.410;GN:0.128	ATP binding cassette subfamily A member 1	ABCG8
+5	ABCA12	26154	4.56356981159524	DB:0.535;CC:0.465	ATP binding cassette subfamily A member 12	ABCG8
+6	ABCA9	10350	4.53875251791897	DB:0.545;CC:0.455	ATP binding cassette subfamily A member 9	ABCG8
+7	ABCA5	23461	4.53504554143547	DB:0.546;CC:0.454	ATP binding cassette subfamily A member 5	ABCG8
+8	ABCA10	10349	4.52962124189798	DB:0.548;CC:0.452	ATP binding cassette subfamily A member 10	ABCG8
+9	ABCA7	10347	4.52313417627056	DB:0.551;CC:0.449	ATP binding cassette subfamily A member 7	ABCG8
+10	ABCA3	21	4.47708468914516	DB:0.453;CC:0.402;GN:0.145	ATP binding cassette subfamily A member 3	ABCG8
+11	ABCA6	23460	4.46433771248712	DB:0.541;CC:0.459	ATP binding cassette subfamily A member 6	ABCG8
+12	ABCA2	20	4.46261883847956	DB:0.536;CC:0.464	ATP binding cassette subfamily A member 2	ABCG8
+13	CETP	1071	4.38783345445017	DB:0.521;CC:0.479	cholesteryl ester transfer protein	ABCG8
+14	ABCD2	225	4.34659316351781	DB:0.537;CC:0.463	ATP binding cassette subfamily D member 2	ABCG8
+15	ABCB11	8647	4.30907989888237	CC:0.507;DB:0.493	ATP binding cassette subfamily B member 11	ABCG8
+16	PLTP	5360	4.29247496063817	DB:0.536;CC:0.464	phospholipid transfer protein	ABCG8
+17	ABCB4	5244	4.26299856896276	CC:0.531;DB:0.469	ATP binding cassette subfamily B member 4	ABCG8
+18	CYP7A1	1581	4.26231429236987	CC:0.552;DB:0.448	cytochrome P450 family 7 subfamily A member 1	ABCG8
+19	ABCD1	215	4.24989715648735	DB:0.526;CC:0.474	ATP binding cassette subfamily D member 1	ABCG8
+20	NPC1L1	29881	4.12069409595188	CC:0.585;DB:0.415	NPC1 like intracellular cholesterol transporter 1	ABCG8
+21	ABCC2	1244	4.10527137603822	CC:0.533;DB:0.467	ATP binding cassette subfamily C member 2	ABCG8
+22	ABCG2	9429	4.10227100252177	CC:0.523;DB:0.477	ATP binding cassette subfamily G member 2 (Junior blood group)	ABCG8
+23	APOC2	344	4.07932187799543	DB:0.551;CC:0.449	apolipoprotein C2	ABCG8
+24	APOB	338	4.06679777920408	CC:0.539;DB:0.461	apolipoprotein B	ABCG8
+25	ABCB1	5243	4.06651904877162	CC:0.550;DB:0.450	ATP binding cassette subfamily B member 1	ABCG8
+26	ABCC3	8714	4.05001253073397	CC:0.518;DB:0.482	ATP binding cassette subfamily C member 3	ABCG8
+27	ABCC4	10257	3.98462897685295	CC:0.538;DB:0.462	ATP binding cassette subfamily C member 4	ABCG8
+28	ABCC6	368	3.94280979392579	CC:0.573;DB:0.427	ATP binding cassette subfamily C member 6	ABCG8
+29	ABCC11	85320	3.89844480471174	CC:0.569;DB:0.431	ATP binding cassette subfamily C member 11	ABCG8
+30	PCSK9	255738	3.88320345821239	CC:0.571;DB:0.429	proprotein convertase subtilisin/kexin type 9	ABCG8
+31	ABCC12	94160	3.86564800008637	CC:0.566;DB:0.434	ATP binding cassette subfamily C member 12	ABCG8
+32	APOA1	335	3.85282461623092	CC:0.531;DB:0.469	apolipoprotein A1	ABCG8
+33	ABCB6	10058	3.83548284223434	CC:0.564;DB:0.436	ATP binding cassette subfamily B member 6 (Langereis blood group)	ABCG8
+34	ABCB5	340273	3.83496051399652	CC:0.564;DB:0.436	ATP binding cassette subfamily B member 5	ABCG8
+35	ABCA4	24	3.82723767303514	CC:0.563;DB:0.437	ATP binding cassette subfamily A member 4	ABCG8
+36	ABCB8	11194	3.82593688830366	CC:0.563;DB:0.437	ATP binding cassette subfamily B member 8	ABCG8
+37	ABCA13	154664	3.80679038133303	CC:0.561;DB:0.439	ATP binding cassette subfamily A member 13	ABCG8
+38	SCARB1	949	3.8004538377254	DB:0.529;CC:0.471	scavenger receptor class B member 1	ABCG8
+39	ABCC10	89845	3.76381025892897	CC:0.558;DB:0.442	ATP binding cassette subfamily C member 10	ABCG8
+40	ABCC9	10060	3.76208810623257	CC:0.558;DB:0.442	ATP binding cassette subfamily C member 9	ABCG8
+41	ABCB10	23456	3.7178539301367	CC:0.554;DB:0.446	ATP binding cassette subfamily B member 10	ABCG8
+42	ABCA8	10351	3.69440158926818	CC:0.552;DB:0.448	ATP binding cassette subfamily A member 8	ABCG8
+43	ABCB7	22	3.69222966826737	CC:0.552;DB:0.448	ATP binding cassette subfamily B member 7	ABCG8
+44	MTTP	4547	3.67764852934351	CC:0.548;DB:0.452	microsomal triglyceride transfer protein	ABCG8
+45	CFTR	1080	3.67583696205293	CC:0.545;DB:0.455	CF transmembrane conductance regulator	ABCG8
+46	APOC1	341	3.66097938737357	DB:1.000	apolipoprotein C1	ABCG8
+47	APOA4	337	3.5221071043502	DB:0.535;CC:0.465	apolipoprotein A4	ABCG8
+48	LDLR	3949	3.44337396925948	CC:1.000	low density lipoprotein receptor	ABCG8
+49	SLC22A7	10864	3.397040574328	CC:0.668;CX:0.332	solute carrier family 22 member 7	ABCG8
+50	CYP8B1	1582	3.3528422732843	CC:1.000	cytochrome P450 family 8 subfamily B member 1	ABCG8
+51	CYP27A1	1593	3.34632156771067	CC:1.000	cytochrome P450 family 27 subfamily A member 1	ABCG8
+52	ABCC1	4363	3.34157054313891	CC:1.000	ATP binding cassette subfamily C member 1	ABCG8
+53	HMGCR	3156	3.33820821227619	CC:1.000	3-hydroxy-3-methylglutaryl-CoA reductase	ABCG8
+54	APOE	348	3.29507324675296	CC:1.000	apolipoprotein E	ABCG8
+55	ANGPTL3	27329	3.2928594490113	CC:0.520;DB:0.480	angiopoietin like 3	ABCG8
+56	LCAT	3931	3.27351410782376	CC:1.000	lecithin-cholesterol acyltransferase	ABCG8
+57	ABCC5	10057	3.24616610746307	CC:1.000	ATP binding cassette subfamily C member 5	ABCG8
+58	ABCC8	6833	3.22985606346447	CC:1.000	ATP binding cassette subfamily C member 8	ABCG8
+59	SLC10A1	6554	3.19310610631828	CC:1.000	solute carrier family 10 member 1	ABCG8
+60	ABCD4	5826	3.186671546453	CC:1.000	ATP binding cassette subfamily D member 4	ABCG8
+61	SLC10A2	6555	3.18049378911746	CC:1.000	solute carrier family 10 member 2	ABCG8
+62	CYP7B1	9420	3.1778183312731	CC:1.000	cytochrome P450 family 7 subfamily B member 1	ABCG8
+63	ACAT2	39	3.12219282916794	CC:1.000	acetyl-CoA acetyltransferase 2	ABCG8
+64	LPL	4023	3.07495457667392	CC:1.000	lipoprotein lipase	ABCG8
+65	ABCD3	5825	3.07082557965987	CC:1.000	ATP binding cassette subfamily D member 3	ABCG8
+66	NR1H3	10062	3.05333114488758	CC:1.000	nuclear receptor subfamily 1 group H member 3	ABCG8
+67	NR1H4	9971	3.04874245044311	CC:1.000	nuclear receptor subfamily 1 group H member 4	ABCG8
+68	ABCF1	23	3.04145060448445	CC:1.000	ATP binding cassette subfamily F member 1	ABCG8
+69	SLCO1B3	28234	3.0195673088715	CC:1.000	solute carrier organic anion transporter family member 1B3	ABCG8
+70	NR0B2	8431	3.00696776846917	CC:1.000	nuclear receptor subfamily 0 group B member 2	ABCG8
+71	ABCB9	23457	3.00515659965913	CC:1.000	ATP binding cassette subfamily B member 9	ABCG8
+72	SREBF1	6720	3.001687426432	CC:1.000	sterol regulatory element binding transcription factor 1	ABCG8
+73	ANGPTL8	55908	2.9932805608355	DB:0.535;CC:0.465	angiopoietin like 8	ABCG8
+74	NPC1	4864	2.992938175581	CC:1.000	NPC intracellular cholesterol transporter 1	ABCG8
+75	SLCO1B1	10599	2.97535712788795	CC:1.000	solute carrier organic anion transporter family member 1B1	ABCG8
+76	ABCF3	55324	2.9751905944081	CC:1.000	ATP binding cassette subfamily F member 3	ABCG8
+77	PEX3	8504	2.97289807875131	DB:1.000	peroxisomal biogenesis factor 3	ABCG8
+78	PEX19	5824	2.97289807870629	DB:1.000	peroxisomal biogenesis factor 19	ABCG8
+79	SLC15A1	6564	2.97106656202232	CC:1.000	solute carrier family 15 member 1	ABCG8
+80	TAP2	6891	2.95276927740679	CC:1.000	transporter 2, ATP binding cassette subfamily B member	ABCG8
+81	APOA5	116519	2.95264991037902	CC:1.000	apolipoprotein A5	ABCG8
+82	EEPD1	80820	2.94677720457094	DB:1.000	endonuclease/exonuclease/phosphatase family domain containing 1	ABCG8
+83	ARL4C	10123	2.94677720434129	DB:1.000	ADP ribosylation factor like GTPase 4C	ABCG8
+84	ABCF2	10061	2.9334739730707	CC:1.000	ATP binding cassette subfamily F member 2	ABCG8
+85	SLCO1A2	6579	2.91831655235728	CC:1.000	solute carrier organic anion transporter family member 1A2	ABCG8
+86	SLC22A1	6580	2.91579567452754	CC:1.000	solute carrier family 22 member 1	ABCG8
+87	APOC4	346	2.90569317687596	DB:1.000	apolipoprotein C4	ABCG8
+88	CD36	948	2.90494676035405	CC:1.000	CD36 molecule	ABCG8
+89	SLC22A8	9376	2.89275003946204	CC:1.000	solute carrier family 22 member 8	ABCG8
+90	APOD	347	2.89000955034317	DB:1.000	apolipoprotein D	ABCG8
+91	SCAP	22937	2.87888002930958	CC:1.000	SREBF chaperone	ABCG8
+92	SLC28A1	9154	2.87791411260605	CC:1.000	solute carrier family 28 member 1	ABCG8
+93	SLC22A3	6581	2.87606827098534	CC:1.000	solute carrier family 22 member 3	ABCG8
+94	SLC31A1	1317	2.86526942048113	CC:1.000	solute carrier family 31 member 1	ABCG8
+95	SLCO2B1	11309	2.85858911250261	CC:1.000	solute carrier organic anion transporter family member 2B1	ABCG8
+96	SLC28A3	64078	2.85794682422056	CC:1.000	solute carrier family 28 member 3	ABCG8
+97	SLC5A4	6527	2.84940006577199	CC:1.000	solute carrier family 5 member 4	ABCG8
+98	NR1I2	8856	2.84356271068646	CC:1.000	nuclear receptor subfamily 1 group I member 2	ABCG8
+99	FASN	2194	2.84318363897273	CC:1.000	fatty acid synthase	ABCG8
+100	NCEH1	57552	2.83870679659822	DB:1.000	neutral cholesterol ester hydrolase 1	ABCG8
+101	ATP8B1	5205	2.82034330431588	CC:1.000	ATPase phospholipid transporting 8B1	
+102	ABCE1	6059	2.81354146512786	CC:1.000	ATP binding cassette subfamily E member 1	
+103	SLC28A2	9153	2.80565166746919	CC:1.000	solute carrier family 28 member 2	
+104	SLCO2A1	6578	2.79307144118911	CC:1.000	solute carrier organic anion transporter family member 2A1	
+105	SLC19A2	10560	2.78965862069754	CC:1.000	solute carrier family 19 member 2	
+106	SLC15A2	6565	2.76772212190963	CC:1.000	solute carrier family 15 member 2	
+107	SLCO3A1	28232	2.76621589534079	CC:1.000	solute carrier organic anion transporter family member 3A1	
+108	SLC29A2	3177	2.75488179251033	CC:1.000	solute carrier family 29 member 2	
+109	SLC36A1	206358	2.75213864493935	CC:1.000	solute carrier family 36 member 1	
+110	SLC22A6	9356	2.74476267827458	CC:1.000	solute carrier family 22 member 6	
+111	SLC17A1	6568	2.73853554673633	CC:1.000	solute carrier family 17 member 1	
+112	NR1I3	9970	2.73233794483758	CC:1.000	nuclear receptor subfamily 1 group I member 3	
+113	SLC19A3	80704	2.7322471420548	CC:1.000	solute carrier family 19 member 3	
+114	SLC22A11	55867	2.71530999281686	CC:1.000	solute carrier family 22 member 11	
+115	SLC5A11	115584	2.69974188894957	CC:1.000	solute carrier family 5 member 11	
+116	BAAT	570	2.68988720141988	CC:1.000	bile acid-CoA	
+117	APOC3	345	2.68451433709652	CC:1.000	apolipoprotein C3	
+118	SLC22A9	114571	2.67754216892718	CC:1.000	solute carrier family 22 member 9	
+119	SLC35C2	51006	2.67664813640476	CC:1.000	solute carrier family 35 member C2	
+120	SLC19A1	6573	2.65720089534443	CC:1.000	solute carrier family 19 member 1	
+121	SLC5A1	6523	2.65614208305487	CC:1.000	solute carrier family 5 member 1	
+122	SLC2A2	6514	2.64632818222981	CC:1.000	solute carrier family 2 member 2	
+123	SLC7A9	11136	2.64596233943621	CC:1.000	solute carrier family 7 member 9	
+124	CYP46A1	10858	2.64189379120717	CC:1.000	cytochrome P450 family 46 subfamily A member 1	
+125	KDM3A	55818	2.63914457529972	DB:1.000	lysine demethylase 3A	
+126	TMEM184B	25829	2.63841882644874	PI:1.000	transmembrane protein 184B	
+127	LDLRAP1	26119	2.63754145197936	CC:1.000	low density lipoprotein receptor adaptor protein 1	
+128	AKT2	208	2.63421757336391	PI:0.533;GN:0.467	AKT serine/threonine kinase 2	
+129	SLC7A6	9057	2.63331322859267	CC:1.000	solute carrier family 7 member 6	
+130	LIPC	3990	2.62499516300022	CC:1.000	lipase C, hepatic type	
+131	SLC26A1	10861	2.6249523664369	CC:1.000	solute carrier family 26 member 1	
+132	PON1	5444	2.62120681773285	CC:1.000	paraoxonase 1	
+133	SLC3A1	6519	2.618894259017	CC:1.000	solute carrier family 3 member 1	
+134	BCO1	53630	2.6170220560075	CC:1.000	beta-carotene oxygenase 1	
+135	SLC29A1	2030	2.61649501947613	CC:1.000	solute carrier family 29 member 1 (Augustine blood group)	
+136	SLCO4A1	28231	2.6131118717567	CC:1.000	solute carrier organic anion transporter family member 4A1	
+137	SLC22A12	116085	2.60499970584578	CC:1.000	solute carrier family 22 member 12	
+138	SLC16A2	6567	2.60010828645272	CC:1.000	solute carrier family 16 member 2	
+139	SLC22A2	6582	2.59411563738558	CC:1.000	solute carrier family 22 member 2	
+140	SLC22A5	6584	2.59205565853199	CC:1.000	solute carrier family 22 member 5	
+141	SLCO4C1	353189	2.5832959726763	CC:1.000	solute carrier organic anion transporter family member 4C1	
+142	FGF19	9965	2.58002230111197	CC:1.000	fibroblast growth factor 19	
+143	SLC17A4	10050	2.57565346706451	CC:1.000	solute carrier family 17 member 4	
+144	SLC7A7	9056	2.57017128079451	CC:1.000	solute carrier family 7 member 7	
+145	SLC46A1	113235	2.5684508505542	CC:1.000	solute carrier family 46 member 1	
+146	SLC17A2	10246	2.5676086499675	CC:1.000	solute carrier family 17 member 2	
+147	SLC38A5	92745	2.56283052261915	CC:1.000	solute carrier family 38 member 5	
+148	PPARA	5465	2.55268463801576	CC:1.000	peroxisome proliferator activated receptor alpha	
+149	SLC51A	200931	2.54953287910439	CC:1.000	solute carrier family 51 subunit alpha	
+150	SLC41A2	84102	2.54448007939072	CC:1.000	solute carrier family 41 member 2	
+151	SULT2A1	6822	2.54207769629329	CC:1.000	sulfotransferase family 2A member 1	
+152	SLC35A4	113829	2.53486031036437	CC:1.000	solute carrier family 35 member A4	
+153	SLC51B	123264	2.53224104822357	CC:1.000	solute carrier family 51 subunit beta	
+154	SLC52A2	79581	2.52962514918045	CC:1.000	solute carrier family 52 member 2	
+155	SLC5A9	200010	2.51150175916518	CC:1.000	solute carrier family 5 member 9	
+156	TG	7038	2.50810588681634	CC:1.000	thyroglobulin	
+157	LIPG	9388	2.50384290401598	CC:1.000	lipase G, endothelial type	
+158	SLC38A3	10991	2.50321973916743	CC:1.000	solute carrier family 38 member 3	
+159	SREBF2	6721	2.49660821233419	CC:1.000	sterol regulatory element binding transcription factor 2	
+160	SLC52A1	55065	2.48723999121421	CC:1.000	solute carrier family 52 member 1	
+161	SLC5A10	125206	2.48537116251873	CC:1.000	solute carrier family 5 member 10	
+162	SLC29A3	55315	2.47954039900196	CC:1.000	solute carrier family 29 member 3	
+163	SLC22A4	6583	2.474298790175	CC:1.000	solute carrier family 22 member 4	
+164	CD320	51293	2.47312673536089	PI:1.000	CD320 molecule	
+165	SLC5A12	159963	2.47042956035284	CC:1.000	solute carrier family 5 member 12	
+166	LIPA	3988	2.47037027467059	CC:1.000	lipase A, lysosomal acid type	
+167	SLC22A10	387775	2.4661039984876	CC:1.000	solute carrier family 22 member 10	
+168	SLC2A9	56606	2.46017952521652	CC:1.000	solute carrier family 2 member 9	
+169	SLC52A3	113278	2.45198375762129	CC:1.000	solute carrier family 52 member 3	
+170	SLC27A4	10999	2.44448747031174	CC:1.000	solute carrier family 27 member 4	
+171	CLPS	1208	2.44240661603772	DB:1.000	colipase	
+172	SLC48A1	55652	2.43226751535303	CC:1.000	solute carrier family 48 member 1	
+173	SLC25A30	253512	2.43198668046352	CC:1.000	solute carrier family 25 member 30	
+174	SLC7A8	23428	2.42895232584624	CC:1.000	solute carrier family 7 member 8	
+175	SLC16A1	6566	2.42698108233117	CC:1.000	solute carrier family 16 member 1	
+176	SLC25A17	10478	2.42158701091694	CC:1.000	solute carrier family 25 member 17	
+177	SLC7A10	56301	2.42113917525739	CC:1.000	solute carrier family 7 member 10	
+178	SLC23A3	151295	2.41219911876669	CC:1.000	solute carrier family 23 member 3	
+179	ATP7A	538	2.41193065758853	CC:1.000	ATPase copper transporting alpha	
+180	SLC23A1	9963	2.4088479504494	CC:1.000	solute carrier family 23 member 1	
+181	SLC27A5	10998	2.40590540253334	CC:1.000	solute carrier family 27 member 5	
+182	SLC29A4	222962	2.40583073263315	CC:1.000	solute carrier family 29 member 4	
+183	SLC23A2	9962	2.40489193182339	CC:1.000	solute carrier family 23 member 2	
+184	SLC35A5	55032	2.400992360685	CC:1.000	solute carrier family 35 member A5	
+185	SLC37A1	54020	2.40041065464766	CC:1.000	solute carrier family 37 member 1	
+186	SLC41A1	254428	2.39856883953462	CC:1.000	solute carrier family 41 member 1	
+187	SLC2A7	155184	2.39782067795886	CC:1.000	solute carrier family 2 member 7	
+188	MAL2	114569	2.38865377418279	PI:1.000	mal, T cell differentiation protein 2	
+189	SLC27A6	28965	2.38825595423168	CC:1.000	solute carrier family 27 member 6	
+190	LRPAP1	4043	2.3856166926721	DB:1.000	LDL receptor related protein associated protein 1	
+190	STARD3	10948	2.3856166926721	DB:1.000	StAR related lipid transfer domain containing 3	
+190	OSBPL5	114879	2.3856166926721	DB:1.000	oxysterol binding protein like 5	
+190	MYLIP	29116	2.3856166926721	DB:1.000	myosin regulatory light chain interacting protein	
+190	LPA	4018	2.3856166926721	DB:1.000	lipoprotein(a)	
+190	APOH	350	2.3856166926721	DB:1.000	apolipoprotein H	
+196	VAPA	9218	2.38561669096271	DB:1.000	VAMP associated protein A	
+197	CES3	23491	2.3855606670445	CC:1.000	carboxylesterase 3	
+198	SLC35A3	23443	2.38036255897259	CC:1.000	solute carrier family 35 member A3	
+199	SLCO1C1	53919	2.37987870716279	CC:1.000	solute carrier organic anion transporter family member 1C1	
+200	SLC38A2	54407	2.37363202549432	CC:1.000	solute carrier family 38 member 2	
+201	SLC25A26	115286	2.37230808346658	CC:1.000	solute carrier family 25 member 26	
+202	AGPAT2	10555	2.36257705681237	PI:1.000	1-acylglycerol-3-phosphate O-acyltransferase 2	
+203	SLC10A3	8273	2.36012911524949	CC:1.000	solute carrier family 10 member 3	
+204	KDM4A	9682	2.35858048287673	DB:1.000	lysine demethylase 4A	
+205	SORT1	6272	2.35339054479664	CC:1.000	sortilin 1	
+206	SLC38A7	55238	2.35230491755146	CC:1.000	solute carrier family 38 member 7	
+207	SLC10A5	347051	2.3488033251997	CC:1.000	solute carrier family 10 member 5	
+208	BCO2	83875	2.34705386006317	CC:1.000	beta-carotene oxygenase 2	
+209	CYP1A2	1544	2.34171572919513	CC:1.000	cytochrome P450 family 1 subfamily A member 2	
+210	FLVCR1	28982	2.32638968449555	CC:1.000	FLVCR heme transporter 1	
+211	UCP1	7350	2.32337890322788	CC:1.000	uncoupling protein 1	
+212	SLC38A4	55089	2.32242542844642	CC:1.000	solute carrier family 38 member 4	
+213	TTC39B	158219	2.31630982763454	CC:1.000	tetratricopeptide repeat domain 39B	
+214	SLC35D3	340146	2.31461953668259	CC:1.000	solute carrier family 35 member D3	
+215	ATP7B	540	2.31165606212926	CC:1.000	ATPase copper transporting beta	
+216	SLC35B3	51000	2.3063557098676	CC:1.000	solute carrier family 35 member B3	
+217	SLC36A3	285641	2.30430278375616	CC:1.000	solute carrier family 36 member 3	
+218	SLC50A1	55974	2.30249156536229	CC:1.000	solute carrier family 50 member 1	
+219	GCKR	2646	2.29947216728942	CC:1.000	glucokinase regulator	
+220	SLC35D2	11046	2.29902939417434	CC:1.000	solute carrier family 35 member D2	
+221	TSPAN3	10099	2.28556657911622	PI:1.000	tetraspanin 3	
+222	SLC2A13	114134	2.28276750190162	CC:1.000	solute carrier family 2 member 13	
+223	GPBAR1	151306	2.28063442121174	CC:1.000	G protein-coupled bile acid receptor 1	
+224	ACACA	31	2.27962280863039	CC:1.000	acetyl-CoA carboxylase alpha	
+225	SLC43A3	29015	2.26947669073888	CC:1.000	solute carrier family 43 member 3	
+226	GALNT2	2590	2.26928251730578	CC:1.000	polypeptide N-acetylgalactosaminyltransferase 2	
+227	GSTA1	2938	2.25433521719833	CC:1.000	glutathione S-transferase alpha 1	
+228	SLC5A2	6524	2.25126354552503	CC:1.000	solute carrier family 5 member 2	
+229	ELOVL6	79071	2.24945686525007	CC:1.000	ELOVL fatty acid elongase 6	
+230	SLC17A3	10786	2.2488816736668	CC:1.000	solute carrier family 17 member 3	
+231	SLC26A3	1811	2.24656004568124	CC:1.000	solute carrier family 26 member 3	
+232	CES1	1066	2.24576250552582	CC:1.000	carboxylesterase 1	
+233	SLC16A8	23539	2.24530952615578	CC:1.000	solute carrier family 16 member 8	
+234	SCD	6319	2.23872927135017	CC:1.000	stearoyl-CoA desaturase	
+235	MESD	23184	2.23541408627716	PI:1.000	mesoderm development LRP chaperone	
+236	SLC35E1	79939	2.23239601549631	CC:1.000	solute carrier family 35 member E1	
+237	SLC17A5	26503	2.23151756524521	CC:1.000	solute carrier family 17 member 5	
+238	SLC25A25	114789	2.21576649578174	CC:1.000	solute carrier family 25 member 25	
+239	TIMD4	91937	2.21371955458335	CC:1.000	T cell immunoglobulin and mucin domain containing 4	
+240	SLC35A1	10559	2.21078721388812	CC:1.000	solute carrier family 35 member A1	
+241	FABP2	2169	2.20951345443245	CC:1.000	fatty acid binding protein 2	
+242	PTPRD	5789	2.20474336115331	PI:1.000	protein tyrosine phosphatase receptor type D	
+243	FGF21	26291	2.20446656773265	CC:1.000	fibroblast growth factor 21	
+244	SLC25A16	8034	2.19575482370419	CC:1.000	solute carrier family 25 member 16	
+245	SLC6A17	388662	2.19184383420225	CC:1.000	solute carrier family 6 member 17	
+246	FMO3	2328	2.18930333837307	CC:1.000	flavin containing dimethylaniline monoxygenase 3	
+247	SLC47A2	146802	2.18820370716594	CC:1.000	solute carrier family 47 member 2	
+248	SLC2A11	66035	2.17922702933129	CC:1.000	solute carrier family 2 member 11	
+249	SLC6A7	6534	2.17703215714437	CC:1.000	solute carrier family 6 member 7	
+250	CYP17A1	1586	2.17312546456242	CC:1.000	cytochrome P450 family 17 subfamily A member 1	
+251	SLC4A5	57835	2.17276526546448	CC:1.000	solute carrier family 4 member 5	
+252	ANG	283	2.17035063445473	PI:1.000	angiogenin	
+253	SLC13A2	9058	2.16946073761756	CC:1.000	solute carrier family 13 member 2	
+254	VDR	7421	2.16931500372357	CC:1.000	vitamin D receptor	
+255	SLC43A1	8501	2.16551064646956	CC:1.000	solute carrier family 43 member 1	
+256	CYP3A4	1576	2.15829290299689	CC:1.000	cytochrome P450 family 3 subfamily A member 4	
+257	SULT1E1	6783	2.14674474612866	CC:1.000	sulfotransferase family 1E member 1	
+258	SLC15A4	121260	2.13592457598315	CC:1.000	solute carrier family 15 member 4	
+259	SLC25A20	788	2.1355254937771	CC:1.000	solute carrier family 25 member 20	
+260	SLC47A1	55244	2.13504772925671	CC:1.000	solute carrier family 47 member 1	
+261	CPT1A	1374	2.12761840101484	CC:1.000	carnitine palmitoyltransferase 1A	
+262	SLC39A14	23516	2.12033017171598	CC:1.000	solute carrier family 39 member 14	
+263	NOTCH3	4854	2.11786808747229	PI:1.000	notch receptor 3	
+264	UGT2A3	79799	2.1175416452902	CC:1.000	UDP glucuronosyltransferase family 2 member A3	
+265	MAST3	23031	2.11428423188818	GN:1.000	microtubule associated serine/threonine kinase 3	
+266	SLC35D1	23169	2.11263932249767	CC:1.000	solute carrier family 35 member D1	
+267	CYP3A5	1577	2.11256612118086	CC:1.000	cytochrome P450 family 3 subfamily A member 5	
+268	SLC36A4	120103	2.09974788764112	CC:1.000	solute carrier family 36 member 4	
+269	SLC10A4	201780	2.09711802176207	CC:1.000	solute carrier family 10 member 4	
+270	GSTA5	221357	2.09533695490381	CC:1.000	glutathione S-transferase alpha 5	
+271	SLC43A2	124935	2.09389340224379	CC:1.000	solute carrier family 43 member 2	
+272	ISX	91464	2.09376027248618	CC:1.000	intestine specific homeobox	
+273	SLC5A6	8884	2.07856213713922	CC:1.000	solute carrier family 5 member 6	
+274	SLC25A18	83733	2.07483303109439	CC:1.000	solute carrier family 25 member 18	
+275	SLC8B1	80024	2.07317565934909	CC:1.000	solute carrier family 8 member B1	
+276	NR4A1	3164	2.07256661502606	PI:1.000	nuclear receptor subfamily 4 group A member 1	
+277	SLC2A12	154091	2.06935827692041	CC:1.000	solute carrier family 2 member 12	
+278	SLC4A9	83697	2.06886405474916	CC:1.000	solute carrier family 4 member 9	
+279	SLC12A6	9990	2.06831343552903	CC:1.000	solute carrier family 12 member 6	
+280	SLC25A23	79085	2.06628498082318	CC:1.000	solute carrier family 25 member 23	
+281	SLC7A3	84889	2.06588405635193	CC:1.000	solute carrier family 7 member 3	
+282	MAP3K19	80122	2.06365311128502	GN:1.000	mitogen-activated protein kinase kinase kinase 19	
+283	SLC4A3	6508	2.06321012193712	CC:1.000	solute carrier family 4 member 3	
+284	SLC6A16	28968	2.05163157128072	CC:1.000	solute carrier family 6 member 16	
+285	SLC31A2	1318	2.04982264641467	CC:1.000	solute carrier family 31 member 2	
+286	SLC35E3	55508	2.04478293605416	CC:1.000	solute carrier family 35 member E3	
+287	SLC27A1	376497	2.0442622169885	CC:1.000	solute carrier family 27 member 1	
+288	SLC30A10	55532	2.03989244058585	CC:1.000	solute carrier family 30 member 10	
+289	SLC35A2	7355	2.03202057445606	CC:1.000	solute carrier family 35 member A2	
+290	SLC12A8	84561	2.02577822022477	CC:1.000	solute carrier family 12 member 8	
+291	SLC6A14	11254	2.02577703023144	CC:1.000	solute carrier family 6 member 14	
+292	SLC6A8	6535	2.02429663051225	CC:1.000	solute carrier family 6 member 8	
+293	LPCAT3	10162	2.01037023445679	CC:1.000	lysophosphatidylcholine acyltransferase 3	
+294	CYP2C18	1562	2.01023801676183	CC:1.000	cytochrome P450 family 2 subfamily C member 18	
+295	SLC25A14	9016	2.01013572127476	CC:1.000	solute carrier family 25 member 14	
+296	SLC35B4	84912	2.00540605627157	CC:1.000	solute carrier family 35 member B4	
+297	MAST4	375449	2.00468733667549	GN:1.000	microtubule associated serine/threonine kinase family member 4	
+297	MAST1	22983	2.00468733667549	GN:1.000	microtubule associated serine/threonine kinase 1	
+299	TRIB1	10221	2.00100936783974	CC:1.000	tribbles pseudokinase 1	
+300	ACACB	32	1.99439900167317	CC:1.000	acetyl-CoA carboxylase beta	
+301	CIDEC	63924	1.98849648479973	CC:1.000	cell death inducing DFFA like effector c	
+302	SLC26A5	375611	1.98671877816059	CC:1.000	solute carrier family 26 member 5	
+303	SLC2A10	81031	1.9815476847416	CC:1.000	solute carrier family 2 member 10	
+304	PGC	5225	1.96963580226657	CC:1.000	progastricsin	
+305	UGT1A1	54658	1.96223587059649	CC:1.000	UDP glucuronosyltransferase family 1 member A1	
+306	SLC35C1	55343	1.95823990576127	CC:1.000	solute carrier family 35 member C1	
+307	SLC15A3	51296	1.95260157851135	CC:1.000	solute carrier family 15 member 3	
+308	FADS1	3992	1.94916065363304	CC:1.000	fatty acid desaturase 1	
+309	PLK3	1263	1.93479984274609	GN:1.000	polo like kinase 3	
+309	MAST2	23139	1.93479984274609	GN:1.000	microtubule associated serine/threonine kinase 2	
+311	LMNB1	4001	1.93247854146921	PI:1.000	lamin B1	
+312	SLC25A19	60386	1.91079145777439	CC:1.000	solute carrier family 25 member 19	
+313	ACOT12	134526	1.90876889449009	CC:1.000	acyl-CoA thioesterase 12	
+314	SLC26A7	115111	1.90829920241185	CC:1.000	solute carrier family 26 member 7	
+315	CYP39A1	51302	1.90781170585524	CC:1.000	cytochrome P450 family 39 subfamily A member 1	
+316	SLC13A1	6561	1.9040539518378	CC:1.000	solute carrier family 13 member 1	
+317	SLC26A2	1836	1.90306849614126	CC:1.000	solute carrier family 26 member 2	
+318	EPHX2	2053	1.90200613747993	CC:1.000	epoxide hydrolase 2	
+319	SLC16A13	201232	1.89023764528383	CC:1.000	solute carrier family 16 member 13	
+320	UGT2B4	7363	1.88335170103528	CC:1.000	UDP glucuronosyltransferase family 2 member B4	
+321	SLC13A4	26266	1.88280768011782	CC:1.000	solute carrier family 13 member 4	
+322	SLC34A2	10568	1.88052216121287	CC:1.000	solute carrier family 34 member 2	
+323	SLC7A13	157724	1.87683451641306	CC:1.000	solute carrier family 7 member 13	
+324	SLC25A13	10165	1.87293362550918	CC:1.000	solute carrier family 25 member 13	
+325	SLC2A8	29988	1.87237975961716	CC:1.000	solute carrier family 2 member 8	
+326	ATP13A5	344905	1.86747161137191	CC:1.000	ATPase 13A5	
+327	CYP4A11	1579	1.86303643865267	CC:1.000	cytochrome P450 family 4 subfamily A member 11	
+328	GSTM1	2944	1.86264588055747	CC:1.000	glutathione S-transferase mu 1	
+329	UGT3A1	133688	1.85973010186899	CC:1.000	UDP glycosyltransferase family 3 member A1	
+330	SLC13A3	64849	1.85016928962978	CC:1.000	solute carrier family 13 member 3	
+331	SLC4A8	9498	1.84846135538146	CC:1.000	solute carrier family 4 member 8	
+332	SLC6A13	6540	1.84652614145443	CC:1.000	solute carrier family 6 member 13	
+333	SLC37A2	219855	1.8437036109849	CC:1.000	solute carrier family 37 member 2	
+334	SULT1C3	442038	1.83514156698629	CC:1.000	sulfotransferase family 1C member 3	
+335	SLC27A2	11001	1.82130655551236	CC:1.000	solute carrier family 27 member 2	
+336	SLC20A2	6575	1.82032039675914	CC:1.000	solute carrier family 20 member 2	
+337	CYP4F12	66002	1.8136273879818	CC:1.000	cytochrome P450 family 4 subfamily F member 12	
+338	ATP4B	496	1.81354573279214	CC:1.000	ATPase H+/K+ transporting subunit beta	
+339	SLC35F1	222553	1.8087690454372	CC:1.000	solute carrier family 35 member F1	
+340	INSIG2	51141	1.80687981979599	CC:1.000	insulin induced gene 2	
+341	SLC4A2	6522	1.80419868471745	CC:1.000	solute carrier family 4 member 2	
+342	GSTM4	2948	1.80223668100416	CC:1.000	glutathione S-transferase mu 4	
+343	TM6SF2	53345	1.80128825538759	CC:1.000	transmembrane 6 superfamily member 2	
+344	SLC12A4	6560	1.8004836417208	CC:1.000	solute carrier family 12 member 4	
+345	SLC2A6	11182	1.79030955065809	CC:1.000	solute carrier family 2 member 6	
+346	SLC6A20	54716	1.79001329247831	CC:1.000	solute carrier family 6 member 20	
+347	SLC16A5	9121	1.78972597953907	CC:1.000	solute carrier family 16 member 5	
+348	SLC13A5	284111	1.78828869683684	CC:1.000	solute carrier family 13 member 5	
+349	SLC6A19	340024	1.78699451365856	CC:1.000	solute carrier family 6 member 19	
+350	SLC25A27	9481	1.78627525947923	CC:1.000	solute carrier family 25 member 27	
+351	CYP4A22	284541	1.76378628903603	CC:1.000	cytochrome P450 family 4 subfamily A member 22	
+352	CYP26A1	1592	1.76262387485713	CC:1.000	cytochrome P450 family 26 subfamily A member 1	
+353	HMGCS1	3157	1.76258086098642	CC:1.000	3-hydroxy-3-methylglutaryl-CoA synthase 1	
+354	SLC22A16	85413	1.74967542698232	CC:1.000	solute carrier family 22 member 16	
+355	PRKCB	5579	1.7446212912073	GN:1.000	protein kinase C beta	
+355	MAP4K4	9448	1.7446212912073	GN:1.000	mitogen-activated protein kinase kinase kinase kinase 4	
+355	DCLK1	9201	1.7446212912073	GN:1.000	doublecortin like kinase 1	
+355	CAMKK1	84254	1.7446212912073	GN:1.000	calcium/calmodulin dependent protein kinase kinase 1	
+355	MAP2K1	5604	1.7446212912073	GN:1.000	mitogen-activated protein kinase kinase 1	
+360	GSTM2	2946	1.74375809502681	CC:1.000	glutathione S-transferase mu 2	
+361	SLC7A2	6542	1.74335697155402	CC:1.000	solute carrier family 7 member 2	
+362	MYLK4	340156	1.73601120761577	GN:1.000	myosin light chain kinase family member 4	
+363	GSTA3	2940	1.73405250213682	CC:1.000	glutathione S-transferase alpha 3	
+364	SULT6B1	391365	1.72065337035701	CC:1.000	sulfotransferase family 6B member 1	
+365	SLC6A11	6538	1.71940868996535	CC:1.000	solute carrier family 6 member 11	
+366	CYP2C19	1557	1.71720601630386	CC:1.000	cytochrome P450 family 2 subfamily C member 19	
+367	UGT2B28	54490	1.71616452956823	CC:1.000	UDP glucuronosyltransferase family 2 member B28	
+368	SLC35B2	347734	1.69546704336426	CC:1.000	solute carrier family 35 member B2	
+369	AQP7	364	1.68624563555659	CC:1.000	aquaporin 7	
+370	PNPLA3	80339	1.67447793789597	CC:1.000	patatin like phospholipase domain containing 3	
+371	SLC5A3	6526	1.67316694928195	CC:1.000	solute carrier family 5 member 3	
+372	CYP2F1	1572	1.66638398388841	CC:1.000	cytochrome P450 family 2 subfamily F member 1	
+373	ATP12A	479	1.66392008913135	CC:1.000	ATPase H+/K+ transporting non-gastric alpha2 subunit	
+374	LAT2	7462	1.663727675877	CC:1.000	linker for activation of T cells family member 2	
+375	CYP2J2	1573	1.66013236937124	CC:1.000	cytochrome P450 family 2 subfamily J member 2	
+376	ACSM2B	348158	1.64738403781485	CC:1.000	acyl-CoA synthetase medium chain family member 2B	
+377	CYP2B6	1555	1.6402946742769	CC:1.000	cytochrome P450 family 2 subfamily B member 6	
+378	SLC8A3	6547	1.63816381010065	CC:1.000	solute carrier family 8 member A3	
+379	SLC26A6	65010	1.63431156038405	CC:1.000	solute carrier family 26 member 6	
+380	SLC5A8	160728	1.63253533319403	CC:1.000	solute carrier family 5 member 8	
+381	SIT1	27240	1.62781310780247	CC:1.000	signaling threshold regulating transmembrane adaptor 1	
+382	HMGCS2	3158	1.62688830313891	CC:1.000	3-hydroxy-3-methylglutaryl-CoA synthase 2	
+383	PON3	5446	1.62476551364034	CC:1.000	paraoxonase 3	
+384	FLVCR2	55640	1.62221188197236	CC:1.000	FLVCR heme transporter 2	
+385	SLC25A15	10166	1.61926665329929	CC:1.000	solute carrier family 25 member 15	
+386	TNIK	23043	1.60811509836549	GN:1.000	TRAF2 and NCK interacting kinase	
+386	MYLK	4638	1.60811509836549	GN:1.000	myosin light chain kinase	
+386	MAP2K7	5609	1.60811509836549	GN:1.000	mitogen-activated protein kinase kinase 7	
+389	PON2	5445	1.60608795829739	CC:1.000	paraoxonase 2	
+390	CYP11B2	1585	1.60498072929749	CC:1.000	cytochrome P450 family 11 subfamily B member 2	
+391	GSTM3	2947	1.58685471994022	CC:1.000	glutathione S-transferase mu 3	
+392	RHAG	6005	1.58234293569694	CC:1.000	Rh associated glycoprotein	
+393	MYLK3	91807	1.57124240896064	GN:1.000	myosin light chain kinase 3	
+394	ACOT4	122970	1.57089453048093	CC:1.000	acyl-CoA thioesterase 4	
+395	PNPLA5	150379	1.55865815962807	CC:1.000	patatin like phospholipase domain containing 5	
+396	SLC6A18	348932	1.55219871191093	CC:1.000	solute carrier family 6 member 18	
+397	SLC25A21	89874	1.53184714990903	CC:1.000	solute carrier family 25 member 21	
+398	HNF4A	3172	1.53166360465138	CC:1.000	hepatocyte nuclear factor 4 alpha	
+399	RPS6KB2	6199	1.53119392051258	GN:1.000	ribosomal protein S6 kinase B2	
+400	SLC18A2	6571	1.52715942197574	CC:1.000	solute carrier family 18 member A2	
+401	AURKC	6795	1.51875939013189	GN:1.000	aurora kinase C	
+401	STK36	27148	1.51875939013189	GN:1.000	serine/threonine kinase 36	
+403	PCTP	58488	1.51126028268618	CC:1.000	phosphatidylcholine transfer protein	
+404	SLC34A3	142680	1.50942566421736	CC:1.000	solute carrier family 34 member 3	
+405	SLC12A7	10723	1.50846707512619	CC:1.000	solute carrier family 12 member 7	
+406	SLC6A12	6539	1.50715691082905	CC:1.000	solute carrier family 6 member 12	
+407	SLC36A2	153201	1.50465133266334	CC:1.000	solute carrier family 36 member 2	
+408	SULT1B1	27284	1.50121337225164	CC:1.000	sulfotransferase family 1B member 1	
+409	SLC26A9	115019	1.48483382932363	CC:1.000	solute carrier family 26 member 9	
+410	SLC24A1	9187	1.48252270244802	CC:1.000	solute carrier family 24 member 1	
+411	SLC17A9	63910	1.478075190254	CC:1.000	solute carrier family 17 member 9	
+412	RPS6KB1	6198	1.47725060803305	GN:1.000	ribosomal protein S6 kinase B1	
+413	SLC35E2B	728661	1.47296441651451	CC:1.000	solute carrier family 35 member E2B	
+414	NUPR1	26471	1.4703941278608	PI:1.000	nuclear protein 1, transcriptional regulator	
+415	SERPINA11	256394	1.46673934965611	CX:1.000	serpin family A member 11	
+416	SLC16A10	117247	1.46542087981788	CC:1.000	solute carrier family 16 member 10	
