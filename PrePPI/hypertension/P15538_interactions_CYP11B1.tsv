@@ -1,0 +1,5 @@
+query_uniprot	partner_uniprot	query_gene	partner_gene	SM LR	SLiM LR	known_interaction_sources	pdb_id	template_chain_1	template_chain_2	PDB_Hits	peptide_id	peptide_range	peptide_motif	prd	prd_range	elm_class	pfam_domain
+P15538	P15538	CYP11B1,S11BH	CYP11B1,S11BH	117.65	NA	HINT_2024_Bi_All, HINT_2021_Bi_All	7m8i	B	C	6m7x,7e7f	NA	NA	NA	NA	NA	NA	NA
+P15538	P19099	CYP11B1,S11BH	CYP11B2	263.49	NA	APID_2025_All, STRING_2024_All	4dvq	E	D	NO	NA	NA	NA	NA	NA	NA	NA
+P15538	P54274	CYP11B1	TERF1	NA	19.13	NO	NA	NA	NA	NO	P15538	487-491	FILRP	P54274	77-269	LIG_TRFH_1	TRF
+P15538	Q15554	CYP11B1	TERF2	NA	19.13	NO	NA	NA	NA	NO	P15538	487-491	FILRP	Q15554	96-291	LIG_TRFH_1	TRF

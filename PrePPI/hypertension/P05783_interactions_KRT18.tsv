@@ -1,0 +1,3 @@
+query_uniprot	partner_uniprot	query_gene	partner_gene	SM LR	SLiM LR	known_interaction_sources	pdb_id	template_chain_1	template_chain_2	PDB_Hits	peptide_id	peptide_range	peptide_motif	prd	prd_range	elm_class	pfam_domain
+P05783	P12004	KRT18	PCNA	NA	51.29	NO	NA	NA	NA	NO	P05783	81-95	KETMQSLNDRLASYL	P12004	127-254	LIG_PCNA_yPIPBox_3	PCNA_C
+P05783	P40692	KRT18	MLH1	NA	51.01	NO	NA	NA	NA	NO	P05783	126-130	WSHYF	P40692	502-756	LIG_MLH1_MIPbox_1	Mlh1_C

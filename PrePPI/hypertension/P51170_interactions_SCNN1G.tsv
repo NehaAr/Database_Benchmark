@@ -1,0 +1,7 @@
+query_uniprot	partner_uniprot	query_gene	partner_gene	SM LR	SLiM LR	known_interaction_sources	pdb_id	template_chain_1	template_chain_2	PDB_Hits	peptide_id	peptide_range	peptide_motif	prd	prd_range	elm_class	pfam_domain
+P51170	P37088	SCNN1G	SCNN1A,SCNN1	715.03	NA	HINT_2024_Bi_All, BioGRID_2025_All, Interactome3D_2020_All, HINT_2021_Co_complex_All, HINT_2021_Bi_All, APID_2025_All, STRING_2024_All	6wth	C	A	6bqn,6wth	NA	NA	NA	NA	NA	NA	NA
+P51170	P51168	SCNN1G	SCNN1B	715.03	NA	HINT_2024_Bi_All, BioGRID_2025_All, Interactome3D_2020_All, HINT_2021_Bi_All, APID_2025_All, STRING_2024_All, PrePPI_2016_All	6wth	C	B	6bqn,6wth,9blr,9btg,9btu	NA	NA	NA	NA	NA	NA	NA
+P51170	P51170	SCNN1G	SCNN1G	96.72	NA	APID_2025_All	6wth	C	B	6bqn,6wth,9blr,9btg,9btu	NA	NA	NA	NA	NA	NA	NA
+P51170	P51172	SCNN1G	SCNN1D,DNACH	96.72	NA	Interactome3D_2020_All, APID_2025_All, STRING_2024_All	6wth	C	A	9blr	NA	NA	NA	NA	NA	NA	NA
+P51170	P78348	SCNN1G	ASIC1,ACCN2,BNAC2	60.92	NA	STRING_2024_All	6x9h	A	B	NO	NA	NA	NA	NA	NA	NA	NA
+P51170	Q16515	SCNN1G	ASIC2,ACCN,ACCN1	60.92	NA	STRING_2024_All	6x9h	A	B	NO	NA	NA	NA	NA	NA	NA	NA

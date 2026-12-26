@@ -1,0 +1,2 @@
+query_uniprot	partner_uniprot	query_gene	partner_gene	SM LR	SLiM LR	known_interaction_sources	pdb_id	template_chain_1	template_chain_2	PDB_Hits	peptide_id	peptide_range	peptide_motif	prd	prd_range	elm_class	pfam_domain
+Q03135	Q86YC2	CAV1	PALB2	NA	24.06	NO	NA	NA	NA	NO	Q03135	94-102	VTKYWFYRL	Q86YC2	840-1184	LIG_PALB2_WD40_1	PALB2_WD40
